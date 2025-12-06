@@ -1,0 +1,34 @@
+# Educational Penetration Testing Framework Requirements
+# For Python 3.7+
+
+# Core dependencies (built-in modules used):
+# - socket
+# - subprocess
+# - threading
+# - concurrent.futures
+# - urllib.request
+# - json
+# - re
+# - time
+# - datetime
+# - os
+# - html
+# - dataclasses (Python 3.7+)
+
+# Optional dependencies for enhanced functionality:
+# Uncomment and install these for additional features
+
+# python-nmap>=0.7.1          # For advanced port scanning
+# requests>=2.28.0            # For better HTTP handling
+# beautifulsoup4>=4.11.0      # For HTML parsing
+# dnspython>=2.2.0            # For advanced DNS queries
+# scapy>=2.4.5                # For packet crafting (requires admin privileges)
+# colorama>=0.4.5             # For colored terminal output
+
+# For development and testing:
+# pytest>=7.0.0
+# black>=22.0.0
+# pylint>=2.15.0
+
+# Note: This framework is designed to work with Python standard library
+# to ensure maximum compatibility and minimal dependencies.

@@ -1,0 +1,57 @@
+{
+  "extractionResults": {
+    "vocabulary": {
+      "words": 33,
+      "categories": 3
+    },
+    "dialogues": {
+      "conversations": 0,
+      "scenarios": 3
+    },
+    "grammar": {
+      "lessons": 0,
+      "topics": 3
+    },
+    "chapters": 3,
+    "errors": []
+  },
+  "timestamp": "2025-09-20T09:32:21.654Z",
+  "sourceFile": "../vdoc.pub_oggi-in-italia-a-first-course-in-italian-compressed.pdf",
+  "outputDirectory": "./test-output",
+  "integrationGuide": {
+    "vocabulary": {
+      "files": [
+        "vocabulary/flashcards.json",
+        "vocabulary/vocabulary-by-difficulty.json"
+      ],
+      "component": "src/pages/Vocabulary.tsx",
+      "integration": "Import flashcards.json and use with existing flashcard component",
+      "dataStructure": "Array of word objects with italian, english, category, difficulty fields"
+    },
+    "dialogues": {
+      "files": [
+        "dialogues/conversations.json",
+        "dialogues/dialogues-by-difficulty.json"
+      ],
+      "component": "src/pages/Conversation.tsx",
+      "integration": "Import conversations.json and render dialogue lines with speaker attribution",
+      "dataStructure": "Dialogue objects with speakers array and lines array"
+    },
+    "grammar": {
+      "files": [
+        "grammar/grammar-lessons.json",
+        "grammar/grammar-by-difficulty.json"
+      ],
+      "component": "src/pages/Grammar.tsx",
+      "integration": "Import grammar-lessons.json and display rules, examples, and exercises",
+      "dataStructure": "Lesson objects with rules, examples, and exercises arrays"
+    },
+    "recommendations": [
+      "Start with beginner-level content for initial implementation",
+      "Implement progressive unlocking based on user progress",
+      "Add audio support for pronunciation in dialogues",
+      "Create practice exercises using the extracted exercise patterns",
+      "Implement spaced repetition for vocabulary flashcards"
+    ]
+  }
+}

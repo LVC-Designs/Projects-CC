@@ -1,0 +1,47 @@
+from setuptools import setup, find_packages
+
+setup(
+    name="cybersecurity-monitor",
+    version="1.0.0",
+    author="Security Team",
+    description="Comprehensive cybersecurity monitoring application",
+    long_description=open("README.md").read(),
+    long_description_content_type="text/markdown",
+    packages=find_packages(where="src"),
+    package_dir={"": "src"},
+    install_requires=[
+        "scapy>=2.5.0",
+        "flask>=2.3.3",
+        "flask-socketio>=5.3.6",
+        "flask-login>=0.6.3",
+        "werkzeug>=2.3.7",
+        "eventlet>=0.33.3",
+        "plotly>=5.17.0",
+        "pandas>=2.1.4",
+        "numpy>=1.24.4",
+        "psutil>=5.9.6",
+        "python-nmap>=0.7.1",
+        "cryptography>=41.0.7",
+        "bcrypt>=4.1.2",
+        "python-dateutil>=2.8.2",
+        "configparser>=6.0.0",
+        "colorama>=0.4.6",
+        "rich>=13.7.0",
+    ],
+    python_requires=">=3.8",
+    classifiers=[
+        "Development Status :: 4 - Beta",
+        "Intended Audience :: Information Technology",
+        "Topic :: Security",
+        "Programming Language :: Python :: 3",
+        "Programming Language :: Python :: 3.8",
+        "Programming Language :: Python :: 3.9",
+        "Programming Language :: Python :: 3.10",
+        "Programming Language :: Python :: 3.11",
+    ],
+    entry_points={
+        "console_scripts": [
+            "cybersec-monitor=core.main:main",
+        ],
+    },
+)

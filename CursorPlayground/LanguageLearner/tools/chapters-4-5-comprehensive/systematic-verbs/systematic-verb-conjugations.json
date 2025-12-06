@@ -1,0 +1,314 @@
+{
+  "chapter4": {
+    "-are": {
+      "pattern": "First Conjugation (-are verbs)",
+      "explanation": "Most common verb group in Italian. Remove -are and add the appropriate ending.",
+      "modelVerb": "parlare (to speak)",
+      "conjugation": {
+        "io": {
+          "ending": "-o",
+          "form": "parlo",
+          "pronunciation": "pahr-loh",
+          "english": "I speak"
+        },
+        "tu": {
+          "ending": "-i",
+          "form": "parli",
+          "pronunciation": "pahr-lee",
+          "english": "you speak (informal)"
+        },
+        "lui/lei/Lei": {
+          "ending": "-a",
+          "form": "parla",
+          "pronunciation": "pahr-lah",
+          "english": "he/she speaks, you speak (formal)"
+        },
+        "noi": {
+          "ending": "-iamo",
+          "form": "parliamo",
+          "pronunciation": "pahr-lee-ah-moh",
+          "english": "we speak"
+        },
+        "voi": {
+          "ending": "-ate",
+          "form": "parlate",
+          "pronunciation": "pahr-lah-teh",
+          "english": "you speak (plural)"
+        },
+        "loro": {
+          "ending": "-ano",
+          "form": "parlano",
+          "pronunciation": "pahr-lah-noh",
+          "english": "they speak"
+        }
+      },
+      "commonVerbs": [
+        {
+          "infinitive": "lavorare",
+          "english": "to work",
+          "example": "Lavoro in ufficio. (I work in an office.)"
+        },
+        {
+          "infinitive": "studiare",
+          "english": "to study",
+          "example": "Studio ogni sera. (I study every evening.)"
+        },
+        {
+          "infinitive": "mangiare",
+          "english": "to eat",
+          "example": "Mangio alle due. (I eat at two o'clock.)"
+        },
+        {
+          "infinitive": "guardare",
+          "english": "to watch/look at",
+          "example": "Guardo la TV. (I watch TV.)"
+        },
+        {
+          "infinitive": "ascoltare",
+          "english": "to listen",
+          "example": "Ascolto la musica. (I listen to music.)"
+        },
+        {
+          "infinitive": "camminare",
+          "english": "to walk",
+          "example": "Cammino al parco. (I walk in the park.)"
+        },
+        {
+          "infinitive": "alzare",
+          "english": "to raise/lift",
+          "example": "Alzo la mano. (I raise my hand.)"
+        },
+        {
+          "infinitive": "comprare",
+          "english": "to buy",
+          "example": "Compro il pane. (I buy bread.)"
+        }
+      ]
+    },
+    "-ere": {
+      "pattern": "Second Conjugation (-ere verbs)",
+      "explanation": "Second most common group. Remove -ere and add the appropriate ending.",
+      "modelVerb": "scrivere (to write)",
+      "conjugation": {
+        "io": {
+          "ending": "-o",
+          "form": "scrivo",
+          "pronunciation": "skree-voh",
+          "english": "I write"
+        },
+        "tu": {
+          "ending": "-i",
+          "form": "scrivi",
+          "pronunciation": "skree-vee",
+          "english": "you write (informal)"
+        },
+        "lui/lei/Lei": {
+          "ending": "-e",
+          "form": "scrive",
+          "pronunciation": "skree-veh",
+          "english": "he/she writes, you write (formal)"
+        },
+        "noi": {
+          "ending": "-iamo",
+          "form": "scriviamo",
+          "pronunciation": "skree-vee-ah-moh",
+          "english": "we write"
+        },
+        "voi": {
+          "ending": "-ete",
+          "form": "scrivete",
+          "pronunciation": "skree-veh-teh",
+          "english": "you write (plural)"
+        },
+        "loro": {
+          "ending": "-ono",
+          "form": "scrivono",
+          "pronunciation": "skree-voh-noh",
+          "english": "they write"
+        }
+      },
+      "commonVerbs": [
+        {
+          "infinitive": "leggere",
+          "english": "to read",
+          "example": "Leggo il giornale. (I read the newspaper.)"
+        },
+        {
+          "infinitive": "prendere",
+          "english": "to take",
+          "example": "Prendo l'autobus. (I take the bus.)"
+        },
+        {
+          "infinitive": "mettere",
+          "english": "to put",
+          "example": "Metto i libri sul tavolo. (I put the books on the table.)"
+        },
+        {
+          "infinitive": "vendere",
+          "english": "to sell",
+          "example": "Vendo la macchina. (I sell the car.)"
+        },
+        {
+          "infinitive": "credere",
+          "english": "to believe",
+          "example": "Credo nella fortuna. (I believe in luck.)"
+        },
+        {
+          "infinitive": "vivere",
+          "english": "to live",
+          "example": "Vivo a Roma. (I live in Rome.)"
+        },
+        {
+          "infinitive": "ricevere",
+          "english": "to receive",
+          "example": "Ricevo molte email. (I receive many emails.)"
+        }
+      ]
+    },
+    "-ire": {
+      "pattern": "Third Conjugation (-ire verbs)",
+      "explanation": "This group has two subpatterns: regular -ire and -ire with -isc- insertion.",
+      "modelVerb": "sentire (to hear/feel)",
+      "conjugation": {
+        "io": {
+          "ending": "-o",
+          "form": "sento",
+          "pronunciation": "sen-toh",
+          "english": "I hear/feel"
+        },
+        "tu": {
+          "ending": "-i",
+          "form": "senti",
+          "pronunciation": "sen-tee",
+          "english": "you hear/feel (informal)"
+        },
+        "lui/lei/Lei": {
+          "ending": "-e",
+          "form": "sente",
+          "pronunciation": "sen-teh",
+          "english": "he/she hears/feels, you hear/feel (formal)"
+        },
+        "noi": {
+          "ending": "-iamo",
+          "form": "sentiamo",
+          "pronunciation": "sen-tee-ah-moh",
+          "english": "we hear/feel"
+        },
+        "voi": {
+          "ending": "-ite",
+          "form": "sentite",
+          "pronunciation": "sen-tee-teh",
+          "english": "you hear/feel (plural)"
+        },
+        "loro": {
+          "ending": "-ono",
+          "form": "sentono",
+          "pronunciation": "sen-toh-noh",
+          "english": "they hear/feel"
+        }
+      },
+      "commonVerbs": [
+        {
+          "infinitive": "partire",
+          "english": "to leave/depart",
+          "example": "Parto domani. (I leave tomorrow.)"
+        },
+        {
+          "infinitive": "dormire",
+          "english": "to sleep",
+          "example": "Dormo otto ore. (I sleep eight hours.)"
+        },
+        {
+          "infinitive": "aprire",
+          "english": "to open",
+          "example": "Apro la finestra. (I open the window.)"
+        },
+        {
+          "infinitive": "seguire",
+          "english": "to follow",
+          "example": "Seguo le lezioni. (I follow the lessons.)"
+        },
+        {
+          "infinitive": "offrire",
+          "english": "to offer",
+          "example": "Offro un caffè. (I offer a coffee.)"
+        }
+      ]
+    },
+    "-ire_isc": {
+      "pattern": "Third Conjugation with -isc- insertion",
+      "explanation": "Many -ire verbs add -isc- between the stem and ending in singular forms and third person plural.",
+      "modelVerb": "finire (to finish)",
+      "conjugation": {
+        "io": {
+          "ending": "-isco",
+          "form": "finisco",
+          "pronunciation": "fee-nee-skoh",
+          "english": "I finish"
+        },
+        "tu": {
+          "ending": "-isci",
+          "form": "finisci",
+          "pronunciation": "fee-nee-shee",
+          "english": "you finish (informal)"
+        },
+        "lui/lei/Lei": {
+          "ending": "-isce",
+          "form": "finisce",
+          "pronunciation": "fee-nee-sheh",
+          "english": "he/she finishes, you finish (formal)"
+        },
+        "noi": {
+          "ending": "-iamo",
+          "form": "finiamo",
+          "pronunciation": "fee-nee-ah-moh",
+          "english": "we finish"
+        },
+        "voi": {
+          "ending": "-ite",
+          "form": "finite",
+          "pronunciation": "fee-nee-teh",
+          "english": "you finish (plural)"
+        },
+        "loro": {
+          "ending": "-iscono",
+          "form": "finiscono",
+          "pronunciation": "fee-nee-skoh-noh",
+          "english": "they finish"
+        }
+      },
+      "commonVerbs": [
+        {
+          "infinitive": "capire",
+          "english": "to understand",
+          "example": "Capisco l'italiano. (I understand Italian.)"
+        },
+        {
+          "infinitive": "pulire",
+          "english": "to clean",
+          "example": "Pulisco la casa. (I clean the house.)"
+        },
+        {
+          "infinitive": "preferire",
+          "english": "to prefer",
+          "example": "Preferisco il tè. (I prefer tea.)"
+        },
+        {
+          "infinitive": "costruire",
+          "english": "to build",
+          "example": "Costruisco una casa. (I build a house.)"
+        },
+        {
+          "infinitive": "spedire",
+          "english": "to send",
+          "example": "Spedisco una lettera. (I send a letter.)"
+        },
+        {
+          "infinitive": "restituire",
+          "english": "to return/give back",
+          "example": "Restituisco il libro. (I return the book.)"
+        }
+      ]
+    }
+  }
+}

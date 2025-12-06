@@ -1,0 +1,411 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    user-select: none;
+    -webkit-user-select: none;
+    -webkit-touch-callout: none;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: #1a1a2e;
+    overflow: hidden;
+    touch-action: none;
+}
+
+#game-container {
+    position: relative;
+    width: 100vw;
+    height: 100vh;
+    overflow: hidden;
+}
+
+#game-canvas {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: #2d5a27;
+}
+
+/* Resource Bar */
+#resource-bar {
+    position: absolute;
+    top: 10px;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    gap: 20px;
+    background: rgba(0, 0, 0, 0.8);
+    padding: 10px 25px;
+    border-radius: 25px;
+    border: 2px solid #444;
+    z-index: 100;
+}
+
+.resource {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: #fff;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.resource-icon {
+    font-size: 24px;
+}
+
+/* Build Menu */
+#build-menu {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    background: rgba(20, 20, 40, 0.95);
+    border-top: 3px solid #555;
+    z-index: 100;
+}
+
+#menu-tabs {
+    display: flex;
+    border-bottom: 2px solid #333;
+}
+
+.menu-tab {
+    flex: 1;
+    padding: 12px;
+    background: #1a1a2e;
+    border: none;
+    color: #888;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+.menu-tab:hover {
+    background: #252545;
+    color: #aaa;
+}
+
+.menu-tab.active {
+    background: #2a2a4a;
+    color: #fff;
+    border-bottom: 3px solid #4a9eff;
+}
+
+#menu-content {
+    padding: 10px;
+    max-height: 120px;
+    overflow-x: auto;
+    overflow-y: hidden;
+}
+
+.tab-content {
+    display: none;
+    gap: 10px;
+}
+
+.tab-content.active {
+    display: flex;
+}
+
+.build-btn {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-width: 80px;
+    padding: 10px;
+    background: linear-gradient(180deg, #3a3a5a 0%, #2a2a4a 100%);
+    border: 2px solid #555;
+    border-radius: 10px;
+    color: #fff;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+.build-btn:hover {
+    background: linear-gradient(180deg, #4a4a6a 0%, #3a3a5a 100%);
+    border-color: #4a9eff;
+    transform: translateY(-2px);
+}
+
+.build-btn:active {
+    transform: translateY(0);
+}
+
+.build-btn.selected {
+    border-color: #4aff4a;
+    box-shadow: 0 0 10px rgba(74, 255, 74, 0.5);
+}
+
+.build-btn.disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+.btn-icon {
+    font-size: 28px;
+    margin-bottom: 4px;
+}
+
+.btn-label {
+    font-size: 11px;
+    font-weight: bold;
+    text-align: center;
+}
+
+.btn-cost {
+    font-size: 10px;
+    color: #aaa;
+    margin-top: 2px;
+}
+
+/* Selection Panel */
+#selection-panel {
+    position: absolute;
+    bottom: 160px;
+    left: 10px;
+    background: rgba(20, 20, 40, 0.95);
+    border: 2px solid #555;
+    border-radius: 10px;
+    padding: 15px;
+    min-width: 200px;
+    z-index: 100;
+}
+
+#selection-panel.hidden {
+    display: none;
+}
+
+#selection-name {
+    font-size: 16px;
+    font-weight: bold;
+    color: #fff;
+    margin-bottom: 8px;
+    padding-bottom: 8px;
+    border-bottom: 1px solid #444;
+}
+
+#selection-health {
+    margin-bottom: 8px;
+}
+
+.health-bar {
+    width: 100%;
+    height: 12px;
+    background: #333;
+    border-radius: 6px;
+    overflow: hidden;
+}
+
+.health-fill {
+    height: 100%;
+    background: linear-gradient(90deg, #ff4444, #44ff44);
+    transition: width 0.3s;
+}
+
+#selection-info {
+    font-size: 12px;
+    color: #aaa;
+    margin-bottom: 10px;
+}
+
+#selection-actions {
+    display: flex;
+    gap: 5px;
+    flex-wrap: wrap;
+}
+
+.action-btn {
+    padding: 8px 12px;
+    background: #3a3a5a;
+    border: 1px solid #555;
+    border-radius: 5px;
+    color: #fff;
+    font-size: 12px;
+    cursor: pointer;
+}
+
+.action-btn:hover {
+    background: #4a4a6a;
+}
+
+.action-btn.attack {
+    border-color: #ff4444;
+}
+
+.action-btn.defend {
+    border-color: #4444ff;
+}
+
+/* Minimap */
+#minimap-container {
+    position: absolute;
+    bottom: 160px;
+    right: 10px;
+    width: 150px;
+    height: 150px;
+    background: rgba(0, 0, 0, 0.8);
+    border: 2px solid #555;
+    border-radius: 5px;
+    overflow: hidden;
+    z-index: 100;
+}
+
+#minimap {
+    width: 100%;
+    height: 100%;
+}
+
+/* Message Area */
+#message-area {
+    position: absolute;
+    top: 70px;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 100;
+}
+
+.game-message {
+    background: rgba(0, 0, 0, 0.8);
+    color: #fff;
+    padding: 10px 20px;
+    border-radius: 5px;
+    margin-bottom: 5px;
+    animation: fadeInOut 3s forwards;
+    font-size: 14px;
+}
+
+.game-message.error {
+    border-left: 3px solid #ff4444;
+}
+
+.game-message.success {
+    border-left: 3px solid #44ff44;
+}
+
+.game-message.warning {
+    border-left: 3px solid #ffaa44;
+}
+
+@keyframes fadeInOut {
+    0% { opacity: 0; transform: translateY(-10px); }
+    10% { opacity: 1; transform: translateY(0); }
+    80% { opacity: 1; }
+    100% { opacity: 0; }
+}
+
+/* Unit/Building Health Bars (rendered on canvas, but style reference) */
+.entity-healthbar {
+    position: absolute;
+    width: 40px;
+    height: 4px;
+    background: #333;
+    border-radius: 2px;
+}
+
+/* Tooltip */
+.tooltip {
+    position: absolute;
+    background: rgba(0, 0, 0, 0.9);
+    color: #fff;
+    padding: 8px 12px;
+    border-radius: 5px;
+    font-size: 12px;
+    pointer-events: none;
+    z-index: 200;
+    max-width: 200px;
+}
+
+/* Loading Screen */
+#loading-screen {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: #1a1a2e;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    z-index: 1000;
+}
+
+#loading-screen h1 {
+    color: #fff;
+    font-size: 48px;
+    margin-bottom: 20px;
+}
+
+.loading-bar {
+    width: 300px;
+    height: 20px;
+    background: #333;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.loading-fill {
+    height: 100%;
+    background: linear-gradient(90deg, #4a9eff, #4aff4a);
+    width: 0%;
+    transition: width 0.3s;
+}
+
+/* Mobile Responsive */
+@media (max-width: 768px) {
+    #resource-bar {
+        padding: 8px 15px;
+        gap: 12px;
+    }
+    
+    .resource {
+        font-size: 14px;
+    }
+    
+    .resource-icon {
+        font-size: 18px;
+    }
+    
+    .menu-tab {
+        padding: 10px 5px;
+        font-size: 12px;
+    }
+    
+    .build-btn {
+        min-width: 70px;
+        padding: 8px;
+    }
+    
+    .btn-icon {
+        font-size: 24px;
+    }
+    
+    .btn-label {
+        font-size: 10px;
+    }
+    
+    #minimap-container {
+        width: 100px;
+        height: 100px;
+    }
+    
+    #selection-panel {
+        bottom: 140px;
+        min-width: 150px;
+        padding: 10px;
+    }
+}
+
+/* Touch feedback */
+@media (hover: none) {
+    .build-btn:active {
+        background: linear-gradient(180deg, #5a5a7a 0%, #4a4a6a 100%);
+    }
+}

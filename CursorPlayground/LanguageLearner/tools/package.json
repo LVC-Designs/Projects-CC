@@ -1,0 +1,29 @@
+{
+  "name": "italian-textbook-extractors",
+  "version": "1.0.0",
+  "description": "Content extraction tools for Italian textbook PDF",
+  "main": "extractors/main-extractor.js",
+  "scripts": {
+    "extract": "node extractors/main-extractor.js",
+    "extract-vocab": "node extractors/vocabulary-converter.js",
+    "extract-dialogues": "node extractors/dialogue-extractor.js",
+    "extract-grammar": "node extractors/grammar-converter.js",
+    "test": "node extractors/main-extractor.js ../vdoc.pub_oggi-in-italia-a-first-course-in-italian-compressed.pdf ./test-output"
+  },
+  "dependencies": {
+    "pdf-parse": "^1.1.1",
+    "pdf2pic": "^2.1.4"
+  },
+  "devDependencies": {
+    "node": "^16.0.0"
+  },
+  "keywords": [
+    "italian",
+    "textbook",
+    "pdf",
+    "extraction",
+    "language-learning"
+  ],
+  "author": "Italian Learning App",
+  "license": "MIT"
+}

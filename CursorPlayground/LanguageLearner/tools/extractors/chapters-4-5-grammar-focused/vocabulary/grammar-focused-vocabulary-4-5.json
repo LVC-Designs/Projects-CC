@@ -1,0 +1,348 @@
+{
+  "metadata": {
+    "totalWords": 31,
+    "categories": [
+      "time_periods",
+      "daily_activities",
+      "frequency_adverbs",
+      "family_general",
+      "immediate_family",
+      "extended_family"
+    ],
+    "chapters": [4, 5],
+    "createdAt": "2025-09-20T11:30:00.000Z",
+    "extractionType": "Grammar-focused with systematic vocabulary organization",
+    "focus": "Structured educational content prioritizing grammar boxes and systematic vocabulary lists"
+  },
+  "words": [
+    {
+      "id": "word-1",
+      "italian": "la mattina",
+      "english": "the morning",
+      "category": "time_periods",
+      "chapter": 4,
+      "difficulty": "intermediate",
+      "gender": "feminine",
+      "pronunciation": "lah maht-tee-nah",
+      "tags": ["time_periods", "daily_routine"]
+    },
+    {
+      "id": "word-2",
+      "italian": "il pomeriggio",
+      "english": "the afternoon",
+      "category": "time_periods",
+      "chapter": 4,
+      "difficulty": "intermediate",
+      "gender": "masculine",
+      "pronunciation": "eel poh-meh-ree-joh",
+      "tags": ["time_periods", "daily_routine"]
+    },
+    {
+      "id": "word-3",
+      "italian": "la sera",
+      "english": "the evening",
+      "category": "time_periods",
+      "chapter": 4,
+      "difficulty": "intermediate",
+      "gender": "feminine",
+      "pronunciation": "lah seh-rah",
+      "tags": ["time_periods", "daily_routine"]
+    },
+    {
+      "id": "word-4",
+      "italian": "la notte",
+      "english": "the night",
+      "category": "time_periods",
+      "chapter": 4,
+      "difficulty": "intermediate",
+      "gender": "feminine",
+      "pronunciation": "lah noht-teh",
+      "tags": ["time_periods", "daily_routine"]
+    },
+    {
+      "id": "word-5",
+      "italian": "alzarsi",
+      "english": "to get up",
+      "category": "daily_activities",
+      "chapter": 4,
+      "difficulty": "intermediate",
+      "pronunciation": "ahl-tsahr-see",
+      "tags": ["daily_activities", "reflexive_verbs"]
+    },
+    {
+      "id": "word-6",
+      "italian": "fare colazione",
+      "english": "to have breakfast",
+      "category": "daily_activities",
+      "chapter": 4,
+      "difficulty": "intermediate",
+      "pronunciation": "fah-reh koh-lah-tsee-oh-neh",
+      "tags": ["daily_activities", "expressions_with_fare"]
+    },
+    {
+      "id": "word-7",
+      "italian": "andare al lavoro",
+      "english": "to go to work",
+      "category": "daily_activities",
+      "chapter": 4,
+      "difficulty": "intermediate",
+      "pronunciation": "ahn-dah-reh ahl lah-voh-roh",
+      "tags": ["daily_activities", "work"]
+    },
+    {
+      "id": "word-8",
+      "italian": "pranzare",
+      "english": "to have lunch",
+      "category": "daily_activities",
+      "chapter": 4,
+      "difficulty": "intermediate",
+      "pronunciation": "prahn-tsah-reh",
+      "tags": ["daily_activities", "meals"]
+    },
+    {
+      "id": "word-9",
+      "italian": "cenare",
+      "english": "to have dinner",
+      "category": "daily_activities",
+      "chapter": 4,
+      "difficulty": "intermediate",
+      "pronunciation": "cheh-nah-reh",
+      "tags": ["daily_activities", "meals"]
+    },
+    {
+      "id": "word-10",
+      "italian": "andare a letto",
+      "english": "to go to bed",
+      "category": "daily_activities",
+      "chapter": 4,
+      "difficulty": "intermediate",
+      "pronunciation": "ahn-dah-reh ah leht-toh",
+      "tags": ["daily_activities", "evening_routine"]
+    },
+    {
+      "id": "word-11",
+      "italian": "sempre",
+      "english": "always",
+      "category": "frequency_adverbs",
+      "chapter": 4,
+      "difficulty": "intermediate",
+      "pronunciation": "sem-preh",
+      "tags": ["frequency_adverbs", "100_percent"]
+    },
+    {
+      "id": "word-12",
+      "italian": "spesso",
+      "english": "often",
+      "category": "frequency_adverbs",
+      "chapter": 4,
+      "difficulty": "intermediate",
+      "pronunciation": "spess-soh",
+      "tags": ["frequency_adverbs", "75_percent"]
+    },
+    {
+      "id": "word-13",
+      "italian": "qualche volta",
+      "english": "sometimes",
+      "category": "frequency_adverbs",
+      "chapter": 4,
+      "difficulty": "intermediate",
+      "pronunciation": "kwal-keh vol-tah",
+      "tags": ["frequency_adverbs", "50_percent"]
+    },
+    {
+      "id": "word-14",
+      "italian": "raramente",
+      "english": "rarely",
+      "category": "frequency_adverbs",
+      "chapter": 4,
+      "difficulty": "intermediate",
+      "pronunciation": "rah-rah-men-teh",
+      "tags": ["frequency_adverbs", "25_percent"]
+    },
+    {
+      "id": "word-15",
+      "italian": "mai",
+      "english": "never",
+      "category": "frequency_adverbs",
+      "chapter": 4,
+      "difficulty": "intermediate",
+      "pronunciation": "my",
+      "tags": ["frequency_adverbs", "0_percent", "negative"]
+    },
+    {
+      "id": "word-16",
+      "italian": "di solito",
+      "english": "usually",
+      "category": "frequency_adverbs",
+      "chapter": 4,
+      "difficulty": "intermediate",
+      "pronunciation": "dee soh-lee-toh",
+      "tags": ["frequency_adverbs", "80_percent"]
+    },
+    {
+      "id": "word-17",
+      "italian": "la famiglia",
+      "english": "the family",
+      "category": "family_general",
+      "chapter": 5,
+      "difficulty": "intermediate",
+      "gender": "feminine",
+      "pronunciation": "lah fah-mee-lyah",
+      "tags": ["family_general"]
+    },
+    {
+      "id": "word-18",
+      "italian": "i genitori",
+      "english": "the parents",
+      "category": "immediate_family",
+      "chapter": 5,
+      "difficulty": "intermediate",
+      "gender": "masculine_plural",
+      "pronunciation": "ee jeh-nee-toh-ree",
+      "tags": ["immediate_family", "plural"]
+    },
+    {
+      "id": "word-19",
+      "italian": "il padre",
+      "english": "the father",
+      "category": "immediate_family",
+      "chapter": 5,
+      "difficulty": "intermediate",
+      "gender": "masculine",
+      "pronunciation": "eel pah-dreh",
+      "tags": ["immediate_family", "male"]
+    },
+    {
+      "id": "word-20",
+      "italian": "la madre",
+      "english": "the mother",
+      "category": "immediate_family",
+      "chapter": 5,
+      "difficulty": "intermediate",
+      "gender": "feminine",
+      "pronunciation": "lah mah-dreh",
+      "tags": ["immediate_family", "female"]
+    },
+    {
+      "id": "word-21",
+      "italian": "il figlio",
+      "english": "the son",
+      "category": "immediate_family",
+      "chapter": 5,
+      "difficulty": "intermediate",
+      "gender": "masculine",
+      "pronunciation": "eel fee-lyoh",
+      "tags": ["immediate_family", "male", "children"]
+    },
+    {
+      "id": "word-22",
+      "italian": "la figlia",
+      "english": "the daughter",
+      "category": "immediate_family",
+      "chapter": 5,
+      "difficulty": "intermediate",
+      "gender": "feminine",
+      "pronunciation": "lah fee-lyah",
+      "tags": ["immediate_family", "female", "children"]
+    },
+    {
+      "id": "word-23",
+      "italian": "il fratello",
+      "english": "the brother",
+      "category": "immediate_family",
+      "chapter": 5,
+      "difficulty": "intermediate",
+      "gender": "masculine",
+      "pronunciation": "eel frah-tehl-loh",
+      "tags": ["immediate_family", "male", "siblings"]
+    },
+    {
+      "id": "word-24",
+      "italian": "la sorella",
+      "english": "the sister",
+      "category": "immediate_family",
+      "chapter": 5,
+      "difficulty": "intermediate",
+      "gender": "feminine",
+      "pronunciation": "lah soh-rehl-lah",
+      "tags": ["immediate_family", "female", "siblings"]
+    },
+    {
+      "id": "word-25",
+      "italian": "i nonni",
+      "english": "the grandparents",
+      "category": "extended_family",
+      "chapter": 5,
+      "difficulty": "intermediate",
+      "gender": "masculine_plural",
+      "pronunciation": "ee nohn-nee",
+      "tags": ["extended_family", "plural", "grandparents"]
+    },
+    {
+      "id": "word-26",
+      "italian": "il nonno",
+      "english": "the grandfather",
+      "category": "extended_family",
+      "chapter": 5,
+      "difficulty": "intermediate",
+      "gender": "masculine",
+      "pronunciation": "eel nohn-noh",
+      "tags": ["extended_family", "male", "grandparents"]
+    },
+    {
+      "id": "word-27",
+      "italian": "la nonna",
+      "english": "the grandmother",
+      "category": "extended_family",
+      "chapter": 5,
+      "difficulty": "intermediate",
+      "gender": "feminine",
+      "pronunciation": "lah nohn-nah",
+      "tags": ["extended_family", "female", "grandparents"]
+    },
+    {
+      "id": "word-28",
+      "italian": "lo zio",
+      "english": "the uncle",
+      "category": "extended_family",
+      "chapter": 5,
+      "difficulty": "intermediate",
+      "gender": "masculine",
+      "pronunciation": "loh tsee-oh",
+      "tags": ["extended_family", "male", "uncles_aunts"]
+    },
+    {
+      "id": "word-29",
+      "italian": "la zia",
+      "english": "the aunt",
+      "category": "extended_family",
+      "chapter": 5,
+      "difficulty": "intermediate",
+      "gender": "feminine",
+      "pronunciation": "lah tsee-ah",
+      "tags": ["extended_family", "female", "uncles_aunts"]
+    },
+    {
+      "id": "word-30",
+      "italian": "il cugino",
+      "english": "the cousin (male)",
+      "category": "extended_family",
+      "chapter": 5,
+      "difficulty": "intermediate",
+      "gender": "masculine",
+      "pronunciation": "eel koo-jee-noh",
+      "tags": ["extended_family", "male", "cousins"]
+    },
+    {
+      "id": "word-31",
+      "italian": "la cugina",
+      "english": "the cousin (female)",
+      "category": "extended_family",
+      "chapter": 5,
+      "difficulty": "intermediate",
+      "gender": "feminine",
+      "pronunciation": "lah koo-jee-nah",
+      "tags": ["extended_family", "female", "cousins"]
+    }
+  ]
+}

@@ -1,0 +1,221 @@
+{
+  "name": "House",
+  "words": [
+    {
+      "id": "house-casa",
+      "italian": "casa",
+      "english": "house",
+      "category": "House",
+      "chapter": 2,
+      "difficulty": "beginner",
+      "gender": "feminine",
+      "article": null,
+      "phoneticHint": "casa",
+      "examples": [],
+      "conjugations": null,
+      "tags": [
+        "house",
+        "short"
+      ],
+      "lastReviewed": null,
+      "correctCount": 0,
+      "incorrectCount": 0,
+      "masteryLevel": 0,
+      "createdAt": "2025-09-20T09:37:54.978Z"
+    },
+    {
+      "id": "house-cucina",
+      "italian": "cucina",
+      "english": "kitchen",
+      "category": "House",
+      "chapter": 2,
+      "difficulty": "beginner",
+      "gender": "feminine",
+      "article": null,
+      "phoneticHint": "cucina",
+      "examples": [],
+      "conjugations": null,
+      "tags": [
+        "house"
+      ],
+      "lastReviewed": null,
+      "correctCount": 0,
+      "incorrectCount": 0,
+      "masteryLevel": 0,
+      "createdAt": "2025-09-20T09:37:54.978Z"
+    },
+    {
+      "id": "house-camera-da-letto",
+      "italian": "camera da letto",
+      "english": "bedroom",
+      "category": "House",
+      "chapter": 2,
+      "difficulty": "beginner",
+      "gender": "masculine",
+      "article": null,
+      "phoneticHint": "camera da letto",
+      "examples": [],
+      "conjugations": null,
+      "tags": [
+        "house",
+        "long",
+        "phrase"
+      ],
+      "lastReviewed": null,
+      "correctCount": 0,
+      "incorrectCount": 0,
+      "masteryLevel": 0,
+      "createdAt": "2025-09-20T09:37:54.978Z"
+    },
+    {
+      "id": "house-bagno",
+      "italian": "bagno",
+      "english": "bathroom",
+      "category": "House",
+      "chapter": 2,
+      "difficulty": "beginner",
+      "gender": "masculine",
+      "article": null,
+      "phoneticHint": "banyo",
+      "examples": [],
+      "conjugations": null,
+      "tags": [
+        "house"
+      ],
+      "lastReviewed": null,
+      "correctCount": 0,
+      "incorrectCount": 0,
+      "masteryLevel": 0,
+      "createdAt": "2025-09-20T09:37:54.978Z"
+    },
+    {
+      "id": "house-salotto",
+      "italian": "salotto",
+      "english": "living room",
+      "category": "House",
+      "chapter": 2,
+      "difficulty": "beginner",
+      "gender": "masculine",
+      "article": null,
+      "phoneticHint": "salotto",
+      "examples": [],
+      "conjugations": null,
+      "tags": [
+        "house"
+      ],
+      "lastReviewed": null,
+      "correctCount": 0,
+      "incorrectCount": 0,
+      "masteryLevel": 0,
+      "createdAt": "2025-09-20T09:37:54.978Z"
+    },
+    {
+      "id": "house-giardino",
+      "italian": "giardino",
+      "english": "garden",
+      "category": "House",
+      "chapter": 2,
+      "difficulty": "beginner",
+      "gender": "masculine",
+      "article": null,
+      "phoneticHint": "giardino",
+      "examples": [],
+      "conjugations": null,
+      "tags": [
+        "house"
+      ],
+      "lastReviewed": null,
+      "correctCount": 0,
+      "incorrectCount": 0,
+      "masteryLevel": 0,
+      "createdAt": "2025-09-20T09:37:54.978Z"
+    },
+    {
+      "id": "house-porta",
+      "italian": "porta",
+      "english": "door",
+      "category": "House",
+      "chapter": 2,
+      "difficulty": "beginner",
+      "gender": "feminine",
+      "article": null,
+      "phoneticHint": "porta",
+      "examples": [],
+      "conjugations": null,
+      "tags": [
+        "house"
+      ],
+      "lastReviewed": null,
+      "correctCount": 0,
+      "incorrectCount": 0,
+      "masteryLevel": 0,
+      "createdAt": "2025-09-20T09:37:54.978Z"
+    },
+    {
+      "id": "house-finestra",
+      "italian": "finestra",
+      "english": "window",
+      "category": "House",
+      "chapter": 2,
+      "difficulty": "beginner",
+      "gender": "feminine",
+      "article": null,
+      "phoneticHint": "finestra",
+      "examples": [],
+      "conjugations": null,
+      "tags": [
+        "house"
+      ],
+      "lastReviewed": null,
+      "correctCount": 0,
+      "incorrectCount": 0,
+      "masteryLevel": 0,
+      "createdAt": "2025-09-20T09:37:54.978Z"
+    },
+    {
+      "id": "house-tetto",
+      "italian": "tetto",
+      "english": "roof",
+      "category": "House",
+      "chapter": 2,
+      "difficulty": "beginner",
+      "gender": "masculine",
+      "article": null,
+      "phoneticHint": "tetto",
+      "examples": [],
+      "conjugations": null,
+      "tags": [
+        "house"
+      ],
+      "lastReviewed": null,
+      "correctCount": 0,
+      "incorrectCount": 0,
+      "masteryLevel": 0,
+      "createdAt": "2025-09-20T09:37:54.978Z"
+    },
+    {
+      "id": "house-scala",
+      "italian": "scala",
+      "english": "stairs",
+      "category": "House",
+      "chapter": 2,
+      "difficulty": "beginner",
+      "gender": "feminine",
+      "article": null,
+      "phoneticHint": "scala",
+      "examples": [],
+      "conjugations": null,
+      "tags": [
+        "house"
+      ],
+      "lastReviewed": null,
+      "correctCount": 0,
+      "incorrectCount": 0,
+      "masteryLevel": 0,
+      "createdAt": "2025-09-20T09:37:54.978Z"
+    }
+  ],
+  "wordCount": 10,
+  "difficulty": "mixed",
+  "description": "Vocabulary from House category"
+}

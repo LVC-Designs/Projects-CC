@@ -1,0 +1,32 @@
+{% extends "base.html" %}
+
+{% block title %}Threats - CyberSecurity Monitor{% endblock %}
+
+{% block content %}
+<h1><i class="fas fa-exclamation-triangle"></i> Threat Intelligence</h1>
+
+<div class="row">
+    <div class="col-md-12">
+        <div class="card">
+            <div class="card-header">
+                <h5>Recent Threat Alerts</h5>
+            </div>
+            <div class="card-body">
+                {% for alert in alerts %}
+                <div class="alert alert-{{ 'danger' if alert.severity == 'critical' else 'warning' }}">
+                    <strong>{{ alert.threat_type | title }}</strong> - {{ alert.severity | upper }}
+                    <br>
+                    <small>{{ alert.timestamp }} | {{ alert.source_ip or 'Unknown IP' }}</small>
+                    <br>
+                    {{ alert.description }}
+                </div>
+                {% else %}
+                <div class="alert alert-info">
+                    <i class="fas fa-info-circle"></i> No recent threat alerts
+                </div>
+                {% endfor %}
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}

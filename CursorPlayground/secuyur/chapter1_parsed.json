@@ -1,0 +1,1331 @@
+{
+  "chapter_1": {
+    "title": "Mastering Security Basics",
+    "core_content": [
+      {
+        "section": "",
+        "content": "Chapter 1",
+        "position": "1"
+      },
+      {
+        "section": "Mastering Security Basics",
+        "content": "Mastering Security Basics",
+        "position": "2"
+      },
+      {
+        "section": "CompTIA Security+ objectives covered in this chapter:",
+        "content": "CompTIA Security+ objectives covered in this chapter:",
+        "position": "3"
+      },
+      {
+        "section": "1.7  Summarize the techniques used in security",
+        "content": "1.7  Summarize the techniques used in security",
+        "position": "4"
+      },
+      {
+        "section": "assessments.",
+        "content": "assessments.",
+        "position": "5"
+      },
+      {
+        "section": "assessments.",
+        "content": "behavior analysis, Sentiment analysis, Security monitoring, Log aggregation, Log collectors)",
+        "position": "7"
+      },
+      {
+        "section": "2.1  Explain the importance of security concepts in an",
+        "content": "2.1  Explain the importance of security concepts in anenterprise environment.",
+        "position": "8"
+      },
+      {
+        "section": "2.3  Summarize secure application development,",
+        "content": "2.3  Summarize secure application development,",
+        "position": "10"
+      },
+      {
+        "section": "deployment, and automation concepts.",
+        "content": "deployment, and automation concepts.",
+        "position": "11"
+      },
+      {
+        "section": "2.5 Given a scenario, implement cybersecurity resilience.",
+        "content": "2.5 Given a scenario, implement cybersecurity resilience.",
+        "position": "13"
+      },
+      {
+        "section": "2.8  Summarize the basics of cryptographic concepts.",
+        "content": "2.8  Summarize the basics of cryptographic concepts.",
+        "position": "15"
+      },
+      {
+        "section": "4.1  Given a scenario, use the appropriate tool to assess",
+        "content": "4.1  Given a scenario, use the appropriate tool to assessorganizational security.",
+        "position": "17"
+      },
+      {
+        "section": "5.1  Compare and contrast various types of controls.",
+        "content": "5.1  Compare and contrast various types of controls.",
+        "position": "23"
+      },
+      {
+        "section": "5.1  Compare and contrast various types of controls.",
+        "content": "**",
+        "position": "27"
+      },
+      {
+        "section": "5.1  Compare and contrast various types of controls.",
+        "content": "Before you dig into some of the details related to IT security, you should have a solid understanding of core security goals. This chapter introduces many of these core goals to provide you with a big picture, and it presents basic risk concepts. Security controls reduce risks, and you’ll learn about different security control categories in this chapter. You’ll be expected to know about many Windows and Linux command-line tools, and this chapter introduces some. Last, this chapter provides details on some relevant logs and logging tools.",
+        "position": "28"
+      },
+      {
+        "section": "Understanding Core Security Goals",
+        "content": "Understanding Core Security GoalsSecurity starts with several principles that organizations include as core security goals. These principles drive many security-related decisions at multiple levels. Understanding these basic concepts will help you create a solid foundation in security. Confidentiality, integrity, and availability form the CIA security triad, which is a model used to guide an organization’s security principles. Each element is essential to address in any security program.",
+        "position": "29"
+      },
+      {
+        "section": "What Is a Use Case?",
+        "content": "What Is a Use Case?",
+        "position": "30"
+      },
+      {
+        "section": "What Is a Use Case?",
+        "content": "CompTIA includes the termuse casein multiple objectives. A use case describes a goal that an organization wants to achieve.",
+        "position": "31"
+      },
+      {
+        "section": "What Is a Use Case?",
+        "content": "Engineers use it in systems analysis and software development to identify and clarify requirements to achieve the goal. A common naming strategy for a use case is in the verb-noun format. As an example, consider a use case named “Place Order.” Different departments within an organization might use it differently, but the use case can still retain the same name.",
+        "position": "32"
+      },
+      {
+        "section": "What Is a Use Case?",
+        "content": "Developers can use the steps in the use case to create software to support the goal. The use case can help marketing personnel understand where they need to focus their efforts to motivate the buyer to place an order. Billing and Shipping departments use it to understand their responsibilities after the customer places the order.",
+        "position": "33"
+      },
+      {
+        "section": "What Is a Use Case?",
+        "content": "Imagine that Lisa wants to place an order via an online e-commerce system. The “Place Order” use case for this might include the following elements:",
+        "position": "34"
+      },
+      {
+        "section": "What Is a Use Case?",
+        "content": "Actors.Lisa is one of the actors. She might have an account and be a registered user with her shipping and billing information in an existing database. Or, she might be a brand-new customer, and her information needs to be collected. Other actors include the billing system that bills her for the order and a fulfillment system that processes and ships the order.",
+        "position": "35"
+      },
+      {
+        "section": "Precondition.",
+        "content": "Precondition.A precondition must occur before the process can start. For example, Lisa needs to select an item to purchase before she can place the order.",
+        "position": "36"
+      },
+      {
+        "section": "Precondition.",
+        "content": "Trigger.A trigger starts the use case. In this case, it could be when Lisa clicks on the shopping cart to begin the purchase process.",
+        "position": "37"
+      },
+      {
+        "section": "Postcondition.",
+        "content": "Postcondition.Postconditions occur after the actor triggers the process. In this case, Lisa’s order is placed into the system after she completes the purchase. She’ll receive an acknowledgment for her order, the Billing",
+        "position": "38"
+      },
+      {
+        "section": "Postcondition.",
+        "content": "department may take additional steps to bill her (if she wasn’t billed during the purchase process), and the",
+        "position": "39"
+      },
+      {
+        "section": "Postcondition.",
+        "content": "Shipping department will take steps to ship the product.",
+        "position": "40"
+      },
+      {
+        "section": "Normal flow.",
+        "content": "Normal flow.A use case typically lists each of the steps in a specific order. In this example, you might see a dozen steps that start when Lisa picks an item to order and end when she completes the order and exits the",
+        "position": "41"
+      },
+      {
+        "section": "Normal flow.",
+        "content": "purchase system.",
+        "position": "42"
+      },
+      {
+        "section": "Alternate flow.",
+        "content": "Alternate flow.All purchases won’t be the same. For example, instead of using existing billing and shipping information, Lisa might want to use a different credit card or a different shipping address. It’s also possible for Lisa to change her mind and abandon the process before",
+        "position": "43"
+      },
+      {
+        "section": "Alternate flow.",
+        "content": "completing the purchase or even cancel the purchase",
+        "position": "44"
+      },
+      {
+        "section": "Alternate flow.",
+        "content": "after completing the process.",
+        "position": "45"
+      },
+      {
+        "section": "Alternate flow.",
+        "content": "Note that these are not the only possible elements in a use case. There are many more. However, you don’t need to be an expert in project management to understand a use case’s overall concept. Project management experts typically have thousands of hours developing, working with, and analyzing use cases. However, the CompTIA Security+ exam doesn’t require you to be a project management expert or to know all the elements of use cases. It does require you to understand the basic concepts of a use case.",
+        "position": "46"
+      },
+      {
+        "section": "Alternate flow.",
+        "content": "The following sections discuss some common use cases related to supporting confidentiality and integrity.",
+        "position": "47"
+      },
+      {
+        "section": "Ensure Confidentiality",
+        "content": "Ensure Confidentiality",
+        "position": "48"
+      },
+      {
+        "section": "Confidentiality",
+        "content": "Confidentialityprevents the unauthorized disclosure of data. In other words, authorized personnel can access the data, but unauthorized personnel cannot access it. You can ensure confidentiality using several different methods discussed in the following sections.",
+        "position": "49"
+      },
+      {
+        "section": "Confidentiality",
+        "content": "Encryption",
+        "position": "50"
+      },
+      {
+        "section": "Confidentiality",
+        "content": "Encryption scrambles data to make it unreadable by",
+        "position": "51"
+      },
+      {
+        "section": "Confidentiality",
+        "content": "unauthorized personnel. Authorized personnel can decrypt the data to access it, but encryption techniques make it extremely difficult for unauthorized personnel to access encrypted data. Chapter 10,",
+        "position": "52"
+      },
+      {
+        "section": "Confidentiality",
+        "content": "“Understanding Cryptography and PKI,” covers encryption in much more depth, including commonly used encryption algorithms like Advanced Encryption Standard (AES).",
+        "position": "53"
+      },
+      {
+        "section": "Confidentiality",
+        "content": "As an example, imagine you need to transmit Personally Identifiable Information (PII), such as medical information or credit card data via email. You wouldn’t want any unauthorized personnel to access this data, but once you click Send, you’re no longer in control of the data. However, if you encrypt the email before you send it, you protect the data’s confidentiality as it travels over the network.",
+        "position": "54"
+      },
+      {
+        "section": "Access Controls",
+        "content": "Access Controls",
+        "position": "55"
+      },
+      {
+        "section": "Access Controls",
+        "content": "Identification, authentication, and authorization provide access controls and help ensure that only authorized personnel can access data. Imagine that you want to grant Maggie access to some data, but you don’t want Homer to access the same data. You use access controls to grant and restrict access. The following list introduces key elements of access controls:",
+        "position": "56"
+      },
+      {
+        "section": "Identification.",
+        "content": "Identification.Users claim an identity with a unique username. For example, both Maggie and Homer have",
+        "position": "57"
+      },
+      {
+        "section": "Identification.",
+        "content": "separate user accounts identified with unique",
+        "position": "58"
+      },
+      {
+        "section": "Identification.",
+        "content": "usernames. When Maggie uses her account, she is",
+        "position": "59"
+      },
+      {
+        "section": "Identification.",
+        "content": "claiming the identity of her account.",
+        "position": "60"
+      },
+      {
+        "section": "Authentication.",
+        "content": "Authentication.Users prove their identity with authentication, such as with a password. For example, Maggie knows her password, but no one else should",
+        "position": "61"
+      },
+      {
+        "section": "Authentication.",
+        "content": "know it. When she logs on to her account with her",
+        "position": "62"
+      },
+      {
+        "section": "Authentication.",
+        "content": "username and password, she claims her account’s",
+        "position": "63"
+      },
+      {
+        "section": "Authentication.",
+        "content": "identity and proves her identity with the password.",
+        "position": "64"
+      },
+      {
+        "section": "Authorization.",
+        "content": "Authorization.Next, you can grant or restrict access to resources using an authorization method, such as",
+        "position": "65"
+      },
+      {
+        "section": "Authorization.",
+        "content": "permissions. For example, you can grant Maggie’s",
+        "position": "66"
+      },
+      {
+        "section": "Authorization.",
+        "content": "account full access to some files and folders. Similarly, you can ensure that Homer doesn’t have any",
+        "position": "67"
+      },
+      {
+        "section": "Authorization.",
+        "content": "permissions to access the data.",
+        "position": "68"
+      },
+      {
+        "section": "Authorization.",
+        "content": "Chapter 2, “Understanding Identity and Access Management,”",
+        "position": "69"
+      },
+      {
+        "section": "Authorization.",
+        "content": "covers these topics in more depth.",
+        "position": "70"
+      },
+      {
+        "section": "Authorization.",
+        "content": "Confidentiality ensures that data is only viewable by authorized users.",
+        "position": "72"
+      },
+      {
+        "section": "Authorization.",
+        "content": "The best way to protect the confidentiality of data is by encrypting it.",
+        "position": "73"
+      },
+      {
+        "section": "Authorization.",
+        "content": "This includes any type of data, such as PII, data in databases, and data on mobile devices. Access controls help protect confidentiality by restricting access.",
+        "position": "74"
+      },
+      {
+        "section": "Provide Integrity",
+        "content": "Provide Integrity",
+        "position": "75"
+      },
+      {
+        "section": "Provide Integrity",
+        "content": "Integrityprovides assurances that data has not changed. This includes ensuring that no one has modified, tampered with, or corrupted the data. Ideally, only authorized users can modify data.",
+        "position": "76"
+      },
+      {
+        "section": "Provide Integrity",
+        "content": "However, there are times when unauthorized or unintended changes occur. This can be from unauthorized users, from malicious software (malware), and through system and human errors. When this happens, the data has lost integrity.",
+        "position": "77"
+      },
+      {
+        "section": "Provide Integrity",
+        "content": "You can use hashing techniques to enforce integrity. Chapter 10",
+        "position": "78"
+      },
+      {
+        "section": "Provide Integrity",
+        "content": "discusses the relevant hashing algorithms, such as the various versions of the Secure Hash Algorithm (SHA). Briefly, a hash is simply a number created by executing a hashing algorithm against data, such as a file or message. A hashing algorithm creates a fixed-length, irreversible output. If the data never changes, the resulting hash will always be the same. By comparing hashes created at two different times, you can determine if the original data is still the same. If the hashes are the same, the data is the same. If the hashes are different, the data has changed.",
+        "position": "79"
+      },
+      {
+        "section": "Provide Integrity",
+        "content": "For example, imagine Homer is sending a message to Marge and they both want assurances that the message retains integrity.",
+        "position": "80"
+      },
+      {
+        "section": "Provide Integrity",
+        "content": "Homer’s message is, “The price is $19.99.” He creates a hash of this message. For simplicity’s sake, imagine the hash is 123. He then sends both the message and the hash to Marge.",
+        "position": "81"
+      },
+      {
+        "section": "Provide Integrity",
+        "content": "Marge receives both the message and the hash. She (or software on her computer) can calculate the hash on the received message and compare her hash with the hash that Homer sent. If the hash of the received message is 123 (the same as the hash of the sent message), she knows the message hasn’t lost data integrity.",
+        "position": "82"
+      },
+      {
+        "section": "Provide Integrity",
+        "content": "However, if the hash of the received message is something different, such as 456, she knows that the message she received is not the same as Homer’s message. Data integrity is lost.",
+        "position": "83"
+      },
+      {
+        "section": "Provide Integrity",
+        "content": "A variation in the hashes doesn’t tell you what modified the message. It only tells you that the message has been modified. This lets you know that you shouldn’t trust the integrity of the message.",
+        "position": "84"
+      },
+      {
+        "section": "Provide Integrity",
+        "content": "You can use hashes with messages, such as emails, and any other type of data files. However, when you look at a fixed-length hash, you can’t tell if it was created from a message, a file, or another data source.",
+        "position": "85"
+      },
+      {
+        "section": "Provide Integrity",
+        "content": "Hashing techniques can also verify that integrity is maintained when files are downloaded or transferred. Some programs can automatically check hashes and determine if a file loses even a single bit during the download process. The program performing the download will detect it by comparing the source hash with the destination hash. If a program detects that the hashes are different, it knows that integrity has been lost and reports the problem to the user.",
+        "position": "86"
+      },
+      {
+        "section": "Provide Integrity",
+        "content": "As another example, a web site administrator can calculate and post the hash of a file on a web site. Users can manually calculate the hash of the file after downloading it and compare the hash with the posted hash. If a virus infects a file on the web server, the hash of the infected file would be different from the hash of the original file (and the hash posted on the web site). You can use freeware such asmd5sum.exeto calculate MD5 hashes. If you want to see this in action, check out the Creating and Comparing Hashes Lab in the",
+        "position": "87"
+      },
+      {
+        "section": "Provide Integrity",
+        "content": "online exercises for this book athttps://greatadministrator.com/sy0-",
+        "position": "88"
+      },
+      {
+        "section": "Provide Integrity",
+        "content": "601-labs/.",
+        "position": "89"
+      },
+      {
+        "section": "Provide Integrity",
+        "content": "Integrity verifies that data has not been modified. Loss of integrity can occur through unauthorized or unintended changes. Hashing algorithms, such as SHA, calculate hashes to verify integrity. A hash is simply a number created by applying the algorithm to a file or message at different times. By comparing the hashes, you can verify integrity has been maintained.",
+        "position": "91"
+      },
+      {
+        "section": "Increase Availability",
+        "content": "Increase Availability",
+        "position": "92"
+      },
+      {
+        "section": "Availability",
+        "content": "Availabilityindicates that data and services are available when needed. For some organizations, this simply means that the data and services must be available between 8:00 a.m. and 5:00 p.m., Monday through Friday. For other organizations, this means they must be available 24 hours a day, 7 days a week, 365 days a year.",
+        "position": "93"
+      },
+      {
+        "section": "Availability",
+        "content": "Organizations commonly implement redundancy and fault-tolerant methods to ensure high levels of availability for key systems.",
+        "position": "94"
+      },
+      {
+        "section": "Availability",
+        "content": "Additionally, organizations ensure systems stay up to date with current patches to ensure that software bugs don’t affect their availability.",
+        "position": "95"
+      },
+      {
+        "section": "Redundancy and Fault Tolerance",
+        "content": "Redundancy and Fault Tolerance",
+        "position": "96"
+      },
+      {
+        "section": "Redundancy and Fault Tolerance",
+        "content": "Redundancyadds duplication to critical systems and provides",
+        "position": "97"
+      },
+      {
+        "section": "fault tolerance",
+        "content": "fault tolerance. If a critical component has a fault, the redundancy's duplication allows the service to continue without interruption. In other words, a system with fault tolerance can suffer a fault, but it can tolerate it and continue to operate.",
+        "position": "98"
+      },
+      {
+        "section": "fault tolerance",
+        "content": "A common goal of fault tolerance and redundancy techniques is to remove each single point of failure (SPOF). If an SPOF fails, the entire system can fail. For example, if a server has a single drive, the drive is an SPOF because its failure takes down the server.",
+        "position": "99"
+      },
+      {
+        "section": "fault tolerance",
+        "content": "Chapter 9, “Implementing Controls to Protect Assets,” covers many fault tolerance and redundancy techniques in more depth. As an introduction, here are some common examples:",
+        "position": "100"
+      },
+      {
+        "section": "Disk redundancies.",
+        "content": "Disk redundancies.Fault-tolerant disks, such as RAID-1",
+        "position": "101"
+      },
+      {
+        "section": "Disk redundancies.",
+        "content": "(mirroring), RAID-5 (striping with parity), and RAID-10",
+        "position": "102"
+      },
+      {
+        "section": "Disk redundancies.",
+        "content": "(striping with a mirror), allow a system to continue to operate even if a disk fails.",
+        "position": "103"
+      },
+      {
+        "section": "Server redundancies.",
+        "content": "Server redundancies.Failover clusters include redundant servers and ensure a service will continue to operate, even if a server fails. In a failover cluster, the service switches from the failed server in a cluster to an operational server in the same cluster. Virtualization can",
+        "position": "104"
+      },
+      {
+        "section": "Server redundancies.",
+        "content": "also increase the availability of servers by reducing unplanned downtime.",
+        "position": "105"
+      },
+      {
+        "section": "Network redundancies.",
+        "content": "Network redundancies.Load balancing uses multiple servers to support a single service, such as a high-volume web site. Network interface card (NIC) teaming can provide both redundancy support and increased",
+        "position": "106"
+      },
+      {
+        "section": "Network redundancies.",
+        "content": "bandwidth.",
+        "position": "107"
+      },
+      {
+        "section": "Power redundancies.",
+        "content": "Power redundancies.Uninterruptible power supplies (UPSs) and power generators can provide power to key systems even if commercial power fails.",
+        "position": "108"
+      },
+      {
+        "section": "Power redundancies.",
+        "content": "Availability ensures that systems are up and operational when needed and often addresses single points of failure. You can increase availability by adding fault tolerance and redundancies, such as RAID, failover clusters, backups, and generators.",
+        "position": "110"
+      },
+      {
+        "section": "Scalability and Elasticity",
+        "content": "Scalability and Elasticity",
+        "position": "111"
+      },
+      {
+        "section": "Scalability and Elasticity",
+        "content": "Both scalability and elasticity contribute to high availability. They allow systems to scale up by adding additional hardware resources such as memory, processing power, bandwidth capability, and/or drive space. They also allow systems to scale out by adding additional nodes or servers. Just as systems can scale up and out, they can also scale down or in by removing the additional resources or nodes. The primary difference is that static systems are scaled up or out manually, while dynamic systems use elasticity to scale up or out.",
+        "position": "112"
+      },
+      {
+        "section": "Scalability",
+        "content": "Scalabilityis a system's ability to handle increased workload either by scaling up or by scaling out. As an example, a server may have 16 GB of random access memory (RAM) installed.",
+        "position": "113"
+      },
+      {
+        "section": "Scalability",
+        "content": "Administrators can scale the system up by manually adding an additional 16 GB of RAM, giving it 32 GB. However, there is typically a limit to scalability based on the system. For example, a server may only support 32 GB of RAM. Once it has 32 GB of RAM, you can no longer scale up the RAM. A key here is that the additional resources are added manually.",
+        "position": "114"
+      },
+      {
+        "section": "Scalability",
+        "content": "Elasticityis the ability of a system to handle an increased workload by dynamically scaling up or scaling out as the need arises. For example, a system may add more memory or more processors when it suddenly experiences high demand. When the workload decreases, the elasticity allows the system to dynamically remove the additional resources. Think of a rubber band. Pull it, and it automatically stretches, but let it go, and it returns to its original size.",
+        "position": "115"
+      },
+      {
+        "section": "Scalability",
+        "content": "Cloud resources typically have elasticity capabilities allowing them to adapt to this increased and decreased demand on the fly. To consumers, the elasticity of cloud resources often appears to be unlimited.",
+        "position": "116"
+      },
+      {
+        "section": "Scalability",
+        "content": "Patching",
+        "position": "117"
+      },
+      {
+        "section": "Scalability",
+        "content": "Another method of ensuring systems stay available is by keeping them up to date with patches. Software bugs cause a wide range of problems, including security issues and even random crashes. When software vendors discover the bugs, they develop and release code that patches or resolves these problems.",
+        "position": "118"
+      },
+      {
+        "section": "Scalability",
+        "content": "Organizations commonly implement patch management programs to ensure that systems stay up to date with current patches. Chapter 5,",
+        "position": "119"
+      },
+      {
+        "section": "Scalability",
+        "content": "“Securing Hosts and Data,” covers patching and patch management in greater depth.",
+        "position": "120"
+      },
+      {
+        "section": "Scalability",
+        "content": "Redundancy and fault tolerance methods increase the availability of systems and data. Scalability refers to manually adding or removing resources to a system to scale it up or out. Elasticity refers to dynamically adding or removing resources to a system to scale it.",
+        "position": "122"
+      },
+      {
+        "section": "Understanding Resiliency",
+        "content": "Understanding Resiliency",
+        "position": "123"
+      },
+      {
+        "section": "Understanding Resiliency",
+        "content": "A current trend is to increase the resiliency of systems rather than seek the highest possible availability. This ensures that systems are reliable but without the high cost associated with highly available systems. As an example, it’s possible to achieve 99.999 percent uptime (five nines) with systems. However, this requires eliminating",
+        "position": "124"
+      },
+      {
+        "section": "Understanding Resiliency",
+        "content": "every possible SPOF and adding multiple redundancies. These steps raise the total cost of ownership (TCO) significantly.",
+        "position": "125"
+      },
+      {
+        "section": "Understanding Resiliency",
+        "content": "Resiliencymethods help systems heal themselves or recover from faults with minimal downtime. They often use similar techniques that a highly available system uses. As an example, a system using resiliency methods may regularly perform and test full backups, have backup power sources (such as an uninterruptible power supply or generators), network interface card (NIC) teaming, or redundant disk subsystems. If power fails, or one of the NICs stops receiving traffic, or one of the disk drives fails, the system can quickly recover.",
+        "position": "126"
+      },
+      {
+        "section": "Understanding Resiliency",
+        "content": "Also, resiliency methods expect components to retry failed processes. If it fails at first, it tries again. For example, imagine a web server is slower than expected for some reason or returns error messages. You may not know why it slowed down or replied with the error message. However, the system will take steps to recover, and if the web browser requests the page again, it will succeed. Some web browsers do this automatically. For example, if you lose Internet access and visitgoogle.comwith the Chrome browser, it fails.",
+        "position": "127"
+      },
+      {
+        "section": "Understanding Resiliency",
+        "content": "However, when you restore your Internet access, Chrome automatically recovers and shows the Google home page.",
+        "position": "128"
+      },
+      {
+        "section": "Understanding Resiliency",
+        "content": "Network protocols have implemented this concept for a long time. When using Transmission Control Protocol (TCP), packets may fail to reach the destination. If that happens, TCP processes simply ask the source to resend it.",
+        "position": "129"
+      },
+      {
+        "section": "Resource Versus Security Constraints",
+        "content": "Resource Versus Security Constraints",
+        "position": "130"
+      },
+      {
+        "section": "Resource Versus Security Constraints",
+        "content": "Organizations frequently need to balance resource availability with security constraints. Consider using encryption to maintain the confidentiality of data. If this is possible, why not just encrypt all the data? The reason is that encryption consumes resources.",
+        "position": "131"
+      },
+      {
+        "section": "Resource Versus Security Constraints",
+        "content": "As an example, the above paragraph is about 260 characters.",
+        "position": "132"
+      },
+      {
+        "section": "Resource Versus Security Constraints",
+        "content": "Encrypted, it is about 360 characters. That’s an increase of about 40",
+        "position": "133"
+      },
+      {
+        "section": "Resource Versus Security Constraints",
+        "content": "percent, which is typical with many encryption methods. If a company decides to encrypt all data, it will need approximately 40",
+        "position": "134"
+      },
+      {
+        "section": "Resource Versus Security Constraints",
+        "content": "percent more disk space to store it. Additionally, when processing the data, it consumes more memory and processing power to encrypt and decrypt the data, effectively slowing down applications.",
+        "position": "135"
+      },
+      {
+        "section": "Resource Versus Security Constraints",
+        "content": "Security experts might say the cost for additional resources is worth it, but executives looking to increase the company’s value don’t. Instead, executives have a responsibility to minimize costs without sacrificing security. They do this by looking for the best balance between resource costs and security needs.",
+        "position": "136"
+      },
+      {
+        "section": "Introducing Basic Risk Concepts",
+        "content": "Introducing Basic Risk Concepts",
+        "position": "137"
+      },
+      {
+        "section": "Introducing Basic Risk Concepts",
+        "content": "One of the basic goals of implementing IT security is to reduce risk. Because risk is so important and so many chapters refer to elements of risk, it’s worth providing a short introduction here.",
+        "position": "138"
+      },
+      {
+        "section": "Introducing Basic Risk Concepts",
+        "content": "Riskis the possibility or likelihood of a threat exploiting a vulnerability resulting in a loss. Athreatis any circumstance or event that has the potential to compromise confidentiality, integrity, or availability. Avulnerabilityis a weakness. It can be a weakness in the hardware, the software, the configuration, or even the users operating the system.",
+        "position": "139"
+      },
+      {
+        "section": "security incident",
+        "content": "If a threat (such as an attacker) exploits a vulnerability, it can result in a security incident. Asecurity incidentis an adverse event or series of events that can negatively affect the confidentiality, integrity, or availability of an organization’s information technology (IT) systems and data. This includes intentional attacks, malicious software (malware) infections, accidental data loss, and much more.",
+        "position": "140"
+      },
+      {
+        "section": "security incident",
+        "content": "Threats can come from inside an organization, such as from a disgruntled employee (also known as a malicious insider). They can come from outside the organization, such as from an attacker anywhere in the world with access to the Internet. Threats can be natural, such as hurricanes, tsunamis, or tornadoes, or human-made, such as malware written by a criminal. Threats can be intentional, such as from attackers, or accidental, such as from employee mistakes or system errors.",
+        "position": "141"
+      },
+      {
+        "section": "Risk mitigation",
+        "content": "Reducing risk is also known as risk mitigation.Risk mitigation",
+        "position": "142"
+      },
+      {
+        "section": "Risk mitigation",
+        "content": "reduces the chances that a threat will exploit a vulnerability. You reduce risks by implementing controls (also called countermeasures and safeguards), and many of the actions described throughout this book are different types of controls. You can’t prevent most threats.",
+        "position": "143"
+      },
+      {
+        "section": "Risk mitigation",
+        "content": "For example, you can’t stop a tornado or prevent a criminal from writing malware. However, you can reduce risk by reducing vulnerabilities to the threat or reducing the threat’s impact.",
+        "position": "144"
+      },
+      {
+        "section": "Risk mitigation",
+        "content": "For example, access controls (starting with authentication) ensure that only authorized personnel can access specific areas,",
+        "position": "145"
+      },
+      {
+        "section": "Risk mitigation",
+        "content": "systems, or data. If employees become disgruntled and want to cause harm, access controls reduce the amount of potential damage by reducing what they can access. If a natural disaster hits, business continuity and disaster recovery plans help reduce the impact.",
+        "position": "146"
+      },
+      {
+        "section": "Risk mitigation",
+        "content": "Similarly, antivirus software prevents the impact of any malware by intercepting it before it causes any harm.",
+        "position": "147"
+      },
+      {
+        "section": "Risk mitigation",
+        "content": "Risk is the likelihood that a threat will exploit a vulnerability. Risk mitigation reduces the chances that a threat will exploit a vulnerability or reduces the risk’s impact by implementing security controls.",
+        "position": "149"
+      },
+      {
+        "section": "Understanding Security Controls",
+        "content": "Understanding Security Controls",
+        "position": "150"
+      },
+      {
+        "section": "Understanding Security Controls",
+        "content": "There are hundreds, perhaps thousands, of security controls that organizations can implement to reduce risk. The good news is that you don’t need to be an expert on all the possible security controls to pass the CompTIA Security+ exam. However, you do need to have a basic understanding of control categories and control types.",
+        "position": "151"
+      },
+      {
+        "section": "Understanding Security Controls",
+        "content": "CompTIA lists the following control categories in the objectives:",
+        "position": "152"
+      },
+      {
+        "section": "Managerial controls",
+        "content": "Managerial controlsare primarily administrative in function. They are typically documented in an",
+        "position": "153"
+      },
+      {
+        "section": "Managerial controls",
+        "content": "organization’s security policy and focus on managing risk.",
+        "position": "154"
+      },
+      {
+        "section": "Operational controls",
+        "content": "Operational controlshelp ensure that the day-to-day operations of an organization comply with the security policy. People implement them.",
+        "position": "155"
+      },
+      {
+        "section": "Technical controls",
+        "content": "Technical controlsuse technology such as hardware, software, and firmware to reduce vulnerabilities.",
+        "position": "156"
+      },
+      {
+        "section": "Technical controls",
+        "content": "Security controls are categorized as managerial (documented in written policies), operational (performed in day-to-day operations), or technical (implemented with technology).",
+        "position": "158"
+      },
+      {
+        "section": "Technical controls",
+        "content": "CompTIA also lists the following control types in the objectives:",
+        "position": "159"
+      },
+      {
+        "section": "Preventive controls",
+        "content": "Preventive controlsattempt to prevent an incident from occurring.",
+        "position": "160"
+      },
+      {
+        "section": "Detective controls",
+        "content": "Detective controlsattempt to detect incidents after they have occurred.",
+        "position": "161"
+      },
+      {
+        "section": "Corrective controls",
+        "content": "Corrective controlsattempt to reverse the impact of an incident.",
+        "position": "162"
+      },
+      {
+        "section": "Deterrent controls",
+        "content": "Deterrent controlsattempt to discourage individuals from causing an incident.",
+        "position": "163"
+      },
+      {
+        "section": "Compensating controls",
+        "content": "Compensating controlsare alternative controls used when a primary control is not feasible.",
+        "position": "164"
+      },
+      {
+        "section": "Physical controls",
+        "content": "Physical controlsrefer to controls you can physically touch.",
+        "position": "165"
+      },
+      {
+        "section": "NIST and SP 800 Documents",
+        "content": "NIST and SP 800 Documents",
+        "position": "166"
+      },
+      {
+        "section": "NIST and SP 800 Documents",
+        "content": "The National Institute of Standards and Technology (NIST) is a part of the U.S. Department of Commerce, and it includes a Computer Security Division hosting the Information Technology Laboratory (ITL). The ITL publishes Special Publications (SPs) in the 800 series that are of general interest to the computer security community.",
+        "position": "167"
+      },
+      {
+        "section": "NIST and SP 800 Documents",
+        "content": "Many IT security professionals use these documents as references to design secure IT systems and networks. Additionally, many security-related certifications (beyond the CompTIA Security+",
+        "position": "168"
+      },
+      {
+        "section": "NIST and SP 800 Documents",
+        "content": "certification) also reference the SP 800 documents both directly and indirectly.",
+        "position": "169"
+      },
+      {
+        "section": "NIST and SP 800 Documents",
+        "content": "SP 800-53 Revision 5, “Security and Privacy Controls for Information Systems and Organizations,” includes a wealth of information on security controls. It includes three chapters that discuss security controls followed by three appendixes. Appendix C",
+        "position": "170"
+      },
+      {
+        "section": "NIST and SP 800 Documents",
+        "content": "is a security control catalog that provides details on hundreds (maybe thousands) of individual security controls, divided into 20",
+        "position": "171"
+      },
+      {
+        "section": "NIST and SP 800 Documents",
+        "content": "different families.",
+        "position": "172"
+      },
+      {
+        "section": "NIST and SP 800 Documents",
+        "content": "Each of these families includes multiple groups. As an example, the Access Control family (AC) includes 25 different groups (AC-1",
+        "position": "173"
+      },
+      {
+        "section": "NIST and SP 800 Documents",
+        "content": "through AC-25). Many of these groups list individual controls and provide details on how to implement them. As an example, AC-2",
+        "position": "174"
+      },
+      {
+        "section": "NIST and SP 800 Documents",
+        "content": "(Account Management) identifies multiple controls (as a. through l.) followed by a discussion on these controls.",
+        "position": "175"
+      },
+      {
+        "section": "NIST and SP 800 Documents",
+        "content": "It’s worth noting that earlier versions of SP 800-53 attempted to identify every control as managerial, operational, or technical.",
+        "position": "176"
+      },
+      {
+        "section": "NIST and SP 800 Documents",
+        "content": "However, many controls included characteristics from more than just one of these classifications. NIST removed these references.",
+        "position": "177"
+      },
+      {
+        "section": "NIST and SP 800 Documents",
+        "content": "If you’re interested in pursuing other security-related certifications or making IT security a career, the SP 800 documents are well worth your time. You can download SP 800-53 Revision 4",
+        "position": "178"
+      },
+      {
+        "section": "NIST and SP 800 Documents",
+        "content": "and other SP 800 documents at",
+        "position": "179"
+      },
+      {
+        "section": "NIST and SP 800 Documents",
+        "content": "https://csrc.nist.gov/publications/PubsSPs.html.",
+        "position": "180"
+      },
+      {
+        "section": "Managerial Controls",
+        "content": "Managerial Controls",
+        "position": "181"
+      },
+      {
+        "section": "Managerial Controls",
+        "content": "Managerial controls are primarily administrative in function and are typically documented in an organization’s written security policy.",
+        "position": "182"
+      },
+      {
+        "section": "Managerial Controls",
+        "content": "They use planning and assessment methods to provide an ongoing review of the organization’s ability to reduce and manage risk.",
+        "position": "183"
+      },
+      {
+        "section": "Managerial Controls",
+        "content": "Chapter 8, “Using Risk Management Tools,” covers vulnerability assessments and penetration tests, which fall into this category.",
+        "position": "184"
+      },
+      {
+        "section": "Managerial Controls",
+        "content": "For example, two common managerial controls are:",
+        "position": "185"
+      },
+      {
+        "section": "Risk assessments.",
+        "content": "Risk assessments.These help organizations quantify and qualify risks within an organization so that they can focus on the serious risks. For example, a quantitative risk assessment uses cost and asset values to quantify risks based on monetary values. A qualitative risk",
+        "position": "186"
+      },
+      {
+        "section": "Risk assessments.",
+        "content": "assessment uses judgments to categorize risks based on probability and impact.",
+        "position": "187"
+      },
+      {
+        "section": "Vulnerability assessments.",
+        "content": "Vulnerability assessments.A vulnerability assessment attempts to discover current vulnerabilities. When",
+        "position": "188"
+      },
+      {
+        "section": "Vulnerability assessments.",
+        "content": "necessary, additional controls are implemented to reduce the risk from these vulnerabilities.",
+        "position": "189"
+      },
+      {
+        "section": "Operational Controls",
+        "content": "Operational Controls",
+        "position": "190"
+      },
+      {
+        "section": "Operational Controls",
+        "content": "Operational controls help ensure that the day-to-day operations of an organization comply with their overall security plan. These are controls that are primarily implemented and executed by people instead of systems. Operational controls include the following families:",
+        "position": "191"
+      },
+      {
+        "section": "Awareness and training.",
+        "content": "Awareness and training.The importance of training to reduce risks cannot be overstated. Training helps users maintain password security, follow a clean desk policy, understand threats such as phishing and malware, and much more.",
+        "position": "192"
+      },
+      {
+        "section": "Configuration management.",
+        "content": "Configuration management.Configuration",
+        "position": "193"
+      },
+      {
+        "section": "Configuration management.",
+        "content": "management often uses baselines to ensure that",
+        "position": "194"
+      },
+      {
+        "section": "Configuration management.",
+        "content": "systems start in a secure, hardened state. Change",
+        "position": "195"
+      },
+      {
+        "section": "Configuration management.",
+        "content": "management helps ensure that changes don’t result in unintended configuration errors. Chapter 5 covers",
+        "position": "196"
+      },
+      {
+        "section": "Configuration management.",
+        "content": "change and configuration management in more detail.",
+        "position": "197"
+      },
+      {
+        "section": "Media protection.",
+        "content": "Media protection.Media includes physical media such as USB flash drives, external and internal drives, and backup tapes.",
+        "position": "198"
+      },
+      {
+        "section": "Physical and environmental protection.",
+        "content": "Physical and environmental protection.This includes physical controls such as cameras, door locks, and",
+        "position": "199"
+      },
+      {
+        "section": "Physical and environmental protection.",
+        "content": "environmental controls such as heating and ventilation systems.",
+        "position": "200"
+      },
+      {
+        "section": "Physical and environmental protection.",
+        "content": "Managerial controls are administrative in function and documented in security policies. Operational controls are implemented by people who perform the day-to-day operations to comply with an organization’s overall security plan.",
+        "position": "202"
+      },
+      {
+        "section": "Technical Controls",
+        "content": "Technical Controls",
+        "position": "203"
+      },
+      {
+        "section": "Technical Controls",
+        "content": "Technical controls use technology such as hardware, software, and firmware to reduce vulnerabilities. An administrator installs and configures a technical control, and the technical control then provides the protection automatically. Throughout this book, you’ll come across several examples of technical controls. The following list provides a few examples:",
+        "position": "204"
+      },
+      {
+        "section": "Encryption.",
+        "content": "Encryption.Encryption is a strong technical control used to protect the confidentiality of data. This includes data transferred over a network and data stored on devices, such as servers, desktop computers, and mobile devices.",
+        "position": "205"
+      },
+      {
+        "section": "Antivirus software.",
+        "content": "Antivirus software.Once installed, the antivirus software provides protection against malware infection.",
+        "position": "206"
+      },
+      {
+        "section": "Antivirus software.",
+        "content": "Chapter 6, “Comparing Threats, Vulnerabilities, and",
+        "position": "207"
+      },
+      {
+        "section": "Antivirus software.",
+        "content": "Common Attacks,” covers malware and antivirus software in more depth.",
+        "position": "208"
+      },
+      {
+        "section": "Intrusion detection systems (IDSs) and intrusion",
+        "content": "Intrusion detection systems (IDSs) and intrusion",
+        "position": "209"
+      },
+      {
+        "section": "prevention systems (IPSs).",
+        "content": "prevention systems (IPSs).IDSs and IPSs can monitor a network or host for intrusions and provide ongoing protection against various threats. Chapter 4, “Securing Your Network,” covers different types of IDSs and IPSs.",
+        "position": "210"
+      },
+      {
+        "section": "prevention systems (IPSs).",
+        "content": "Firewalls.Network firewalls restrict network traffic going in and out of a network. Chapter 3, “Exploring Network Technologies and Tools,” covers firewalls in more depth.",
+        "position": "211"
+      },
+      {
+        "section": "Least privilege.",
+        "content": "Least privilege.The least privilege principle specifies that individuals or processes are granted only the",
+        "position": "212"
+      },
+      {
+        "section": "Least privilege.",
+        "content": "privileges they need to perform their assigned tasks or functions, but no more. Privileges are a combination of rights and permissions.",
+        "position": "213"
+      }
+    ],
+    "remember_this": [
+      {
+        "content": "Confidentiality ensures that data is only viewable by authorized users. The best way to protect the confidentiality of data is by encrypting it. This includes any type of data, such as PII, data in databases, and data on mobile devices. Access controls help protect confidentiality by restricting access.",
+        "related_topic": ""
+      },
+      {
+        "content": "Integrity verifies that data has not been modified. Loss of integrity can occur through unauthorized or unintended changes. Hashing algorithms, such as SHA, calculate hashes to verify integrity. A hash is simply a number created by applying the algorithm to a file or message at different times. By comparing the hashes, you can verify integrity has been maintained.",
+        "related_topic": ""
+      },
+      {
+        "content": "Availability ensures that systems are up and operational when needed and often addresses single points of failure. You can increase availability by adding fault tolerance and redundancies, such as RAID, failover clusters, backups, and generators.",
+        "related_topic": "Power redundancies."
+      },
+      {
+        "content": "Redundancy and fault tolerance methods increase the availability of systems and data. Scalability refers to manually adding or removing resources to a system to scale it up or out. Elasticity refers to dynamically adding or removing resources to a system to scale it.",
+        "related_topic": ""
+      },
+      {
+        "content": "Risk is the likelihood that a threat will exploit a vulnerability. Risk mitigation reduces the chances that a threat will exploit a vulnerability or reduces the risk’s impact by implementing security controls.",
+        "related_topic": ""
+      },
+      {
+        "content": "Security controls are categorized as managerial (documented in written policies), operational (performed in day-to-day operations), or technical (implemented with technology). CompTIA also lists the following control types in the objectives:",
+        "related_topic": "Technical controls"
+      },
+      {
+        "content": "Managerial controls are administrative in function and documented in security policies. Operational controls are implemented by people who perform the day-to-day operations to comply with an organization’s overall security plan.",
+        "related_topic": ""
+      }
+    ],
+    "key_terms": {
+      "CompTIA Security+ objectives covered in this chapter:": {
+        "definition": "",
+        "context": ""
+      },
+      "What Is a Use Case?": {
+        "definition": "",
+        "context": ""
+      },
+      "use case": {
+        "definition": "CompTIA includes the termin multiple objectives. A  describes a goal that an organization wants to achieve.",
+        "context": ""
+      },
+      "Ensure Confidentiality": {
+        "definition": "",
+        "context": ""
+      },
+      "Confidentiality": {
+        "definition": "prevents the unauthorized disclosure of data. In other words, authorized personnel can access the data, but unauthorized personnel cannot access it. You can ensure confidentiality using several different methods discussed in the following sections.",
+        "context": ""
+      },
+      "Provide Integrity": {
+        "definition": "",
+        "context": ""
+      },
+      "Integrity": {
+        "definition": "provides assurances that data has not changed. This includes ensuring that no one has modified, tampered with, or corrupted the data. Ideally, only authorized users can modify data.",
+        "context": ""
+      },
+      "Increase Availability": {
+        "definition": "",
+        "context": ""
+      },
+      "Availability": {
+        "definition": "indicates that data and services are available when needed. For some organizations, this simply means that the data and services must be available between 8:00 a.m. and 5:00 p.m., Monday through Friday. For other organizations, this means they must be available 24 hours a day, 7 days a week, 365 days a year.",
+        "context": ""
+      },
+      "Redundancy": {
+        "definition": "adds duplication to critical systems and provides",
+        "context": ""
+      },
+      "fault tolerance": {
+        "definition": ". If a critical component has a fault, the redundancy's duplication allows the service to continue without interruption. In other words, a system with  can suffer a fault, but it can tolerate it and continue to operate.",
+        "context": ""
+      },
+      "Scalability": {
+        "definition": "is a system's ability to handle increased workload either by scaling up or by scaling out. As an example, a server may have 16 GB of random access memory (RAM) installed.",
+        "context": ""
+      },
+      "Elasticity": {
+        "definition": "is the ability of a system to handle an increased workload by dynamically scaling up or scaling out as the need arises. For example, a system may add more memory or more processors when it suddenly experiences high demand. When the workload decreases, the elasticity allows the system to dynamically remove the additional resources. Think of a rubber band. Pull it, and it automatically stretches, but let it go, and it returns to its original size.",
+        "context": ""
+      },
+      "Resiliency": {
+        "definition": "methods help systems heal themselves or recover from faults with minimal downtime. They often use similar techniques that a highly available system uses. As an example, a system using resiliency methods may regularly perform and test full backups, have backup power sources (such as an uninterruptible power supply or generators), network interface card (NIC) teaming, or redundant disk subsystems. If power fails, or one of the NICs stops receiving traffic, or one of the disk drives fails, the syst",
+        "context": ""
+      },
+      "Resource Versus Security Constraints": {
+        "definition": "",
+        "context": ""
+      },
+      "Risk": {
+        "definition": "is the possibility or likelihood of a threat exploiting a vulnerability resulting in a loss. Athreatis any circumstance or event that has the potential to compromise confidentiality, integrity, or availability. Avulnerabilityis a weakness. It can be a weakness in the hardware, the software, the configuration, or even the users operating the system.",
+        "context": ""
+      },
+      "threat": {
+        "definition": "Riskis the possibility or likelihood of a  exploiting a vulnerability resulting in a loss. Ais any circumstance or event that has the potential to compromise confidentiality, integrity, or availability. Avulnerabilityis a weakness. It can be a weakness in the hardware, the software, the configuration, or even the users operating the system.",
+        "context": ""
+      },
+      "vulnerability": {
+        "definition": "Riskis the possibility or likelihood of a threat exploiting a  resulting in a loss. Athreatis any circumstance or event that has the potential to compromise confidentiality, integrity, or availability. Ais a weakness. It can be a weakness in the hardware, the software, the configuration, or even the users operating the system.",
+        "context": ""
+      },
+      "security incident": {
+        "definition": "If a threat (such as an attacker) exploits a vulnerability, it can result in a . Ais an adverse event or series of events that can negatively affect the confidentiality, integrity, or availability of an organization’s information technology (IT) systems and data. This includes intentional attacks, malicious software (malware) infections, accidental data loss, and much more.",
+        "context": ""
+      },
+      "Risk mitigation": {
+        "definition": "Reducing risk is also known as risk mitigation.",
+        "context": ""
+      },
+      "Managerial controls": {
+        "definition": "are primarily administrative in function. They are typically documented in an",
+        "context": ""
+      },
+      "Operational controls": {
+        "definition": "help ensure that the day-to-day operations of an organization comply with the security policy. People implement them.",
+        "context": ""
+      },
+      "Technical controls": {
+        "definition": "use technology such as hardware, software, and firmware to reduce vulnerabilities.",
+        "context": ""
+      },
+      "Preventive controls": {
+        "definition": "attempt to prevent an incident from occurring.",
+        "context": ""
+      },
+      "Detective controls": {
+        "definition": "attempt to detect incidents after they have occurred.",
+        "context": ""
+      },
+      "Corrective controls": {
+        "definition": "attempt to reverse the impact of an incident.",
+        "context": ""
+      },
+      "Deterrent controls": {
+        "definition": "attempt to discourage individuals from causing an incident.",
+        "context": ""
+      },
+      "Compensating controls": {
+        "definition": "are alternative controls used when a primary control is not feasible.",
+        "context": ""
+      },
+      "Physical controls": {
+        "definition": "refer to controls you can physically touch.",
+        "context": ""
+      },
+      "NIST and SP 800 Documents": {
+        "definition": "",
+        "context": ""
+      },
+      "Managerial Controls": {
+        "definition": "",
+        "context": ""
+      },
+      "Operational Controls": {
+        "definition": "",
+        "context": ""
+      },
+      "Technical Controls": {
+        "definition": "",
+        "context": ""
+      }
+    },
+    "commands": [
+      {
+        "command": "2.3  Summarize secure application development,",
+        "purpose": "2.3  Summarize secure application development,",
+        "output": "",
+        "example": "2.3  Summarize secure application development,"
+      },
+      {
+        "command": "5.1  Compare and contrast various types of controls.",
+        "purpose": "5.1  Compare and contrast various types of controls.",
+        "output": "",
+        "example": "5.1  Compare and contrast various types of controls."
+      },
+      {
+        "command": "Understanding Core Security Goals",
+        "purpose": "Understanding Core Security GoalsSecurity starts with several principles that organizations include as core security goals. These principles drive many security-related decisions at multiple levels. U",
+        "output": "",
+        "example": "Understanding Core Security GoalsSecurity starts with several principles that organizations include "
+      },
+      {
+        "command": "Access Controls",
+        "purpose": "Access Controls",
+        "output": "",
+        "example": "Access Controls"
+      },
+      {
+        "command": "Identification.",
+        "purpose": "Identification.Users claim an identity with a unique username. For example, both Maggie and Homer have",
+        "output": "",
+        "example": "Identification.Users claim an identity with a unique username. For example, both Maggie and Homer ha"
+      },
+      {
+        "command": "Authentication.",
+        "purpose": "Authentication.Users prove their identity with authentication, such as with a password. For example, Maggie knows her password, but no one else should",
+        "output": "",
+        "example": "Authentication.Users prove their identity with authentication, such as with a password. For example,"
+      },
+      {
+        "command": "Understanding Security Controls",
+        "purpose": "Understanding Security Controls",
+        "output": "",
+        "example": "Understanding Security Controls"
+      },
+      {
+        "command": "Managerial controls",
+        "purpose": "Managerial controlsare primarily administrative in function. They are typically documented in an",
+        "output": "",
+        "example": "Managerial controlsare primarily administrative in function. They are typically documented in an"
+      },
+      {
+        "command": "Operational controls",
+        "purpose": "Operational controlshelp ensure that the day-to-day operations of an organization comply with the security policy. People implement them.",
+        "output": "",
+        "example": "Operational controlshelp ensure that the day-to-day operations of an organization comply with the se"
+      },
+      {
+        "command": "Technical controls",
+        "purpose": "Technical controlsuse technology such as hardware, software, and firmware to reduce vulnerabilities.",
+        "output": "",
+        "example": "Technical controlsuse technology such as hardware, software, and firmware to reduce vulnerabilities."
+      },
+      {
+        "command": "Preventive controls",
+        "purpose": "Preventive controlsattempt to prevent an incident from occurring.",
+        "output": "",
+        "example": "Preventive controlsattempt to prevent an incident from occurring."
+      },
+      {
+        "command": "Detective controls",
+        "purpose": "Detective controlsattempt to detect incidents after they have occurred.",
+        "output": "",
+        "example": "Detective controlsattempt to detect incidents after they have occurred."
+      },
+      {
+        "command": "Corrective controls",
+        "purpose": "Corrective controlsattempt to reverse the impact of an incident.",
+        "output": "",
+        "example": "Corrective controlsattempt to reverse the impact of an incident."
+      },
+      {
+        "command": "Deterrent controls",
+        "purpose": "Deterrent controlsattempt to discourage individuals from causing an incident.",
+        "output": "",
+        "example": "Deterrent controlsattempt to discourage individuals from causing an incident."
+      },
+      {
+        "command": "Compensating controls",
+        "purpose": "Compensating controlsare alternative controls used when a primary control is not feasible.",
+        "output": "",
+        "example": "Compensating controlsare alternative controls used when a primary control is not feasible."
+      },
+      {
+        "command": "Physical controls",
+        "purpose": "Physical controlsrefer to controls you can physically touch.",
+        "output": "",
+        "example": "Physical controlsrefer to controls you can physically touch."
+      },
+      {
+        "command": "Managerial Controls",
+        "purpose": "Managerial Controls",
+        "output": "",
+        "example": "Managerial Controls"
+      },
+      {
+        "command": "Operational Controls",
+        "purpose": "Operational Controls",
+        "output": "",
+        "example": "Operational Controls"
+      },
+      {
+        "command": "Technical Controls",
+        "purpose": "Technical Controls",
+        "output": "",
+        "example": "Technical Controls"
+      },
+      {
+        "command": "prevention systems (IPSs).",
+        "purpose": "prevention systems (IPSs).IDSs and IPSs can monitor a network or host for intrusions and provide ongoing protection against various threats. Chapter 4, “Securing Your Network,” covers different types ",
+        "output": "",
+        "example": "prevention systems (IPSs).IDSs and IPSs can monitor a network or host for intrusions and provide ong"
+      },
+      {
+        "command": "Firewalls.",
+        "purpose": "Firewalls.Network firewalls restrict network traffic going in and out of a network. Chapter 3, “Exploring Network Technologies and Tools,” covers firewalls in more depth.",
+        "output": "",
+        "example": "Firewalls.Network firewalls restrict network traffic going in and out of a network. Chapter 3, “Expl"
+      }
+    ],
+    "practice_questions": [],
+    "figures": [],
+    "bullet_lists": [
+      {
+        "topic": "assessments.",
+        "items": [
+          "Syslog/Security information and event management (SIEM) (Review reports, Packet capture, Data inputs, User"
+        ]
+      },
+      {
+        "topic": "2.1  Explain the importance of security concepts in an",
+        "items": [
+          "Response and recovery controls"
+        ]
+      },
+      {
+        "topic": "deployment, and automation concepts.",
+        "items": [
+          "Elasticity, Scalability"
+        ]
+      },
+      {
+        "topic": "2.5 Given a scenario, implement cybersecurity resilience.",
+        "items": [
+          "High availability (Scalability)"
+        ]
+      },
+      {
+        "topic": "2.8  Summarize the basics of cryptographic concepts.",
+        "items": [
+          "Common use cases (Supporting confidentiality, Supporting integrity)"
+        ]
+      },
+      {
+        "topic": "4.1  Given a scenario, use the appropriate tool to assess",
+        "items": [
+          "Network reconnaissance and discovery (tracert/traceroute, ipconfig/ifconfig, ping/pathping, hping, netstat, arp)",
+          "File manipulation (head, tail, cat, grep, chmod, logger)4.3  Given an incident, utilize appropriate data sources tosupport an investigation.",
+          "SIEM dashboards (Sensor, Sensitivity, Trends, Alerts, Correlation)",
+          "Log files (Network, System, Application, Security, Web)",
+          "syslog/rsyslog/syslog-ng, journalctl, NXLog"
+        ]
+      },
+      {
+        "topic": "•",
+        "items": [
+          "File manipulation (head, tail, cat, grep, chmod, logger)4.3  Given an incident, utilize appropriate data sources tosupport an investigation.",
+          "SIEM dashboards (Sensor, Sensitivity, Trends, Alerts, Correlation)",
+          "Log files (Network, System, Application, Security, Web)",
+          "syslog/rsyslog/syslog-ng, journalctl, NXLog",
+          "SIEM dashboards (Sensor, Sensitivity, Trends, Alerts, Correlation)",
+          "Log files (Network, System, Application, Security, Web)",
+          "syslog/rsyslog/syslog-ng, journalctl, NXLog",
+          "Log files (Network, System, Application, Security, Web)",
+          "syslog/rsyslog/syslog-ng, journalctl, NXLog",
+          "syslog/rsyslog/syslog-ng, journalctl, NXLog",
+          "Control type (Preventive, Detective, Corrective, Deterrent, Compensating, Physical)"
+        ]
+      },
+      {
+        "topic": "5.1  Compare and contrast various types of controls.",
+        "items": [
+          "Category (Managerial, Operational, Technical)",
+          "Control type (Preventive, Detective, Corrective, Deterrent, Compensating, Physical)"
+        ]
+      }
+    ]
+  }
+}

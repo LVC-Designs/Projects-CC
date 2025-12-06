@@ -1,0 +1,354 @@
+{
+  "metadata": {
+    "totalLessons": 3,
+    "topics": [
+      "Essere Verb",
+      "Definite Articles",
+      "ARE Verbs"
+    ],
+    "difficulties": [
+      "beginner",
+      "intermediate",
+      "advanced"
+    ],
+    "chapters": [
+      1,
+      2,
+      3
+    ],
+    "createdAt": "2025-09-20T09:44:15.466Z"
+  },
+  "lessons": [
+    {
+      "id": "grammar-essere-verb",
+      "title": "Il verbo ESSERE (to be)",
+      "topic": "Essere Verb",
+      "chapter": 1,
+      "difficulty": "beginner",
+      "overview": "The verb 'essere' is the most important verb in Italian. It is irregular and must be memorized.",
+      "rules": [
+        {
+          "id": "rule-essere-conj",
+          "title": "Essere Conjugation",
+          "explanation": "Essere changes completely in each person: io sono, tu sei, lui/lei è, noi siamo, voi siete, loro sono",
+          "examples": [
+            {
+              "italian": "Io sono Maria",
+              "english": "I am Maria"
+            },
+            {
+              "italian": "Tu sei molto gentile",
+              "english": "You are very kind"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "italian": "Io sono italiano",
+          "english": "I am Italian",
+          "grammarFocus": [
+            "essere",
+            "nationality"
+          ]
+        },
+        {
+          "italian": "Lei è professoressa",
+          "english": "She is a teacher",
+          "grammarFocus": [
+            "essere",
+            "profession"
+          ]
+        },
+        {
+          "italian": "Noi siamo studenti",
+          "english": "We are students",
+          "grammarFocus": [
+            "essere",
+            "plural"
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "exercise-essere-1",
+          "type": "fill-in-blank",
+          "instruction": "Complete with the correct form of 'essere'",
+          "content": {
+            "sentence": "Marco ___ molto alto",
+            "answer": "è"
+          }
+        },
+        {
+          "id": "exercise-essere-2",
+          "type": "translation",
+          "instruction": "Translate to Italian",
+          "content": {
+            "english": "We are happy",
+            "italian": "Noi siamo felici"
+          }
+        }
+      ],
+      "quickReference": {
+        "keyRules": [
+          "Essere is irregular",
+          "Changes in every person"
+        ],
+        "commonExamples": [
+          "Io sono",
+          "Tu sei",
+          "Lei è"
+        ],
+        "keyVocabulary": [
+          "essere",
+          "sono",
+          "sei",
+          "è"
+        ]
+      },
+      "tags": [
+        "verbs",
+        "irregular",
+        "basic"
+      ],
+      "estimatedTime": 15
+    },
+    {
+      "id": "grammar-definite-articles",
+      "title": "Gli Articoli Determinativi",
+      "topic": "Definite Articles",
+      "chapter": 2,
+      "difficulty": "beginner",
+      "overview": "Definite articles in Italian agree with the gender and number of the noun they modify.",
+      "rules": [
+        {
+          "id": "rule-articles-singular",
+          "title": "Singular Articles",
+          "explanation": "IL (masculine), LA (feminine), LO (masculine before s+consonant, z), L' (before vowels)",
+          "examples": [
+            {
+              "italian": "il padre",
+              "english": "the father"
+            },
+            {
+              "italian": "la madre",
+              "english": "the mother"
+            }
+          ]
+        },
+        {
+          "id": "rule-articles-plural",
+          "title": "Plural Articles",
+          "explanation": "I (masculine plural of il), LE (feminine plural), GLI (masculine plural of lo and l')",
+          "examples": [
+            {
+              "italian": "i padri",
+              "english": "the fathers"
+            },
+            {
+              "italian": "le madri",
+              "english": "the mothers"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "italian": "Il ragazzo è alto",
+          "english": "The boy is tall",
+          "grammarFocus": [
+            "articles",
+            "masculine"
+          ]
+        },
+        {
+          "italian": "La ragazza è bella",
+          "english": "The girl is beautiful",
+          "grammarFocus": [
+            "articles",
+            "feminine"
+          ]
+        },
+        {
+          "italian": "Gli studenti sono bravi",
+          "english": "The students are good",
+          "grammarFocus": [
+            "articles",
+            "plural"
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "exercise-articles-1",
+          "type": "multiple-choice",
+          "instruction": "Choose the correct article",
+          "content": {
+            "question": "___ famiglia è grande",
+            "options": [
+              "Il",
+              "La",
+              "Lo"
+            ],
+            "answer": "La"
+          }
+        },
+        {
+          "id": "exercise-articles-2",
+          "type": "transformation",
+          "instruction": "Transform to plural",
+          "content": {
+            "singular": "la sorella",
+            "plural": "le sorelle"
+          }
+        }
+      ],
+      "quickReference": {
+        "keyRules": [
+          "Articles agree with gender and number",
+          "Different forms for different starting sounds"
+        ],
+        "commonExamples": [
+          "il libro",
+          "la casa",
+          "gli amici"
+        ],
+        "keyVocabulary": [
+          "il",
+          "la",
+          "i",
+          "le",
+          "lo",
+          "gli"
+        ]
+      },
+      "tags": [
+        "articles",
+        "gender",
+        "agreement"
+      ],
+      "estimatedTime": 20
+    },
+    {
+      "id": "grammar-are-verbs",
+      "title": "I Verbi in -ARE (First Conjugation)",
+      "topic": "ARE Verbs",
+      "chapter": 3,
+      "difficulty": "beginner",
+      "overview": "Regular verbs ending in -ARE follow a predictable pattern in the present tense.",
+      "rules": [
+        {
+          "id": "rule-are-endings",
+          "title": "ARE Verb Endings",
+          "explanation": "Remove -ARE and add: -o, -i, -a, -iamo, -ate, -ano",
+          "examples": [
+            {
+              "italian": "parlare → io parlo",
+              "english": "to speak → I speak"
+            },
+            {
+              "italian": "mangiare → tu mangi",
+              "english": "to eat → you eat"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "italian": "Io parlo italiano",
+          "english": "I speak Italian",
+          "grammarFocus": [
+            "ARE-verbs",
+            "first-person"
+          ]
+        },
+        {
+          "italian": "Tu mangi la pizza",
+          "english": "You eat pizza",
+          "grammarFocus": [
+            "ARE-verbs",
+            "second-person"
+          ]
+        },
+        {
+          "italian": "Loro parlano molto bene",
+          "english": "They speak very well",
+          "grammarFocus": [
+            "ARE-verbs",
+            "third-person-plural"
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "exercise-are-1",
+          "type": "conjugation",
+          "instruction": "Conjugate 'parlare' in second person singular",
+          "content": {
+            "verb": "parlare",
+            "person": "tu",
+            "answer": "parli"
+          }
+        },
+        {
+          "id": "exercise-are-2",
+          "type": "fill-in-blank",
+          "instruction": "Complete the sentence",
+          "content": {
+            "sentence": "Noi _____ la pasta",
+            "verb": "mangiare",
+            "answer": "mangiamo"
+          }
+        }
+      ],
+      "quickReference": {
+        "keyRules": [
+          "Remove -ARE, add endings",
+          "Regular pattern for most verbs"
+        ],
+        "commonExamples": [
+          "parlo",
+          "parli",
+          "parla"
+        ],
+        "keyVocabulary": [
+          "parlare",
+          "mangiare",
+          "ordinare"
+        ]
+      },
+      "tags": [
+        "verbs",
+        "regular",
+        "present-tense"
+      ],
+      "estimatedTime": 25
+    }
+  ],
+  "topics": {
+    "Essere Verb": {
+      "name": "Essere Verb",
+      "lessons": [
+        "grammar-essere-verb"
+      ],
+      "difficulty": "beginner",
+      "description": "The irregular verb 'to be' in Italian"
+    },
+    "Definite Articles": {
+      "name": "Definite Articles",
+      "lessons": [
+        "grammar-definite-articles"
+      ],
+      "difficulty": "beginner",
+      "description": "How to use definite articles with gender and number agreement"
+    },
+    "ARE Verbs": {
+      "name": "ARE Verbs",
+      "lessons": [
+        "grammar-are-verbs"
+      ],
+      "difficulty": "beginner",
+      "description": "Regular first conjugation verbs ending in -ARE"
+    }
+  }
+}

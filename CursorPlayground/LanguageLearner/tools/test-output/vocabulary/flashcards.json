@@ -1,0 +1,1486 @@
+{
+  "metadata": {
+    "totalWords": 33,
+    "categories": [
+      "Family",
+      "Restaurant",
+      "House"
+    ],
+    "difficulties": [
+      "beginner",
+      "intermediate",
+      "advanced"
+    ],
+    "createdAt": "2025-09-20T09:32:21.625Z"
+  },
+  "categories": {
+    "Family": {
+      "name": "Family",
+      "words": [
+        {
+          "id": "family-famiglia",
+          "italian": "famiglia",
+          "english": "family",
+          "category": "Family",
+          "chapter": 1,
+          "difficulty": "beginner",
+          "gender": "feminine",
+          "article": null,
+          "phoneticHint": "familyia",
+          "examples": [],
+          "conjugations": null,
+          "tags": [
+            "family",
+            "family"
+          ],
+          "lastReviewed": null,
+          "correctCount": 0,
+          "incorrectCount": 0,
+          "masteryLevel": 0,
+          "createdAt": "2025-09-20T09:32:21.639Z"
+        },
+        {
+          "id": "family-madre",
+          "italian": "madre",
+          "english": "mother",
+          "category": "Family",
+          "chapter": 1,
+          "difficulty": "beginner",
+          "gender": "masculine",
+          "article": null,
+          "phoneticHint": "madre",
+          "examples": [],
+          "conjugations": null,
+          "tags": [
+            "family"
+          ],
+          "lastReviewed": null,
+          "correctCount": 0,
+          "incorrectCount": 0,
+          "masteryLevel": 0,
+          "createdAt": "2025-09-20T09:32:21.639Z"
+        },
+        {
+          "id": "family-padre",
+          "italian": "padre",
+          "english": "father",
+          "category": "Family",
+          "chapter": 1,
+          "difficulty": "beginner",
+          "gender": "masculine",
+          "article": null,
+          "phoneticHint": "padre",
+          "examples": [],
+          "conjugations": null,
+          "tags": [
+            "family"
+          ],
+          "lastReviewed": null,
+          "correctCount": 0,
+          "incorrectCount": 0,
+          "masteryLevel": 0,
+          "createdAt": "2025-09-20T09:32:21.640Z"
+        },
+        {
+          "id": "family-figlio",
+          "italian": "figlio",
+          "english": "son",
+          "category": "Family",
+          "chapter": 1,
+          "difficulty": "beginner",
+          "gender": "masculine",
+          "article": null,
+          "phoneticHint": "filyio",
+          "examples": [],
+          "conjugations": null,
+          "tags": [
+            "family"
+          ],
+          "lastReviewed": null,
+          "correctCount": 0,
+          "incorrectCount": 0,
+          "masteryLevel": 0,
+          "createdAt": "2025-09-20T09:32:21.640Z"
+        },
+        {
+          "id": "family-figlia",
+          "italian": "figlia",
+          "english": "daughter",
+          "category": "Family",
+          "chapter": 1,
+          "difficulty": "beginner",
+          "gender": "feminine",
+          "article": null,
+          "phoneticHint": "filyia",
+          "examples": [],
+          "conjugations": null,
+          "tags": [
+            "family"
+          ],
+          "lastReviewed": null,
+          "correctCount": 0,
+          "incorrectCount": 0,
+          "masteryLevel": 0,
+          "createdAt": "2025-09-20T09:32:21.640Z"
+        },
+        {
+          "id": "family-nonno",
+          "italian": "nonno",
+          "english": "grandfather",
+          "category": "Family",
+          "chapter": 1,
+          "difficulty": "beginner",
+          "gender": "masculine",
+          "article": null,
+          "phoneticHint": "nonno",
+          "examples": [],
+          "conjugations": null,
+          "tags": [
+            "family"
+          ],
+          "lastReviewed": null,
+          "correctCount": 0,
+          "incorrectCount": 0,
+          "masteryLevel": 0,
+          "createdAt": "2025-09-20T09:32:21.640Z"
+        },
+        {
+          "id": "family-nonna",
+          "italian": "nonna",
+          "english": "grandmother",
+          "category": "Family",
+          "chapter": 1,
+          "difficulty": "beginner",
+          "gender": "feminine",
+          "article": null,
+          "phoneticHint": "nonna",
+          "examples": [],
+          "conjugations": null,
+          "tags": [
+            "family"
+          ],
+          "lastReviewed": null,
+          "correctCount": 0,
+          "incorrectCount": 0,
+          "masteryLevel": 0,
+          "createdAt": "2025-09-20T09:32:21.640Z"
+        },
+        {
+          "id": "family-zio",
+          "italian": "zio",
+          "english": "uncle",
+          "category": "Family",
+          "chapter": 1,
+          "difficulty": "beginner",
+          "gender": "masculine",
+          "article": null,
+          "phoneticHint": "zio",
+          "examples": [],
+          "conjugations": null,
+          "tags": [
+            "family",
+            "short"
+          ],
+          "lastReviewed": null,
+          "correctCount": 0,
+          "incorrectCount": 0,
+          "masteryLevel": 0,
+          "createdAt": "2025-09-20T09:32:21.640Z"
+        },
+        {
+          "id": "family-zia",
+          "italian": "zia",
+          "english": "aunt",
+          "category": "Family",
+          "chapter": 1,
+          "difficulty": "beginner",
+          "gender": "feminine",
+          "article": null,
+          "phoneticHint": "zia",
+          "examples": [],
+          "conjugations": null,
+          "tags": [
+            "family",
+            "short"
+          ],
+          "lastReviewed": null,
+          "correctCount": 0,
+          "incorrectCount": 0,
+          "masteryLevel": 0,
+          "createdAt": "2025-09-20T09:32:21.640Z"
+        },
+        {
+          "id": "family-cugino",
+          "italian": "cugino",
+          "english": "cousin (male)",
+          "category": "Family",
+          "chapter": 1,
+          "difficulty": "beginner",
+          "gender": "masculine",
+          "article": null,
+          "phoneticHint": "cugino",
+          "examples": [],
+          "conjugations": null,
+          "tags": [
+            "family"
+          ],
+          "lastReviewed": null,
+          "correctCount": 0,
+          "incorrectCount": 0,
+          "masteryLevel": 0,
+          "createdAt": "2025-09-20T09:32:21.640Z"
+        },
+        {
+          "id": "family-cugina",
+          "italian": "cugina",
+          "english": "cousin (female)",
+          "category": "Family",
+          "chapter": 1,
+          "difficulty": "beginner",
+          "gender": "feminine",
+          "article": null,
+          "phoneticHint": "cugina",
+          "examples": [],
+          "conjugations": null,
+          "tags": [
+            "family"
+          ],
+          "lastReviewed": null,
+          "correctCount": 0,
+          "incorrectCount": 0,
+          "masteryLevel": 0,
+          "createdAt": "2025-09-20T09:32:21.640Z"
+        }
+      ],
+      "wordCount": 11,
+      "difficulty": "mixed",
+      "description": "Vocabulary from Family category"
+    },
+    "Restaurant": {
+      "name": "Restaurant",
+      "words": [
+        {
+          "id": "restaurant-ristorante",
+          "italian": "ristorante",
+          "english": "restaurant",
+          "category": "Restaurant",
+          "chapter": 3,
+          "difficulty": "beginner",
+          "gender": "masculine",
+          "article": null,
+          "phoneticHint": "ristorante",
+          "examples": [],
+          "conjugations": null,
+          "tags": [
+            "restaurant"
+          ],
+          "lastReviewed": null,
+          "correctCount": 0,
+          "incorrectCount": 0,
+          "masteryLevel": 0,
+          "createdAt": "2025-09-20T09:32:21.640Z"
+        },
+        {
+          "id": "restaurant-cameriere",
+          "italian": "cameriere",
+          "english": "waiter",
+          "category": "Restaurant",
+          "chapter": 3,
+          "difficulty": "beginner",
+          "gender": "masculine",
+          "article": null,
+          "phoneticHint": "cameriere",
+          "examples": [],
+          "conjugations": {
+            "conjugation": "second",
+            "ending": "ere"
+          },
+          "tags": [
+            "restaurant",
+            "verb"
+          ],
+          "lastReviewed": null,
+          "correctCount": 0,
+          "incorrectCount": 0,
+          "masteryLevel": 0,
+          "createdAt": "2025-09-20T09:32:21.640Z"
+        },
+        {
+          "id": "restaurant-cameriera",
+          "italian": "cameriera",
+          "english": "waitress",
+          "category": "Restaurant",
+          "chapter": 3,
+          "difficulty": "beginner",
+          "gender": "feminine",
+          "article": null,
+          "phoneticHint": "cameriera",
+          "examples": [],
+          "conjugations": null,
+          "tags": [
+            "restaurant"
+          ],
+          "lastReviewed": null,
+          "correctCount": 0,
+          "incorrectCount": 0,
+          "masteryLevel": 0,
+          "createdAt": "2025-09-20T09:32:21.641Z"
+        },
+        {
+          "id": "restaurant-menu",
+          "italian": "menu",
+          "english": "menu",
+          "category": "Restaurant",
+          "chapter": 3,
+          "difficulty": "beginner",
+          "gender": null,
+          "article": null,
+          "phoneticHint": "menu",
+          "examples": [],
+          "conjugations": null,
+          "tags": [
+            "restaurant",
+            "short"
+          ],
+          "lastReviewed": null,
+          "correctCount": 0,
+          "incorrectCount": 0,
+          "masteryLevel": 0,
+          "createdAt": "2025-09-20T09:32:21.641Z"
+        },
+        {
+          "id": "restaurant-tavolo",
+          "italian": "tavolo",
+          "english": "table",
+          "category": "Restaurant",
+          "chapter": 3,
+          "difficulty": "beginner",
+          "gender": "masculine",
+          "article": null,
+          "phoneticHint": "tavolo",
+          "examples": [],
+          "conjugations": null,
+          "tags": [
+            "restaurant"
+          ],
+          "lastReviewed": null,
+          "correctCount": 0,
+          "incorrectCount": 0,
+          "masteryLevel": 0,
+          "createdAt": "2025-09-20T09:32:21.641Z"
+        },
+        {
+          "id": "restaurant-conto",
+          "italian": "conto",
+          "english": "bill",
+          "category": "Restaurant",
+          "chapter": 3,
+          "difficulty": "beginner",
+          "gender": "masculine",
+          "article": null,
+          "phoneticHint": "conto",
+          "examples": [],
+          "conjugations": null,
+          "tags": [
+            "restaurant"
+          ],
+          "lastReviewed": null,
+          "correctCount": 0,
+          "incorrectCount": 0,
+          "masteryLevel": 0,
+          "createdAt": "2025-09-20T09:32:21.641Z"
+        },
+        {
+          "id": "restaurant-ordinare",
+          "italian": "ordinare",
+          "english": "to order",
+          "category": "Restaurant",
+          "chapter": 3,
+          "difficulty": "beginner",
+          "gender": "masculine",
+          "article": null,
+          "phoneticHint": "ordinare",
+          "examples": [],
+          "conjugations": {
+            "conjugation": "first",
+            "ending": "are"
+          },
+          "tags": [
+            "restaurant",
+            "verb"
+          ],
+          "lastReviewed": null,
+          "correctCount": 0,
+          "incorrectCount": 0,
+          "masteryLevel": 0,
+          "createdAt": "2025-09-20T09:32:21.641Z"
+        },
+        {
+          "id": "restaurant-mangiare",
+          "italian": "mangiare",
+          "english": "to eat",
+          "category": "Restaurant",
+          "chapter": 3,
+          "difficulty": "beginner",
+          "gender": "masculine",
+          "article": null,
+          "phoneticHint": "mangiare",
+          "examples": [],
+          "conjugations": {
+            "conjugation": "first",
+            "ending": "are"
+          },
+          "tags": [
+            "restaurant",
+            "verb"
+          ],
+          "lastReviewed": null,
+          "correctCount": 0,
+          "incorrectCount": 0,
+          "masteryLevel": 0,
+          "createdAt": "2025-09-20T09:32:21.641Z"
+        },
+        {
+          "id": "restaurant-bere",
+          "italian": "bere",
+          "english": "to drink",
+          "category": "Restaurant",
+          "chapter": 3,
+          "difficulty": "beginner",
+          "gender": "masculine",
+          "article": null,
+          "phoneticHint": "bere",
+          "examples": [],
+          "conjugations": {
+            "conjugation": "second",
+            "ending": "ere"
+          },
+          "tags": [
+            "restaurant",
+            "short",
+            "verb"
+          ],
+          "lastReviewed": null,
+          "correctCount": 0,
+          "incorrectCount": 0,
+          "masteryLevel": 0,
+          "createdAt": "2025-09-20T09:32:21.641Z"
+        },
+        {
+          "id": "restaurant-primo-piatto",
+          "italian": "primo piatto",
+          "english": "first course",
+          "category": "Restaurant",
+          "chapter": 3,
+          "difficulty": "beginner",
+          "gender": "masculine",
+          "article": null,
+          "phoneticHint": "primo piatto",
+          "examples": [],
+          "conjugations": null,
+          "tags": [
+            "restaurant",
+            "long",
+            "phrase"
+          ],
+          "lastReviewed": null,
+          "correctCount": 0,
+          "incorrectCount": 0,
+          "masteryLevel": 0,
+          "createdAt": "2025-09-20T09:32:21.641Z"
+        },
+        {
+          "id": "restaurant-secondo-piatto",
+          "italian": "secondo piatto",
+          "english": "second course",
+          "category": "Restaurant",
+          "chapter": 3,
+          "difficulty": "beginner",
+          "gender": "masculine",
+          "article": null,
+          "phoneticHint": "secondo piatto",
+          "examples": [],
+          "conjugations": null,
+          "tags": [
+            "restaurant",
+            "long",
+            "phrase"
+          ],
+          "lastReviewed": null,
+          "correctCount": 0,
+          "incorrectCount": 0,
+          "masteryLevel": 0,
+          "createdAt": "2025-09-20T09:32:21.641Z"
+        },
+        {
+          "id": "restaurant-dolce",
+          "italian": "dolce",
+          "english": "dessert",
+          "category": "Restaurant",
+          "chapter": 3,
+          "difficulty": "beginner",
+          "gender": "masculine",
+          "article": null,
+          "phoneticHint": "dolce",
+          "examples": [],
+          "conjugations": null,
+          "tags": [
+            "restaurant"
+          ],
+          "lastReviewed": null,
+          "correctCount": 0,
+          "incorrectCount": 0,
+          "masteryLevel": 0,
+          "createdAt": "2025-09-20T09:32:21.641Z"
+        }
+      ],
+      "wordCount": 12,
+      "difficulty": "mixed",
+      "description": "Vocabulary from Restaurant category"
+    },
+    "House": {
+      "name": "House",
+      "words": [
+        {
+          "id": "house-casa",
+          "italian": "casa",
+          "english": "house",
+          "category": "House",
+          "chapter": 2,
+          "difficulty": "beginner",
+          "gender": "feminine",
+          "article": null,
+          "phoneticHint": "casa",
+          "examples": [],
+          "conjugations": null,
+          "tags": [
+            "house",
+            "short"
+          ],
+          "lastReviewed": null,
+          "correctCount": 0,
+          "incorrectCount": 0,
+          "masteryLevel": 0,
+          "createdAt": "2025-09-20T09:32:21.641Z"
+        },
+        {
+          "id": "house-cucina",
+          "italian": "cucina",
+          "english": "kitchen",
+          "category": "House",
+          "chapter": 2,
+          "difficulty": "beginner",
+          "gender": "feminine",
+          "article": null,
+          "phoneticHint": "cucina",
+          "examples": [],
+          "conjugations": null,
+          "tags": [
+            "house"
+          ],
+          "lastReviewed": null,
+          "correctCount": 0,
+          "incorrectCount": 0,
+          "masteryLevel": 0,
+          "createdAt": "2025-09-20T09:32:21.641Z"
+        },
+        {
+          "id": "house-camera-da-letto",
+          "italian": "camera da letto",
+          "english": "bedroom",
+          "category": "House",
+          "chapter": 2,
+          "difficulty": "beginner",
+          "gender": "masculine",
+          "article": null,
+          "phoneticHint": "camera da letto",
+          "examples": [],
+          "conjugations": null,
+          "tags": [
+            "house",
+            "long",
+            "phrase"
+          ],
+          "lastReviewed": null,
+          "correctCount": 0,
+          "incorrectCount": 0,
+          "masteryLevel": 0,
+          "createdAt": "2025-09-20T09:32:21.641Z"
+        },
+        {
+          "id": "house-bagno",
+          "italian": "bagno",
+          "english": "bathroom",
+          "category": "House",
+          "chapter": 2,
+          "difficulty": "beginner",
+          "gender": "masculine",
+          "article": null,
+          "phoneticHint": "banyo",
+          "examples": [],
+          "conjugations": null,
+          "tags": [
+            "house"
+          ],
+          "lastReviewed": null,
+          "correctCount": 0,
+          "incorrectCount": 0,
+          "masteryLevel": 0,
+          "createdAt": "2025-09-20T09:32:21.641Z"
+        },
+        {
+          "id": "house-salotto",
+          "italian": "salotto",
+          "english": "living room",
+          "category": "House",
+          "chapter": 2,
+          "difficulty": "beginner",
+          "gender": "masculine",
+          "article": null,
+          "phoneticHint": "salotto",
+          "examples": [],
+          "conjugations": null,
+          "tags": [
+            "house"
+          ],
+          "lastReviewed": null,
+          "correctCount": 0,
+          "incorrectCount": 0,
+          "masteryLevel": 0,
+          "createdAt": "2025-09-20T09:32:21.641Z"
+        },
+        {
+          "id": "house-giardino",
+          "italian": "giardino",
+          "english": "garden",
+          "category": "House",
+          "chapter": 2,
+          "difficulty": "beginner",
+          "gender": "masculine",
+          "article": null,
+          "phoneticHint": "giardino",
+          "examples": [],
+          "conjugations": null,
+          "tags": [
+            "house"
+          ],
+          "lastReviewed": null,
+          "correctCount": 0,
+          "incorrectCount": 0,
+          "masteryLevel": 0,
+          "createdAt": "2025-09-20T09:32:21.641Z"
+        },
+        {
+          "id": "house-porta",
+          "italian": "porta",
+          "english": "door",
+          "category": "House",
+          "chapter": 2,
+          "difficulty": "beginner",
+          "gender": "feminine",
+          "article": null,
+          "phoneticHint": "porta",
+          "examples": [],
+          "conjugations": null,
+          "tags": [
+            "house"
+          ],
+          "lastReviewed": null,
+          "correctCount": 0,
+          "incorrectCount": 0,
+          "masteryLevel": 0,
+          "createdAt": "2025-09-20T09:32:21.641Z"
+        },
+        {
+          "id": "house-finestra",
+          "italian": "finestra",
+          "english": "window",
+          "category": "House",
+          "chapter": 2,
+          "difficulty": "beginner",
+          "gender": "feminine",
+          "article": null,
+          "phoneticHint": "finestra",
+          "examples": [],
+          "conjugations": null,
+          "tags": [
+            "house"
+          ],
+          "lastReviewed": null,
+          "correctCount": 0,
+          "incorrectCount": 0,
+          "masteryLevel": 0,
+          "createdAt": "2025-09-20T09:32:21.641Z"
+        },
+        {
+          "id": "house-tetto",
+          "italian": "tetto",
+          "english": "roof",
+          "category": "House",
+          "chapter": 2,
+          "difficulty": "beginner",
+          "gender": "masculine",
+          "article": null,
+          "phoneticHint": "tetto",
+          "examples": [],
+          "conjugations": null,
+          "tags": [
+            "house"
+          ],
+          "lastReviewed": null,
+          "correctCount": 0,
+          "incorrectCount": 0,
+          "masteryLevel": 0,
+          "createdAt": "2025-09-20T09:32:21.641Z"
+        },
+        {
+          "id": "house-scala",
+          "italian": "scala",
+          "english": "stairs",
+          "category": "House",
+          "chapter": 2,
+          "difficulty": "beginner",
+          "gender": "feminine",
+          "article": null,
+          "phoneticHint": "scala",
+          "examples": [],
+          "conjugations": null,
+          "tags": [
+            "house"
+          ],
+          "lastReviewed": null,
+          "correctCount": 0,
+          "incorrectCount": 0,
+          "masteryLevel": 0,
+          "createdAt": "2025-09-20T09:32:21.641Z"
+        }
+      ],
+      "wordCount": 10,
+      "difficulty": "mixed",
+      "description": "Vocabulary from House category"
+    }
+  },
+  "words": [
+    {
+      "id": "family-famiglia",
+      "italian": "famiglia",
+      "english": "family",
+      "category": "Family",
+      "chapter": 1,
+      "difficulty": "beginner",
+      "gender": "feminine",
+      "article": null,
+      "phoneticHint": "familyia",
+      "examples": [],
+      "conjugations": null,
+      "tags": [
+        "family",
+        "family"
+      ],
+      "lastReviewed": null,
+      "correctCount": 0,
+      "incorrectCount": 0,
+      "masteryLevel": 0,
+      "createdAt": "2025-09-20T09:32:21.639Z"
+    },
+    {
+      "id": "family-madre",
+      "italian": "madre",
+      "english": "mother",
+      "category": "Family",
+      "chapter": 1,
+      "difficulty": "beginner",
+      "gender": "masculine",
+      "article": null,
+      "phoneticHint": "madre",
+      "examples": [],
+      "conjugations": null,
+      "tags": [
+        "family"
+      ],
+      "lastReviewed": null,
+      "correctCount": 0,
+      "incorrectCount": 0,
+      "masteryLevel": 0,
+      "createdAt": "2025-09-20T09:32:21.639Z"
+    },
+    {
+      "id": "family-padre",
+      "italian": "padre",
+      "english": "father",
+      "category": "Family",
+      "chapter": 1,
+      "difficulty": "beginner",
+      "gender": "masculine",
+      "article": null,
+      "phoneticHint": "padre",
+      "examples": [],
+      "conjugations": null,
+      "tags": [
+        "family"
+      ],
+      "lastReviewed": null,
+      "correctCount": 0,
+      "incorrectCount": 0,
+      "masteryLevel": 0,
+      "createdAt": "2025-09-20T09:32:21.640Z"
+    },
+    {
+      "id": "family-figlio",
+      "italian": "figlio",
+      "english": "son",
+      "category": "Family",
+      "chapter": 1,
+      "difficulty": "beginner",
+      "gender": "masculine",
+      "article": null,
+      "phoneticHint": "filyio",
+      "examples": [],
+      "conjugations": null,
+      "tags": [
+        "family"
+      ],
+      "lastReviewed": null,
+      "correctCount": 0,
+      "incorrectCount": 0,
+      "masteryLevel": 0,
+      "createdAt": "2025-09-20T09:32:21.640Z"
+    },
+    {
+      "id": "family-figlia",
+      "italian": "figlia",
+      "english": "daughter",
+      "category": "Family",
+      "chapter": 1,
+      "difficulty": "beginner",
+      "gender": "feminine",
+      "article": null,
+      "phoneticHint": "filyia",
+      "examples": [],
+      "conjugations": null,
+      "tags": [
+        "family"
+      ],
+      "lastReviewed": null,
+      "correctCount": 0,
+      "incorrectCount": 0,
+      "masteryLevel": 0,
+      "createdAt": "2025-09-20T09:32:21.640Z"
+    },
+    {
+      "id": "family-nonno",
+      "italian": "nonno",
+      "english": "grandfather",
+      "category": "Family",
+      "chapter": 1,
+      "difficulty": "beginner",
+      "gender": "masculine",
+      "article": null,
+      "phoneticHint": "nonno",
+      "examples": [],
+      "conjugations": null,
+      "tags": [
+        "family"
+      ],
+      "lastReviewed": null,
+      "correctCount": 0,
+      "incorrectCount": 0,
+      "masteryLevel": 0,
+      "createdAt": "2025-09-20T09:32:21.640Z"
+    },
+    {
+      "id": "family-nonna",
+      "italian": "nonna",
+      "english": "grandmother",
+      "category": "Family",
+      "chapter": 1,
+      "difficulty": "beginner",
+      "gender": "feminine",
+      "article": null,
+      "phoneticHint": "nonna",
+      "examples": [],
+      "conjugations": null,
+      "tags": [
+        "family"
+      ],
+      "lastReviewed": null,
+      "correctCount": 0,
+      "incorrectCount": 0,
+      "masteryLevel": 0,
+      "createdAt": "2025-09-20T09:32:21.640Z"
+    },
+    {
+      "id": "family-zio",
+      "italian": "zio",
+      "english": "uncle",
+      "category": "Family",
+      "chapter": 1,
+      "difficulty": "beginner",
+      "gender": "masculine",
+      "article": null,
+      "phoneticHint": "zio",
+      "examples": [],
+      "conjugations": null,
+      "tags": [
+        "family",
+        "short"
+      ],
+      "lastReviewed": null,
+      "correctCount": 0,
+      "incorrectCount": 0,
+      "masteryLevel": 0,
+      "createdAt": "2025-09-20T09:32:21.640Z"
+    },
+    {
+      "id": "family-zia",
+      "italian": "zia",
+      "english": "aunt",
+      "category": "Family",
+      "chapter": 1,
+      "difficulty": "beginner",
+      "gender": "feminine",
+      "article": null,
+      "phoneticHint": "zia",
+      "examples": [],
+      "conjugations": null,
+      "tags": [
+        "family",
+        "short"
+      ],
+      "lastReviewed": null,
+      "correctCount": 0,
+      "incorrectCount": 0,
+      "masteryLevel": 0,
+      "createdAt": "2025-09-20T09:32:21.640Z"
+    },
+    {
+      "id": "family-cugino",
+      "italian": "cugino",
+      "english": "cousin (male)",
+      "category": "Family",
+      "chapter": 1,
+      "difficulty": "beginner",
+      "gender": "masculine",
+      "article": null,
+      "phoneticHint": "cugino",
+      "examples": [],
+      "conjugations": null,
+      "tags": [
+        "family"
+      ],
+      "lastReviewed": null,
+      "correctCount": 0,
+      "incorrectCount": 0,
+      "masteryLevel": 0,
+      "createdAt": "2025-09-20T09:32:21.640Z"
+    },
+    {
+      "id": "family-cugina",
+      "italian": "cugina",
+      "english": "cousin (female)",
+      "category": "Family",
+      "chapter": 1,
+      "difficulty": "beginner",
+      "gender": "feminine",
+      "article": null,
+      "phoneticHint": "cugina",
+      "examples": [],
+      "conjugations": null,
+      "tags": [
+        "family"
+      ],
+      "lastReviewed": null,
+      "correctCount": 0,
+      "incorrectCount": 0,
+      "masteryLevel": 0,
+      "createdAt": "2025-09-20T09:32:21.640Z"
+    },
+    {
+      "id": "restaurant-ristorante",
+      "italian": "ristorante",
+      "english": "restaurant",
+      "category": "Restaurant",
+      "chapter": 3,
+      "difficulty": "beginner",
+      "gender": "masculine",
+      "article": null,
+      "phoneticHint": "ristorante",
+      "examples": [],
+      "conjugations": null,
+      "tags": [
+        "restaurant"
+      ],
+      "lastReviewed": null,
+      "correctCount": 0,
+      "incorrectCount": 0,
+      "masteryLevel": 0,
+      "createdAt": "2025-09-20T09:32:21.640Z"
+    },
+    {
+      "id": "restaurant-cameriere",
+      "italian": "cameriere",
+      "english": "waiter",
+      "category": "Restaurant",
+      "chapter": 3,
+      "difficulty": "beginner",
+      "gender": "masculine",
+      "article": null,
+      "phoneticHint": "cameriere",
+      "examples": [],
+      "conjugations": {
+        "conjugation": "second",
+        "ending": "ere"
+      },
+      "tags": [
+        "restaurant",
+        "verb"
+      ],
+      "lastReviewed": null,
+      "correctCount": 0,
+      "incorrectCount": 0,
+      "masteryLevel": 0,
+      "createdAt": "2025-09-20T09:32:21.640Z"
+    },
+    {
+      "id": "restaurant-cameriera",
+      "italian": "cameriera",
+      "english": "waitress",
+      "category": "Restaurant",
+      "chapter": 3,
+      "difficulty": "beginner",
+      "gender": "feminine",
+      "article": null,
+      "phoneticHint": "cameriera",
+      "examples": [],
+      "conjugations": null,
+      "tags": [
+        "restaurant"
+      ],
+      "lastReviewed": null,
+      "correctCount": 0,
+      "incorrectCount": 0,
+      "masteryLevel": 0,
+      "createdAt": "2025-09-20T09:32:21.641Z"
+    },
+    {
+      "id": "restaurant-menu",
+      "italian": "menu",
+      "english": "menu",
+      "category": "Restaurant",
+      "chapter": 3,
+      "difficulty": "beginner",
+      "gender": null,
+      "article": null,
+      "phoneticHint": "menu",
+      "examples": [],
+      "conjugations": null,
+      "tags": [
+        "restaurant",
+        "short"
+      ],
+      "lastReviewed": null,
+      "correctCount": 0,
+      "incorrectCount": 0,
+      "masteryLevel": 0,
+      "createdAt": "2025-09-20T09:32:21.641Z"
+    },
+    {
+      "id": "restaurant-tavolo",
+      "italian": "tavolo",
+      "english": "table",
+      "category": "Restaurant",
+      "chapter": 3,
+      "difficulty": "beginner",
+      "gender": "masculine",
+      "article": null,
+      "phoneticHint": "tavolo",
+      "examples": [],
+      "conjugations": null,
+      "tags": [
+        "restaurant"
+      ],
+      "lastReviewed": null,
+      "correctCount": 0,
+      "incorrectCount": 0,
+      "masteryLevel": 0,
+      "createdAt": "2025-09-20T09:32:21.641Z"
+    },
+    {
+      "id": "restaurant-conto",
+      "italian": "conto",
+      "english": "bill",
+      "category": "Restaurant",
+      "chapter": 3,
+      "difficulty": "beginner",
+      "gender": "masculine",
+      "article": null,
+      "phoneticHint": "conto",
+      "examples": [],
+      "conjugations": null,
+      "tags": [
+        "restaurant"
+      ],
+      "lastReviewed": null,
+      "correctCount": 0,
+      "incorrectCount": 0,
+      "masteryLevel": 0,
+      "createdAt": "2025-09-20T09:32:21.641Z"
+    },
+    {
+      "id": "restaurant-ordinare",
+      "italian": "ordinare",
+      "english": "to order",
+      "category": "Restaurant",
+      "chapter": 3,
+      "difficulty": "beginner",
+      "gender": "masculine",
+      "article": null,
+      "phoneticHint": "ordinare",
+      "examples": [],
+      "conjugations": {
+        "conjugation": "first",
+        "ending": "are"
+      },
+      "tags": [
+        "restaurant",
+        "verb"
+      ],
+      "lastReviewed": null,
+      "correctCount": 0,
+      "incorrectCount": 0,
+      "masteryLevel": 0,
+      "createdAt": "2025-09-20T09:32:21.641Z"
+    },
+    {
+      "id": "restaurant-mangiare",
+      "italian": "mangiare",
+      "english": "to eat",
+      "category": "Restaurant",
+      "chapter": 3,
+      "difficulty": "beginner",
+      "gender": "masculine",
+      "article": null,
+      "phoneticHint": "mangiare",
+      "examples": [],
+      "conjugations": {
+        "conjugation": "first",
+        "ending": "are"
+      },
+      "tags": [
+        "restaurant",
+        "verb"
+      ],
+      "lastReviewed": null,
+      "correctCount": 0,
+      "incorrectCount": 0,
+      "masteryLevel": 0,
+      "createdAt": "2025-09-20T09:32:21.641Z"
+    },
+    {
+      "id": "restaurant-bere",
+      "italian": "bere",
+      "english": "to drink",
+      "category": "Restaurant",
+      "chapter": 3,
+      "difficulty": "beginner",
+      "gender": "masculine",
+      "article": null,
+      "phoneticHint": "bere",
+      "examples": [],
+      "conjugations": {
+        "conjugation": "second",
+        "ending": "ere"
+      },
+      "tags": [
+        "restaurant",
+        "short",
+        "verb"
+      ],
+      "lastReviewed": null,
+      "correctCount": 0,
+      "incorrectCount": 0,
+      "masteryLevel": 0,
+      "createdAt": "2025-09-20T09:32:21.641Z"
+    },
+    {
+      "id": "restaurant-primo-piatto",
+      "italian": "primo piatto",
+      "english": "first course",
+      "category": "Restaurant",
+      "chapter": 3,
+      "difficulty": "beginner",
+      "gender": "masculine",
+      "article": null,
+      "phoneticHint": "primo piatto",
+      "examples": [],
+      "conjugations": null,
+      "tags": [
+        "restaurant",
+        "long",
+        "phrase"
+      ],
+      "lastReviewed": null,
+      "correctCount": 0,
+      "incorrectCount": 0,
+      "masteryLevel": 0,
+      "createdAt": "2025-09-20T09:32:21.641Z"
+    },
+    {
+      "id": "restaurant-secondo-piatto",
+      "italian": "secondo piatto",
+      "english": "second course",
+      "category": "Restaurant",
+      "chapter": 3,
+      "difficulty": "beginner",
+      "gender": "masculine",
+      "article": null,
+      "phoneticHint": "secondo piatto",
+      "examples": [],
+      "conjugations": null,
+      "tags": [
+        "restaurant",
+        "long",
+        "phrase"
+      ],
+      "lastReviewed": null,
+      "correctCount": 0,
+      "incorrectCount": 0,
+      "masteryLevel": 0,
+      "createdAt": "2025-09-20T09:32:21.641Z"
+    },
+    {
+      "id": "restaurant-dolce",
+      "italian": "dolce",
+      "english": "dessert",
+      "category": "Restaurant",
+      "chapter": 3,
+      "difficulty": "beginner",
+      "gender": "masculine",
+      "article": null,
+      "phoneticHint": "dolce",
+      "examples": [],
+      "conjugations": null,
+      "tags": [
+        "restaurant"
+      ],
+      "lastReviewed": null,
+      "correctCount": 0,
+      "incorrectCount": 0,
+      "masteryLevel": 0,
+      "createdAt": "2025-09-20T09:32:21.641Z"
+    },
+    {
+      "id": "house-casa",
+      "italian": "casa",
+      "english": "house",
+      "category": "House",
+      "chapter": 2,
+      "difficulty": "beginner",
+      "gender": "feminine",
+      "article": null,
+      "phoneticHint": "casa",
+      "examples": [],
+      "conjugations": null,
+      "tags": [
+        "house",
+        "short"
+      ],
+      "lastReviewed": null,
+      "correctCount": 0,
+      "incorrectCount": 0,
+      "masteryLevel": 0,
+      "createdAt": "2025-09-20T09:32:21.641Z"
+    },
+    {
+      "id": "house-cucina",
+      "italian": "cucina",
+      "english": "kitchen",
+      "category": "House",
+      "chapter": 2,
+      "difficulty": "beginner",
+      "gender": "feminine",
+      "article": null,
+      "phoneticHint": "cucina",
+      "examples": [],
+      "conjugations": null,
+      "tags": [
+        "house"
+      ],
+      "lastReviewed": null,
+      "correctCount": 0,
+      "incorrectCount": 0,
+      "masteryLevel": 0,
+      "createdAt": "2025-09-20T09:32:21.641Z"
+    },
+    {
+      "id": "house-camera-da-letto",
+      "italian": "camera da letto",
+      "english": "bedroom",
+      "category": "House",
+      "chapter": 2,
+      "difficulty": "beginner",
+      "gender": "masculine",
+      "article": null,
+      "phoneticHint": "camera da letto",
+      "examples": [],
+      "conjugations": null,
+      "tags": [
+        "house",
+        "long",
+        "phrase"
+      ],
+      "lastReviewed": null,
+      "correctCount": 0,
+      "incorrectCount": 0,
+      "masteryLevel": 0,
+      "createdAt": "2025-09-20T09:32:21.641Z"
+    },
+    {
+      "id": "house-bagno",
+      "italian": "bagno",
+      "english": "bathroom",
+      "category": "House",
+      "chapter": 2,
+      "difficulty": "beginner",
+      "gender": "masculine",
+      "article": null,
+      "phoneticHint": "banyo",
+      "examples": [],
+      "conjugations": null,
+      "tags": [
+        "house"
+      ],
+      "lastReviewed": null,
+      "correctCount": 0,
+      "incorrectCount": 0,
+      "masteryLevel": 0,
+      "createdAt": "2025-09-20T09:32:21.641Z"
+    },
+    {
+      "id": "house-salotto",
+      "italian": "salotto",
+      "english": "living room",
+      "category": "House",
+      "chapter": 2,
+      "difficulty": "beginner",
+      "gender": "masculine",
+      "article": null,
+      "phoneticHint": "salotto",
+      "examples": [],
+      "conjugations": null,
+      "tags": [
+        "house"
+      ],
+      "lastReviewed": null,
+      "correctCount": 0,
+      "incorrectCount": 0,
+      "masteryLevel": 0,
+      "createdAt": "2025-09-20T09:32:21.641Z"
+    },
+    {
+      "id": "house-giardino",
+      "italian": "giardino",
+      "english": "garden",
+      "category": "House",
+      "chapter": 2,
+      "difficulty": "beginner",
+      "gender": "masculine",
+      "article": null,
+      "phoneticHint": "giardino",
+      "examples": [],
+      "conjugations": null,
+      "tags": [
+        "house"
+      ],
+      "lastReviewed": null,
+      "correctCount": 0,
+      "incorrectCount": 0,
+      "masteryLevel": 0,
+      "createdAt": "2025-09-20T09:32:21.641Z"
+    },
+    {
+      "id": "house-porta",
+      "italian": "porta",
+      "english": "door",
+      "category": "House",
+      "chapter": 2,
+      "difficulty": "beginner",
+      "gender": "feminine",
+      "article": null,
+      "phoneticHint": "porta",
+      "examples": [],
+      "conjugations": null,
+      "tags": [
+        "house"
+      ],
+      "lastReviewed": null,
+      "correctCount": 0,
+      "incorrectCount": 0,
+      "masteryLevel": 0,
+      "createdAt": "2025-09-20T09:32:21.641Z"
+    },
+    {
+      "id": "house-finestra",
+      "italian": "finestra",
+      "english": "window",
+      "category": "House",
+      "chapter": 2,
+      "difficulty": "beginner",
+      "gender": "feminine",
+      "article": null,
+      "phoneticHint": "finestra",
+      "examples": [],
+      "conjugations": null,
+      "tags": [
+        "house"
+      ],
+      "lastReviewed": null,
+      "correctCount": 0,
+      "incorrectCount": 0,
+      "masteryLevel": 0,
+      "createdAt": "2025-09-20T09:32:21.641Z"
+    },
+    {
+      "id": "house-tetto",
+      "italian": "tetto",
+      "english": "roof",
+      "category": "House",
+      "chapter": 2,
+      "difficulty": "beginner",
+      "gender": "masculine",
+      "article": null,
+      "phoneticHint": "tetto",
+      "examples": [],
+      "conjugations": null,
+      "tags": [
+        "house"
+      ],
+      "lastReviewed": null,
+      "correctCount": 0,
+      "incorrectCount": 0,
+      "masteryLevel": 0,
+      "createdAt": "2025-09-20T09:32:21.641Z"
+    },
+    {
+      "id": "house-scala",
+      "italian": "scala",
+      "english": "stairs",
+      "category": "House",
+      "chapter": 2,
+      "difficulty": "beginner",
+      "gender": "feminine",
+      "article": null,
+      "phoneticHint": "scala",
+      "examples": [],
+      "conjugations": null,
+      "tags": [
+        "house"
+      ],
+      "lastReviewed": null,
+      "correctCount": 0,
+      "incorrectCount": 0,
+      "masteryLevel": 0,
+      "createdAt": "2025-09-20T09:32:21.641Z"
+    }
+  ]
+}

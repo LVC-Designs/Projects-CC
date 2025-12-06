@@ -1,0 +1,296 @@
+{
+  "metadata": {
+    "totalDialogues": 3,
+    "scenarios": [
+      "First Meeting",
+      "Family Introduction",
+      "Restaurant Dinner"
+    ],
+    "difficulties": [
+      "beginner",
+      "intermediate",
+      "advanced"
+    ],
+    "chapters": [
+      1,
+      2,
+      3
+    ],
+    "createdAt": "2025-09-20T09:44:15.466Z"
+  },
+  "dialogues": [
+    {
+      "id": "dialogue-first-meeting",
+      "title": "Primi incontri",
+      "scenario": "First Meeting",
+      "chapter": 1,
+      "difficulty": "beginner",
+      "context": "Two people meet for the first time in a café",
+      "speakers": [
+        "Marco",
+        "Signora Rossi"
+      ],
+      "lines": [
+        {
+          "id": "line-1",
+          "lineNumber": 1,
+          "speaker": "Marco",
+          "italian": "Buongiorno! Lei è la signora Rossi?",
+          "english": "Good morning! Are you Mrs. Rossi?",
+          "pronunciation": "buon-jor-no lay e la si-nyo-ra ros-si"
+        },
+        {
+          "id": "line-2",
+          "lineNumber": 2,
+          "speaker": "Signora Rossi",
+          "italian": "Sì, sono io. E Lei è il signor Bianchi?",
+          "english": "Yes, that's me. And you are Mr. Bianchi?",
+          "pronunciation": "si so-no i-o e lay e il si-nyor bian-ki"
+        },
+        {
+          "id": "line-3",
+          "lineNumber": 3,
+          "speaker": "Marco",
+          "italian": "Esatto. Piacere di conoscerLa.",
+          "english": "That's right. Pleased to meet you.",
+          "pronunciation": "e-sat-to pia-che-re di ko-no-sher-la"
+        },
+        {
+          "id": "line-4",
+          "lineNumber": 4,
+          "speaker": "Signora Rossi",
+          "italian": "Il piacere è mio. Come sta?",
+          "english": "The pleasure is mine. How are you?",
+          "pronunciation": "il pia-che-re e mi-o ko-me sta"
+        },
+        {
+          "id": "line-5",
+          "lineNumber": 5,
+          "speaker": "Marco",
+          "italian": "Sto molto bene, grazie. E Lei?",
+          "english": "I'm very well, thank you. And you?",
+          "pronunciation": "sto mol-to be-ne gra-tsie e lay"
+        }
+      ],
+      "vocabulary": [
+        {
+          "italian": "buongiorno",
+          "english": "good morning"
+        },
+        {
+          "italian": "piacere",
+          "english": "pleasure"
+        },
+        {
+          "italian": "conoscere",
+          "english": "to meet, to know"
+        }
+      ],
+      "grammarPoints": [
+        "essere conjugation",
+        "formal vs informal"
+      ],
+      "tags": [
+        "greeting",
+        "introduction",
+        "formal"
+      ]
+    },
+    {
+      "id": "dialogue-family-intro",
+      "title": "Presentazioni in famiglia",
+      "scenario": "Family Introduction",
+      "chapter": 2,
+      "difficulty": "beginner",
+      "context": "Marco introduces his family to his friend Sofia",
+      "speakers": [
+        "Marco",
+        "Sofia",
+        "Signora Bianchi",
+        "Signor Bianchi"
+      ],
+      "lines": [
+        {
+          "id": "line-1",
+          "lineNumber": 1,
+          "speaker": "Marco",
+          "italian": "Sofia, questa è mia madre, la signora Bianchi.",
+          "english": "Sofia, this is my mother, Mrs. Bianchi.",
+          "pronunciation": "so-fia kue-sta e mia ma-dre la si-nyo-ra bian-ki"
+        },
+        {
+          "id": "line-2",
+          "lineNumber": 2,
+          "speaker": "Sofia",
+          "italian": "Piacere di conoscerLa, signora Bianchi.",
+          "english": "Pleased to meet you, Mrs. Bianchi.",
+          "pronunciation": "pia-che-re di ko-no-sher-la si-nyo-ra bian-ki"
+        },
+        {
+          "id": "line-3",
+          "lineNumber": 3,
+          "speaker": "Signora Bianchi",
+          "italian": "Il piacere è tutto mio, Sofia.",
+          "english": "The pleasure is all mine, Sofia.",
+          "pronunciation": "il pia-che-re e tut-to mi-o so-fia"
+        },
+        {
+          "id": "line-4",
+          "lineNumber": 4,
+          "speaker": "Marco",
+          "italian": "E questo è mio padre.",
+          "english": "And this is my father.",
+          "pronunciation": "e kue-sto e mi-o pa-dre"
+        },
+        {
+          "id": "line-5",
+          "lineNumber": 5,
+          "speaker": "Sofia",
+          "italian": "La vostra famiglia è molto simpatica.",
+          "english": "Your family is very nice.",
+          "pronunciation": "la vo-stra fa-mi-lya e mol-to sim-pa-ti-ka"
+        }
+      ],
+      "vocabulary": [
+        {
+          "italian": "madre",
+          "english": "mother"
+        },
+        {
+          "italian": "padre",
+          "english": "father"
+        },
+        {
+          "italian": "famiglia",
+          "english": "family"
+        },
+        {
+          "italian": "simpatico",
+          "english": "nice, likeable"
+        }
+      ],
+      "grammarPoints": [
+        "possessive adjectives",
+        "family members"
+      ],
+      "tags": [
+        "family",
+        "introduction",
+        "relationships"
+      ]
+    },
+    {
+      "id": "dialogue-restaurant",
+      "title": "Una cena al ristorante",
+      "scenario": "Restaurant Dinner",
+      "chapter": 3,
+      "difficulty": "intermediate",
+      "context": "A couple orders dinner at an Italian restaurant",
+      "speakers": [
+        "Cameriere",
+        "Signor Rossi",
+        "Signora Rossi"
+      ],
+      "lines": [
+        {
+          "id": "line-1",
+          "lineNumber": 1,
+          "speaker": "Cameriere",
+          "italian": "Buonasera! Avete prenotato?",
+          "english": "Good evening! Do you have a reservation?",
+          "pronunciation": "buona-se-ra a-ve-te pre-no-ta-to"
+        },
+        {
+          "id": "line-2",
+          "lineNumber": 2,
+          "speaker": "Signor Rossi",
+          "italian": "Sì, un tavolo per due persone.",
+          "english": "Yes, a table for two people.",
+          "pronunciation": "si un ta-vo-lo per due per-so-ne"
+        },
+        {
+          "id": "line-3",
+          "lineNumber": 3,
+          "speaker": "Cameriere",
+          "italian": "Che cosa vi consiglio oggi?",
+          "english": "What do I recommend today?",
+          "pronunciation": "ke ko-za vi kon-si-lyo og-gi"
+        },
+        {
+          "id": "line-4",
+          "lineNumber": 4,
+          "speaker": "Signora Rossi",
+          "italian": "Io vorrei le lasagne della casa.",
+          "english": "I would like the house lasagna.",
+          "pronunciation": "i-o vor-rei le la-za-nye del-la ka-sa"
+        },
+        {
+          "id": "line-5",
+          "lineNumber": 5,
+          "speaker": "Cameriere",
+          "italian": "Ottima scelta! E da bere?",
+          "english": "Excellent choice! And to drink?",
+          "pronunciation": "ot-ti-ma shel-ta e da be-re"
+        }
+      ],
+      "vocabulary": [
+        {
+          "italian": "prenotare",
+          "english": "to reserve"
+        },
+        {
+          "italian": "tavolo",
+          "english": "table"
+        },
+        {
+          "italian": "consigliare",
+          "english": "to recommend"
+        },
+        {
+          "italian": "lasagne",
+          "english": "lasagna"
+        },
+        {
+          "italian": "scelta",
+          "english": "choice"
+        }
+      ],
+      "grammarPoints": [
+        "conditional mood",
+        "ARE verbs",
+        "ordering food"
+      ],
+      "tags": [
+        "restaurant",
+        "food",
+        "ordering"
+      ]
+    }
+  ],
+  "scenarios": {
+    "First Meeting": {
+      "name": "First Meeting",
+      "dialogues": [
+        "dialogue-first-meeting"
+      ],
+      "difficulty": "beginner",
+      "description": "Basic greetings and introductions between strangers"
+    },
+    "Family Introduction": {
+      "name": "Family Introduction",
+      "dialogues": [
+        "dialogue-family-intro"
+      ],
+      "difficulty": "beginner",
+      "description": "Introducing family members and relationships"
+    },
+    "Restaurant Dinner": {
+      "name": "Restaurant Dinner",
+      "dialogues": [
+        "dialogue-restaurant"
+      ],
+      "difficulty": "intermediate",
+      "description": "Ordering food and drinks at a restaurant"
+    }
+  }
+}

@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+    <title>Siege Lords</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <div id="game-container">
+        <!-- Main Game Canvas -->
+        <canvas id="game-canvas"></canvas>
+        
+        <!-- Resource Bar (Top) -->
+        <div id="resource-bar">
+            <div class="resource">
+                <span class="resource-icon wood-icon">🪵</span>
+                <span id="wood-count">0</span>
+            </div>
+            <div class="resource">
+                <span class="resource-icon stone-icon">🪨</span>
+                <span id="stone-count">0</span>
+            </div>
+            <div class="resource">
+                <span class="resource-icon metal-icon">⚙️</span>
+                <span id="metal-count">0</span>
+            </div>
+        </div>
+        
+        <!-- Build Menu (Bottom) -->
+        <div id="build-menu">
+            <div id="menu-tabs">
+                <button class="menu-tab active" data-tab="resources">Resources</button>
+                <button class="menu-tab" data-tab="military">Military</button>
+                <button class="menu-tab" data-tab="defense">Defense</button>
+                <button class="menu-tab" data-tab="units">Units</button>
+            </div>
+            <div id="menu-content">
+                <!-- Resources Tab -->
+                <div class="tab-content active" id="resources-tab">
+                    <button class="build-btn" data-building="lumberyard">
+                        <span class="btn-icon">🪓</span>
+                        <span class="btn-label">Lumberyard</span>
+                        <span class="btn-cost">Free</span>
+                    </button>
+                    <button class="build-btn" data-building="quarry">
+                        <span class="btn-icon">⛏️</span>
+                        <span class="btn-label">Quarry</span>
+                        <span class="btn-cost">50🪵</span>
+                    </button>
+                    <button class="build-btn" data-building="mine">
+                        <span class="btn-icon">🏭</span>
+                        <span class="btn-label">Mine</span>
+                        <span class="btn-cost">30🪵 40🪨</span>
+                    </button>
+                </div>
+                
+                <!-- Military Tab -->
+                <div class="tab-content" id="military-tab">
+                    <button class="build-btn" data-building="barracks">
+                        <span class="btn-icon">⚔️</span>
+                        <span class="btn-label">Barracks</span>
+                        <span class="btn-cost">30🪵</span>
+                    </button>
+                    <button class="build-btn" data-building="archeryRange">
+                        <span class="btn-icon">🏹</span>
+                        <span class="btn-label">Archery Range</span>
+                        <span class="btn-cost">40🪵 20🪨</span>
+                    </button>
+                    <button class="build-btn" data-building="stable">
+                        <span class="btn-icon">🐴</span>
+                        <span class="btn-label">Stable</span>
+                        <span class="btn-cost">30🪵 30🪨 10⚙️</span>
+                    </button>
+                    <button class="build-btn" data-building="siegeWorkshop">
+                        <span class="btn-icon">🔧</span>
+                        <span class="btn-label">Siege Workshop</span>
+                        <span class="btn-cost">50🪵 30🪨 20⚙️</span>
+                    </button>
+                </div>
+                
+                <!-- Defense Tab -->
+                <div class="tab-content" id="defense-tab">
+                    <button class="build-btn" data-building="woodWall">
+                        <span class="btn-icon">🟫</span>
+                        <span class="btn-label">Wood Wall</span>
+                        <span class="btn-cost">5🪵</span>
+                    </button>
+                    <button class="build-btn" data-building="stoneWall">
+                        <span class="btn-icon">⬜</span>
+                        <span class="btn-label">Stone Wall</span>
+                        <span class="btn-cost">8🪨</span>
+                    </button>
+                    <button class="build-btn" data-building="metalWall">
+                        <span class="btn-icon">🔲</span>
+                        <span class="btn-label">Metal Wall</span>
+                        <span class="btn-cost">12⚙️</span>
+                    </button>
+                    <button class="build-btn" data-building="woodTower">
+                        <span class="btn-icon">🗼</span>
+                        <span class="btn-label">Wood Tower</span>
+                        <span class="btn-cost">25🪵</span>
+                    </button>
+                    <button class="build-btn" data-building="stoneTower">
+                        <span class="btn-icon">🏰</span>
+                        <span class="btn-label">Stone Tower</span>
+                        <span class="btn-cost">40🪨 15🪵</span>
+                    </button>
+                    <button class="build-btn" data-building="gate">
+                        <span class="btn-icon">🚪</span>
+                        <span class="btn-label">Gate</span>
+                        <span class="btn-cost">15🪵 10🪨</span>
+                    </button>
+                </div>
+                
+                <!-- Units Tab -->
+                <div class="tab-content" id="units-tab">
+                    <button class="build-btn" data-unit="militia">
+                        <span class="btn-icon">👤</span>
+                        <span class="btn-label">Militia</span>
+                        <span class="btn-cost">5🪵</span>
+                    </button>
+                    <button class="build-btn" data-unit="infantry">
+                        <span class="btn-icon">🗡️</span>
+                        <span class="btn-label">Infantry</span>
+                        <span class="btn-cost">10🪵</span>
+                    </button>
+                    <button class="build-btn" data-unit="spearman">
+                        <span class="btn-icon">🔱</span>
+                        <span class="btn-label">Spearman</span>
+                        <span class="btn-cost">12🪵 5🪨</span>
+                    </button>
+                    <button class="build-btn" data-unit="archer">
+                        <span class="btn-icon">🏹</span>
+                        <span class="btn-label">Archer</span>
+                        <span class="btn-cost">15🪵 5🪨</span>
+                    </button>
+                    <button class="build-btn" data-unit="cavalry">
+                        <span class="btn-icon">🐎</span>
+                        <span class="btn-label">Cavalry</span>
+                        <span class="btn-cost">20🪨 10⚙️</span>
+                    </button>
+                    <button class="build-btn" data-unit="knight">
+                        <span class="btn-icon">🛡️</span>
+                        <span class="btn-label">Knight</span>
+                        <span class="btn-cost">25🪨 30⚙️</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Selection Info Panel -->
+        <div id="selection-panel" class="hidden">
+            <div id="selection-name">Nothing Selected</div>
+            <div id="selection-health"></div>
+            <div id="selection-info"></div>
+            <div id="selection-actions"></div>
+        </div>
+        
+        <!-- Minimap -->
+        <div id="minimap-container">
+            <canvas id="minimap"></canvas>
+        </div>
+        
+        <!-- Game Messages -->
+        <div id="message-area"></div>
+    </div>
+    
+    <!-- Game Scripts -->
+    <script src="js/constants.js"></script>
+    <script src="js/utils.js"></script>
+    <script src="js/resources.js"></script>
+    <script src="js/entities.js"></script>
+    <script src="js/buildings.js"></script>
+    <script src="js/units.js"></script>
+    <script src="js/combat.js"></script>
+    <script src="js/ai.js"></script>
+    <script src="js/renderer.js"></script>
+    <script src="js/input.js"></script>
+    <script src="js/game.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>

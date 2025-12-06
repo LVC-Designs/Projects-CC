@@ -1,0 +1,43 @@
+{% extends "base.html" %}
+
+{% block title %}Settings - CyberSecurity Monitor{% endblock %}
+
+{% block content %}
+<h1><i class="fas fa-cog"></i> System Settings</h1>
+
+<div class="row">
+    <div class="col-md-12">
+        <div class="card">
+            <div class="card-header">
+                <h5>Configuration Information</h5>
+            </div>
+            <div class="card-body">
+                <div class="table-responsive">
+                    <table class="table">
+                        <tr>
+                            <td><strong>Configuration File:</strong></td>
+                            <td>{{ config_info.config_path }}</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Environment:</strong></td>
+                            <td>{{ config_info.environment }}</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Last Modified:</strong></td>
+                            <td>{{ config_info.last_modified }}</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Sections:</strong></td>
+                            <td>{{ config_info.sections_count }}</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Total Options:</strong></td>
+                            <td>{{ config_info.total_options }}</td>
+                        </tr>
+                    </table>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}

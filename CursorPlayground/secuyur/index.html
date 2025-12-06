@@ -1,0 +1,405 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CompTIA Security+ SY0-601 - Chapter 1: Mastering Security Basics</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="app-container">
+        <!-- Sidebar Navigation -->
+        <nav class="sidebar">
+            <div class="sidebar-header">
+                <div class="logo">
+                    <div class="logo-icon">🛡️</div>
+                    <div class="logo-text">
+                        <div class="logo-title">Security+ Study</div>
+                        <div class="logo-subtitle">Chapter 1</div>
+                    </div>
+                </div>
+
+                <button class="theme-toggle" id="theme-toggle">
+                    <span class="theme-icon">🌙</span>
+                </button>
+            </div>
+
+            <div class="progress-overview">
+                <div class="progress-item">
+                    <div class="progress-label">Overall Progress</div>
+                    <div class="progress-bar">
+                        <div class="progress-fill" style="width: 0%"></div>
+                    </div>
+                    <div class="progress-text">0%</div>
+                </div>
+            </div>
+
+            <div class="nav-menu">
+                <button class="nav-item active" data-tab="dashboard">
+                    <span class="nav-icon">📊</span>
+                    <span class="nav-label">Dashboard</span>
+                    <div class="progress-dot"></div>
+                </button>
+
+                <button class="nav-item" data-tab="learn">
+                    <span class="nav-icon">📚</span>
+                    <span class="nav-label">Learn</span>
+                    <div class="progress-dot"></div>
+                </button>
+
+                <button class="nav-item" data-tab="practice">
+                    <span class="nav-icon">🎯</span>
+                    <span class="nav-label">Practice</span>
+                    <div class="progress-dot incomplete"></div>
+                </button>
+
+                <button class="nav-item" data-tab="review">
+                    <span class="nav-icon">⚡</span>
+                    <span class="nav-label">Quick Review</span>
+                    <div class="progress-dot"></div>
+                </button>
+
+                <button class="nav-item" data-tab="terms">
+                    <span class="nav-icon">📖</span>
+                    <span class="nav-label">Key Terms</span>
+                    <div class="progress-dot"></div>
+                </button>
+
+                <button class="nav-item" data-tab="commands">
+                    <span class="nav-icon">💻</span>
+                    <span class="nav-label">Commands</span>
+                    <div class="progress-dot"></div>
+                </button>
+            </div>
+
+            <div class="sidebar-footer">
+                <div class="study-stats">
+                    <div class="stat">
+                        <div class="stat-value" id="study-time">0m</div>
+                        <div class="stat-label">Study Time</div>
+                    </div>
+                    <div class="stat">
+                        <div class="stat-value" id="questions-answered">0/5</div>
+                        <div class="stat-label">Questions</div>
+                    </div>
+                </div>
+            </div>
+        </nav>
+
+        <!-- Main Content Area -->
+        <main class="main-content">
+            <!-- Dashboard Tab -->
+            <div class="tab-content active" id="dashboard-tab">
+                <div class="tab-header">
+                    <h1>Dashboard</h1>
+                    <div class="header-actions">
+                        <button class="btn btn-secondary" id="reset-progress">Reset Progress</button>
+                        <button class="btn btn-primary" id="export-notes">Export Notes</button>
+                    </div>
+                </div>
+
+                <div class="dashboard-grid">
+                    <div class="dashboard-card">
+                        <div class="card-header">
+                            <h3>Study Progress</h3>
+                            <span class="card-icon">📈</span>
+                        </div>
+                        <div class="card-content">
+                            <div class="progress-circle">
+                                <svg class="progress-svg" width="120" height="120">
+                                    <circle cx="60" cy="60" r="50" class="progress-bg"></circle>
+                                    <circle cx="60" cy="60" r="50" class="progress-circle-fill" id="main-progress-circle"></circle>
+                                </svg>
+                                <div class="progress-percentage">0%</div>
+                            </div>
+                            <div class="progress-details">
+                                <div class="detail-item">
+                                    <span class="detail-label">Content Read</span>
+                                    <span class="detail-value" id="content-progress">0/193</span>
+                                </div>
+                                <div class="detail-item">
+                                    <span class="detail-label">Terms Learned</span>
+                                    <span class="detail-value" id="terms-progress">0/33</span>
+                                </div>
+                                <div class="detail-item">
+                                    <span class="detail-label">Questions Answered</span>
+                                    <span class="detail-value" id="quiz-progress">0/5</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="dashboard-card">
+                        <div class="card-header">
+                            <h3>Extraction Statistics</h3>
+                            <span class="card-icon">📊</span>
+                        </div>
+                        <div class="card-content">
+                            <div class="stats-grid">
+                                <div class="stat-item">
+                                    <div class="stat-number">193</div>
+                                    <div class="stat-label">Core Content Sections</div>
+                                </div>
+                                <div class="stat-item">
+                                    <div class="stat-number">7</div>
+                                    <div class="stat-label">Remember This Boxes</div>
+                                </div>
+                                <div class="stat-item">
+                                    <div class="stat-number">33</div>
+                                    <div class="stat-label">Key Terms</div>
+                                </div>
+                                <div class="stat-item">
+                                    <div class="stat-number">21</div>
+                                    <div class="stat-label">Commands & References</div>
+                                </div>
+                                <div class="stat-item">
+                                    <div class="stat-number">5</div>
+                                    <div class="stat-label">Practice Questions</div>
+                                </div>
+                                <div class="stat-item">
+                                    <div class="stat-number">8</div>
+                                    <div class="stat-label">Bullet Lists</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="dashboard-card">
+                        <div class="card-header">
+                            <h3>Recent Activity</h3>
+                            <span class="card-icon">🕒</span>
+                        </div>
+                        <div class="card-content">
+                            <div class="activity-list" id="activity-list">
+                                <div class="activity-item">
+                                    <span class="activity-icon">🚀</span>
+                                    <span class="activity-text">Started studying Chapter 1</span>
+                                    <span class="activity-time">now</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="dashboard-card">
+                        <div class="card-header">
+                            <h3>Quick Actions</h3>
+                            <span class="card-icon">⚡</span>
+                        </div>
+                        <div class="card-content">
+                            <div class="quick-actions">
+                                <button class="quick-action" data-action="learn">
+                                    <span class="action-icon">📚</span>
+                                    <span class="action-text">Continue Reading</span>
+                                </button>
+                                <button class="quick-action" data-action="practice">
+                                    <span class="action-icon">🎯</span>
+                                    <span class="action-text">Take Quiz</span>
+                                </button>
+                                <button class="quick-action" data-action="review">
+                                    <span class="action-icon">⚡</span>
+                                    <span class="action-text">Quick Review</span>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Learn Tab -->
+            <div class="tab-content" id="learn-tab">
+                <div class="tab-header">
+                    <h1>Learn: Mastering Security Basics</h1>
+                    <div class="header-actions">
+                        <div class="search-box">
+                            <input type="text" placeholder="Search content..." id="content-search">
+                            <span class="search-icon">🔍</span>
+                        </div>
+                        <button class="btn btn-secondary" id="bookmark-section">Bookmark</button>
+                    </div>
+                </div>
+
+                <div class="content-container">
+                    <div class="content-navigation">
+                        <button class="nav-btn" id="prev-section" disabled>← Previous</button>
+                        <span class="section-counter">
+                            Section <span id="current-section">1</span> of <span id="total-sections">193</span>
+                        </span>
+                        <button class="nav-btn" id="next-section">Next →</button>
+                    </div>
+
+                    <div class="content-body" id="content-body">
+                        <!-- Content will be populated dynamically -->
+                    </div>
+
+                    <div class="content-actions">
+                        <button class="btn btn-outline" id="add-note">📝 Add Note</button>
+                        <button class="btn btn-outline" id="highlight-text">🖍️ Highlight</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Practice Tab -->
+            <div class="tab-content" id="practice-tab">
+                <div class="tab-header">
+                    <h1>Practice Questions</h1>
+                    <div class="header-actions">
+                        <div class="quiz-progress">
+                            Question <span id="current-question">1</span> of <span id="total-questions">5</span>
+                        </div>
+                        <button class="btn btn-secondary" id="reset-quiz">Reset Quiz</button>
+                    </div>
+                </div>
+
+                <div class="quiz-container">
+                    <div class="question-card" id="question-card">
+                        <!-- Question will be populated dynamically -->
+                    </div>
+
+                    <div class="quiz-navigation">
+                        <button class="btn btn-outline" id="prev-question" disabled>← Previous</button>
+                        <button class="btn btn-primary" id="submit-answer" disabled>Submit Answer</button>
+                        <button class="btn btn-outline" id="next-question" disabled>Next →</button>
+                    </div>
+
+                    <div class="quiz-results" id="quiz-results" style="display: none;">
+                        <div class="results-header">
+                            <h2>Quiz Results</h2>
+                            <div class="score-circle">
+                                <div class="score-text">
+                                    <span class="score-number">0</span>
+                                    <span class="score-total">/5</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="results-breakdown" id="results-breakdown">
+                            <!-- Results will be populated dynamically -->
+                        </div>
+
+                        <div class="results-actions">
+                            <button class="btn btn-primary" id="retake-quiz">Retake Quiz</button>
+                            <button class="btn btn-secondary" id="export-wrong-answers">Export Wrong Answers</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Quick Review Tab -->
+            <div class="tab-content" id="review-tab">
+                <div class="tab-header">
+                    <h1>Quick Review</h1>
+                    <div class="header-actions">
+                        <div class="review-counter">
+                            Card <span id="current-card">1</span> of <span id="total-cards">7</span>
+                        </div>
+                        <button class="btn btn-secondary" id="shuffle-cards">🔀 Shuffle</button>
+                    </div>
+                </div>
+
+                <div class="review-container">
+                    <div class="review-card" id="review-card">
+                        <div class="card-inner">
+                            <div class="card-front">
+                                <div class="card-content" id="card-front-content">
+                                    <!-- Remember This content -->
+                                </div>
+                                <button class="flip-btn">Click to reveal</button>
+                            </div>
+                            <div class="card-back">
+                                <div class="card-content" id="card-back-content">
+                                    <!-- Related topic/explanation -->
+                                </div>
+                                <button class="flip-btn">Click to hide</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="review-actions">
+                        <button class="btn btn-outline" id="prev-card" disabled>← Previous</button>
+                        <button class="btn btn-outline" id="flip-card">Flip Card</button>
+                        <button class="btn btn-outline" id="next-card">Next →</button>
+                    </div>
+
+                    <div class="review-progress">
+                        <div class="progress-dots" id="review-progress-dots">
+                            <!-- Progress dots will be populated dynamically -->
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Key Terms Tab -->
+            <div class="tab-content" id="terms-tab">
+                <div class="tab-header">
+                    <h1>Key Terms Glossary</h1>
+                    <div class="header-actions">
+                        <div class="search-box">
+                            <input type="text" placeholder="Search terms..." id="terms-search">
+                            <span class="search-icon">🔍</span>
+                        </div>
+                        <select id="terms-filter">
+                            <option value="all">All Terms</option>
+                            <option value="learned">Learned</option>
+                            <option value="not-learned">Not Learned</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="terms-container">
+                    <div class="terms-grid" id="terms-grid">
+                        <!-- Terms will be populated dynamically -->
+                    </div>
+                </div>
+            </div>
+
+            <!-- Commands Tab -->
+            <div class="tab-content" id="commands-tab">
+                <div class="tab-header">
+                    <h1>Commands & References</h1>
+                    <div class="header-actions">
+                        <div class="search-box">
+                            <input type="text" placeholder="Search commands..." id="commands-search">
+                            <span class="search-icon">🔍</span>
+                        </div>
+                        <button class="btn btn-secondary" id="copy-all-commands">Copy All</button>
+                    </div>
+                </div>
+
+                <div class="commands-container">
+                    <div class="commands-grid" id="commands-grid">
+                        <!-- Commands will be populated dynamically -->
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <!-- Floating Action Button -->
+    <div class="fab" id="fab">
+        <span class="fab-icon">💡</span>
+        <div class="fab-tooltip">Quick Note</div>
+    </div>
+
+    <!-- Modals -->
+    <div class="modal-overlay" id="note-modal">
+        <div class="modal">
+            <div class="modal-header">
+                <h3>Add Note</h3>
+                <button class="modal-close">✕</button>
+            </div>
+            <div class="modal-body">
+                <textarea placeholder="Type your note here..." id="note-input"></textarea>
+            </div>
+            <div class="modal-footer">
+                <button class="btn btn-outline" id="cancel-note">Cancel</button>
+                <button class="btn btn-primary" id="save-note">Save Note</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

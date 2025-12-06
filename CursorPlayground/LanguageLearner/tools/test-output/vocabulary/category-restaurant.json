@@ -1,0 +1,282 @@
+{
+  "name": "Restaurant",
+  "words": [
+    {
+      "id": "restaurant-ristorante",
+      "italian": "ristorante",
+      "english": "restaurant",
+      "category": "Restaurant",
+      "chapter": 3,
+      "difficulty": "beginner",
+      "gender": "masculine",
+      "article": null,
+      "phoneticHint": "ristorante",
+      "examples": [],
+      "conjugations": null,
+      "tags": [
+        "restaurant"
+      ],
+      "lastReviewed": null,
+      "correctCount": 0,
+      "incorrectCount": 0,
+      "masteryLevel": 0,
+      "createdAt": "2025-09-20T09:32:21.640Z"
+    },
+    {
+      "id": "restaurant-cameriere",
+      "italian": "cameriere",
+      "english": "waiter",
+      "category": "Restaurant",
+      "chapter": 3,
+      "difficulty": "beginner",
+      "gender": "masculine",
+      "article": null,
+      "phoneticHint": "cameriere",
+      "examples": [],
+      "conjugations": {
+        "conjugation": "second",
+        "ending": "ere"
+      },
+      "tags": [
+        "restaurant",
+        "verb"
+      ],
+      "lastReviewed": null,
+      "correctCount": 0,
+      "incorrectCount": 0,
+      "masteryLevel": 0,
+      "createdAt": "2025-09-20T09:32:21.640Z"
+    },
+    {
+      "id": "restaurant-cameriera",
+      "italian": "cameriera",
+      "english": "waitress",
+      "category": "Restaurant",
+      "chapter": 3,
+      "difficulty": "beginner",
+      "gender": "feminine",
+      "article": null,
+      "phoneticHint": "cameriera",
+      "examples": [],
+      "conjugations": null,
+      "tags": [
+        "restaurant"
+      ],
+      "lastReviewed": null,
+      "correctCount": 0,
+      "incorrectCount": 0,
+      "masteryLevel": 0,
+      "createdAt": "2025-09-20T09:32:21.641Z"
+    },
+    {
+      "id": "restaurant-menu",
+      "italian": "menu",
+      "english": "menu",
+      "category": "Restaurant",
+      "chapter": 3,
+      "difficulty": "beginner",
+      "gender": null,
+      "article": null,
+      "phoneticHint": "menu",
+      "examples": [],
+      "conjugations": null,
+      "tags": [
+        "restaurant",
+        "short"
+      ],
+      "lastReviewed": null,
+      "correctCount": 0,
+      "incorrectCount": 0,
+      "masteryLevel": 0,
+      "createdAt": "2025-09-20T09:32:21.641Z"
+    },
+    {
+      "id": "restaurant-tavolo",
+      "italian": "tavolo",
+      "english": "table",
+      "category": "Restaurant",
+      "chapter": 3,
+      "difficulty": "beginner",
+      "gender": "masculine",
+      "article": null,
+      "phoneticHint": "tavolo",
+      "examples": [],
+      "conjugations": null,
+      "tags": [
+        "restaurant"
+      ],
+      "lastReviewed": null,
+      "correctCount": 0,
+      "incorrectCount": 0,
+      "masteryLevel": 0,
+      "createdAt": "2025-09-20T09:32:21.641Z"
+    },
+    {
+      "id": "restaurant-conto",
+      "italian": "conto",
+      "english": "bill",
+      "category": "Restaurant",
+      "chapter": 3,
+      "difficulty": "beginner",
+      "gender": "masculine",
+      "article": null,
+      "phoneticHint": "conto",
+      "examples": [],
+      "conjugations": null,
+      "tags": [
+        "restaurant"
+      ],
+      "lastReviewed": null,
+      "correctCount": 0,
+      "incorrectCount": 0,
+      "masteryLevel": 0,
+      "createdAt": "2025-09-20T09:32:21.641Z"
+    },
+    {
+      "id": "restaurant-ordinare",
+      "italian": "ordinare",
+      "english": "to order",
+      "category": "Restaurant",
+      "chapter": 3,
+      "difficulty": "beginner",
+      "gender": "masculine",
+      "article": null,
+      "phoneticHint": "ordinare",
+      "examples": [],
+      "conjugations": {
+        "conjugation": "first",
+        "ending": "are"
+      },
+      "tags": [
+        "restaurant",
+        "verb"
+      ],
+      "lastReviewed": null,
+      "correctCount": 0,
+      "incorrectCount": 0,
+      "masteryLevel": 0,
+      "createdAt": "2025-09-20T09:32:21.641Z"
+    },
+    {
+      "id": "restaurant-mangiare",
+      "italian": "mangiare",
+      "english": "to eat",
+      "category": "Restaurant",
+      "chapter": 3,
+      "difficulty": "beginner",
+      "gender": "masculine",
+      "article": null,
+      "phoneticHint": "mangiare",
+      "examples": [],
+      "conjugations": {
+        "conjugation": "first",
+        "ending": "are"
+      },
+      "tags": [
+        "restaurant",
+        "verb"
+      ],
+      "lastReviewed": null,
+      "correctCount": 0,
+      "incorrectCount": 0,
+      "masteryLevel": 0,
+      "createdAt": "2025-09-20T09:32:21.641Z"
+    },
+    {
+      "id": "restaurant-bere",
+      "italian": "bere",
+      "english": "to drink",
+      "category": "Restaurant",
+      "chapter": 3,
+      "difficulty": "beginner",
+      "gender": "masculine",
+      "article": null,
+      "phoneticHint": "bere",
+      "examples": [],
+      "conjugations": {
+        "conjugation": "second",
+        "ending": "ere"
+      },
+      "tags": [
+        "restaurant",
+        "short",
+        "verb"
+      ],
+      "lastReviewed": null,
+      "correctCount": 0,
+      "incorrectCount": 0,
+      "masteryLevel": 0,
+      "createdAt": "2025-09-20T09:32:21.641Z"
+    },
+    {
+      "id": "restaurant-primo-piatto",
+      "italian": "primo piatto",
+      "english": "first course",
+      "category": "Restaurant",
+      "chapter": 3,
+      "difficulty": "beginner",
+      "gender": "masculine",
+      "article": null,
+      "phoneticHint": "primo piatto",
+      "examples": [],
+      "conjugations": null,
+      "tags": [
+        "restaurant",
+        "long",
+        "phrase"
+      ],
+      "lastReviewed": null,
+      "correctCount": 0,
+      "incorrectCount": 0,
+      "masteryLevel": 0,
+      "createdAt": "2025-09-20T09:32:21.641Z"
+    },
+    {
+      "id": "restaurant-secondo-piatto",
+      "italian": "secondo piatto",
+      "english": "second course",
+      "category": "Restaurant",
+      "chapter": 3,
+      "difficulty": "beginner",
+      "gender": "masculine",
+      "article": null,
+      "phoneticHint": "secondo piatto",
+      "examples": [],
+      "conjugations": null,
+      "tags": [
+        "restaurant",
+        "long",
+        "phrase"
+      ],
+      "lastReviewed": null,
+      "correctCount": 0,
+      "incorrectCount": 0,
+      "masteryLevel": 0,
+      "createdAt": "2025-09-20T09:32:21.641Z"
+    },
+    {
+      "id": "restaurant-dolce",
+      "italian": "dolce",
+      "english": "dessert",
+      "category": "Restaurant",
+      "chapter": 3,
+      "difficulty": "beginner",
+      "gender": "masculine",
+      "article": null,
+      "phoneticHint": "dolce",
+      "examples": [],
+      "conjugations": null,
+      "tags": [
+        "restaurant"
+      ],
+      "lastReviewed": null,
+      "correctCount": 0,
+      "incorrectCount": 0,
+      "masteryLevel": 0,
+      "createdAt": "2025-09-20T09:32:21.641Z"
+    }
+  ],
+  "wordCount": 12,
+  "difficulty": "mixed",
+  "description": "Vocabulary from Restaurant category"
+}

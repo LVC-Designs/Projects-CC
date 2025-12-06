@@ -1,0 +1,19 @@
+{
+    "default_target": "",
+    "default_modules": [
+        "all"
+    ],
+    "output_directory": "reports",
+    "lab_network": "192.168.56.0/24",
+    "authorized_networks": [
+        "192.168.0.0/16",
+        "10.0.0.0/8",
+        "172.16.0.0/12",
+        "127.0.0.1/32"
+    ],
+    "timeout_settings": {
+        "port_scan": 30,
+        "web_scan": 60,
+        "dns_lookup": 10
+    }
+}

@@ -1,0 +1,3105 @@
+{
+    "metadata": {
+        "totalWords": 219,
+        "categories": [
+            "Greetings",
+            "Family",
+            "Restaurant",
+            "Daily Routine",
+            "Family Relations",
+            "City & Transportation",
+            "Shopping & Clothing",
+            "Time Periods",
+            "Daily Activities",
+            "Frequency Adverbs",
+            "Immediate Family",
+            "Extended Family",
+            "Personal Information",
+            "Descriptions",
+            "Food",
+            "Classroom Language",
+            "Numbers",
+            "Education",
+            "Meals",
+            "Food Courses",
+            "Beverages",
+            "Tableware",
+            "Time",
+            "Time Expressions",
+            "Time Descriptions",
+            "Marital Status"
+        ],
+        "difficulties": [
+            "beginner",
+            "intermediate",
+            "advanced"
+        ],
+        "chapters": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+        ],
+        "createdAt": "2025-09-20T11:40:56.016Z",
+        "enhancement": "Chapters 4-5 enhanced with GRAMMAR-FOCUSED vocabulary: systematic organization by categories, time periods, daily activities, frequency adverbs, and family relationships",
+        "grammarFocus": "Structured educational content prioritizing systematic vocabulary organization over conversational phrases"
+    },
+    "words": [
+        {
+            "id": "greetings-ciao",
+            "italian": "ciao",
+            "english": "hello, goodbye",
+            "category": "Greetings",
+            "chapter": 1,
+            "difficulty": "beginner",
+            "gender": null,
+            "pronunciation": "chao",
+            "tags": [
+                "greeting",
+                "informal"
+            ]
+        },
+        {
+            "id": "greetings-buongiorno",
+            "italian": "buongiorno",
+            "english": "good morning",
+            "category": "Greetings",
+            "chapter": 1,
+            "difficulty": "beginner",
+            "gender": null,
+            "pronunciation": "buon-jor-no",
+            "tags": [
+                "greeting",
+                "formal"
+            ]
+        },
+        {
+            "id": "greetings-buonasera",
+            "italian": "buonasera",
+            "english": "good evening",
+            "category": "Greetings",
+            "chapter": 1,
+            "difficulty": "beginner",
+            "gender": null,
+            "pronunciation": "buona-se-ra",
+            "tags": [
+                "greeting",
+                "formal"
+            ]
+        },
+        {
+            "id": "greetings-grazie",
+            "italian": "grazie",
+            "english": "thank you",
+            "category": "Greetings",
+            "chapter": 1,
+            "difficulty": "beginner",
+            "gender": null,
+            "pronunciation": "gra-tsie",
+            "tags": [
+                "politeness"
+            ]
+        },
+        {
+            "id": "greetings-prego",
+            "italian": "prego",
+            "english": "you're welcome",
+            "category": "Greetings",
+            "chapter": 1,
+            "difficulty": "beginner",
+            "gender": null,
+            "pronunciation": "pre-go",
+            "tags": [
+                "politeness"
+            ]
+        },
+        {
+            "id": "greetings-scusi",
+            "italian": "scusi",
+            "english": "excuse me (formal)",
+            "category": "Greetings",
+            "chapter": 1,
+            "difficulty": "beginner",
+            "gender": null,
+            "pronunciation": "sku-zi",
+            "tags": [
+                "politeness",
+                "formal"
+            ]
+        },
+        {
+            "id": "greetings-perfavore",
+            "italian": "per favore",
+            "english": "please",
+            "category": "Greetings",
+            "chapter": 1,
+            "difficulty": "beginner",
+            "gender": null,
+            "pronunciation": "per fa-vo-re",
+            "tags": [
+                "politeness"
+            ]
+        },
+        {
+            "id": "greetings-si",
+            "italian": "s\u00ec",
+            "english": "yes",
+            "category": "Greetings",
+            "chapter": 1,
+            "difficulty": "beginner",
+            "gender": null,
+            "pronunciation": "si",
+            "tags": [
+                "basic"
+            ]
+        },
+        {
+            "id": "greetings-no",
+            "italian": "no",
+            "english": "no",
+            "category": "Greetings",
+            "chapter": 1,
+            "difficulty": "beginner",
+            "gender": null,
+            "pronunciation": "no",
+            "tags": [
+                "basic"
+            ]
+        },
+        {
+            "id": "greetings-bene",
+            "italian": "bene",
+            "english": "well, good",
+            "category": "Greetings",
+            "chapter": 1,
+            "difficulty": "beginner",
+            "gender": null,
+            "pronunciation": "be-ne",
+            "tags": [
+                "basic"
+            ]
+        },
+        {
+            "id": "greetings-sono",
+            "italian": "sono",
+            "english": "I am",
+            "category": "Greetings",
+            "chapter": 1,
+            "difficulty": "beginner",
+            "gender": null,
+            "pronunciation": "so-no",
+            "tags": [
+                "verb",
+                "essere"
+            ]
+        },
+        {
+            "id": "greetings-michiamo",
+            "italian": "mi chiamo",
+            "english": "my name is",
+            "category": "Greetings",
+            "chapter": 1,
+            "difficulty": "beginner",
+            "gender": null,
+            "pronunciation": "mi kia-mo",
+            "tags": [
+                "introduction"
+            ]
+        },
+        {
+            "id": "greetings-piacere",
+            "italian": "piacere",
+            "english": "pleasure",
+            "category": "Greetings",
+            "chapter": 1,
+            "difficulty": "beginner",
+            "gender": null,
+            "pronunciation": "pia-che-re",
+            "tags": [
+                "introduction"
+            ]
+        },
+        {
+            "id": "family-famiglia",
+            "italian": "famiglia",
+            "english": "family",
+            "category": "Family",
+            "chapter": 2,
+            "difficulty": "beginner",
+            "gender": "feminine",
+            "pronunciation": "fa-mi-lya",
+            "tags": [
+                "family",
+                "group"
+            ]
+        },
+        {
+            "id": "family-padre",
+            "italian": "padre",
+            "english": "father",
+            "category": "Family",
+            "chapter": 2,
+            "difficulty": "beginner",
+            "gender": "masculine",
+            "pronunciation": "pa-dre",
+            "tags": [
+                "family",
+                "parent"
+            ]
+        },
+        {
+            "id": "family-madre",
+            "italian": "madre",
+            "english": "mother",
+            "category": "Family",
+            "chapter": 2,
+            "difficulty": "beginner",
+            "gender": "feminine",
+            "pronunciation": "ma-dre",
+            "tags": [
+                "family",
+                "parent"
+            ]
+        },
+        {
+            "id": "family-figlio",
+            "italian": "figlio",
+            "english": "son",
+            "category": "Family",
+            "chapter": 2,
+            "difficulty": "beginner",
+            "gender": "masculine",
+            "pronunciation": "fi-lyo",
+            "tags": [
+                "family",
+                "child"
+            ]
+        },
+        {
+            "id": "family-figlia",
+            "italian": "figlia",
+            "english": "daughter",
+            "category": "Family",
+            "chapter": 2,
+            "difficulty": "beginner",
+            "gender": "feminine",
+            "pronunciation": "fi-lya",
+            "tags": [
+                "family",
+                "child"
+            ]
+        },
+        {
+            "id": "family-fratello",
+            "italian": "fratello",
+            "english": "brother",
+            "category": "Family",
+            "chapter": 2,
+            "difficulty": "beginner",
+            "gender": "masculine",
+            "pronunciation": "fra-tel-lo",
+            "tags": [
+                "family",
+                "sibling"
+            ]
+        },
+        {
+            "id": "family-sorella",
+            "italian": "sorella",
+            "english": "sister",
+            "category": "Family",
+            "chapter": 2,
+            "difficulty": "beginner",
+            "gender": "feminine",
+            "pronunciation": "so-rel-la",
+            "tags": [
+                "family",
+                "sibling"
+            ]
+        },
+        {
+            "id": "family-nonno",
+            "italian": "nonno",
+            "english": "grandfather",
+            "category": "Family",
+            "chapter": 2,
+            "difficulty": "beginner",
+            "gender": "masculine",
+            "pronunciation": "non-no",
+            "tags": [
+                "family",
+                "grandparent"
+            ]
+        },
+        {
+            "id": "family-nonna",
+            "italian": "nonna",
+            "english": "grandmother",
+            "category": "Family",
+            "chapter": 2,
+            "difficulty": "beginner",
+            "gender": "feminine",
+            "pronunciation": "non-na",
+            "tags": [
+                "family",
+                "grandparent"
+            ]
+        },
+        {
+            "id": "family-zio",
+            "italian": "zio",
+            "english": "uncle",
+            "category": "Family",
+            "chapter": 2,
+            "difficulty": "beginner",
+            "gender": "masculine",
+            "pronunciation": "tsi-o",
+            "tags": [
+                "family",
+                "relative"
+            ]
+        },
+        {
+            "id": "family-zia",
+            "italian": "zia",
+            "english": "aunt",
+            "category": "Family",
+            "chapter": 2,
+            "difficulty": "beginner",
+            "gender": "feminine",
+            "pronunciation": "tsi-a",
+            "tags": [
+                "family",
+                "relative"
+            ]
+        },
+        {
+            "id": "family-marito",
+            "italian": "marito",
+            "english": "husband",
+            "category": "Family",
+            "chapter": 2,
+            "difficulty": "beginner",
+            "gender": "masculine",
+            "pronunciation": "ma-ri-to",
+            "tags": [
+                "family",
+                "spouse"
+            ]
+        },
+        {
+            "id": "family-moglie",
+            "italian": "moglie",
+            "english": "wife",
+            "category": "Family",
+            "chapter": 2,
+            "difficulty": "beginner",
+            "gender": "feminine",
+            "pronunciation": "mo-lye",
+            "tags": [
+                "family",
+                "spouse"
+            ]
+        },
+        {
+            "id": "restaurant-ristorante",
+            "italian": "ristorante",
+            "english": "restaurant",
+            "category": "Restaurant",
+            "chapter": 3,
+            "difficulty": "beginner",
+            "gender": "masculine",
+            "pronunciation": "ri-sto-ran-te",
+            "tags": [
+                "place",
+                "dining"
+            ]
+        },
+        {
+            "id": "restaurant-cameriere",
+            "italian": "cameriere",
+            "english": "waiter",
+            "category": "Restaurant",
+            "chapter": 3,
+            "difficulty": "beginner",
+            "gender": "masculine",
+            "pronunciation": "ka-me-rie-re",
+            "tags": [
+                "person",
+                "service"
+            ]
+        },
+        {
+            "id": "restaurant-cameriera",
+            "italian": "cameriera",
+            "english": "waitress",
+            "category": "Restaurant",
+            "chapter": 3,
+            "difficulty": "beginner",
+            "gender": "feminine",
+            "pronunciation": "ka-me-rie-ra",
+            "tags": [
+                "person",
+                "service"
+            ]
+        },
+        {
+            "id": "restaurant-tavolo",
+            "italian": "tavolo",
+            "english": "table",
+            "category": "Restaurant",
+            "chapter": 3,
+            "difficulty": "beginner",
+            "gender": "masculine",
+            "pronunciation": "ta-vo-lo",
+            "tags": [
+                "furniture",
+                "dining"
+            ]
+        },
+        {
+            "id": "restaurant-menu",
+            "italian": "menu",
+            "english": "menu",
+            "category": "Restaurant",
+            "chapter": 3,
+            "difficulty": "beginner",
+            "gender": "masculine",
+            "pronunciation": "me-nu",
+            "tags": [
+                "food",
+                "list"
+            ]
+        },
+        {
+            "id": "restaurant-primopiatto",
+            "italian": "primo piatto",
+            "english": "first course",
+            "category": "Restaurant",
+            "chapter": 3,
+            "difficulty": "intermediate",
+            "gender": "masculine",
+            "pronunciation": "pri-mo piat-to",
+            "tags": [
+                "food",
+                "course"
+            ]
+        },
+        {
+            "id": "restaurant-secondopiatto",
+            "italian": "secondo piatto",
+            "english": "main course",
+            "category": "Restaurant",
+            "chapter": 3,
+            "difficulty": "intermediate",
+            "gender": "masculine",
+            "pronunciation": "se-kon-do piat-to",
+            "tags": [
+                "food",
+                "course"
+            ]
+        },
+        {
+            "id": "restaurant-contorno",
+            "italian": "contorno",
+            "english": "side dish",
+            "category": "Restaurant",
+            "chapter": 3,
+            "difficulty": "intermediate",
+            "gender": "masculine",
+            "pronunciation": "kon-tor-no",
+            "tags": [
+                "food",
+                "side"
+            ]
+        },
+        {
+            "id": "restaurant-dolce",
+            "italian": "dolce",
+            "english": "dessert",
+            "category": "Restaurant",
+            "chapter": 3,
+            "difficulty": "beginner",
+            "gender": "masculine",
+            "pronunciation": "dol-che",
+            "tags": [
+                "food",
+                "sweet"
+            ]
+        },
+        {
+            "id": "restaurant-conto",
+            "italian": "conto",
+            "english": "bill",
+            "category": "Restaurant",
+            "chapter": 3,
+            "difficulty": "beginner",
+            "gender": "masculine",
+            "pronunciation": "kon-to",
+            "tags": [
+                "payment",
+                "money"
+            ]
+        },
+        {
+            "id": "restaurant-ordinare",
+            "italian": "ordinare",
+            "english": "to order",
+            "category": "Restaurant",
+            "chapter": 3,
+            "difficulty": "beginner",
+            "gender": null,
+            "pronunciation": "or-di-na-re",
+            "tags": [
+                "verb",
+                "action"
+            ]
+        },
+        {
+            "id": "restaurant-mangiare",
+            "italian": "mangiare",
+            "english": "to eat",
+            "category": "Restaurant",
+            "chapter": 3,
+            "difficulty": "beginner",
+            "gender": null,
+            "pronunciation": "man-ja-re",
+            "tags": [
+                "verb",
+                "action"
+            ]
+        },
+        {
+            "id": "restaurant-bere",
+            "italian": "bere",
+            "english": "to drink",
+            "category": "Restaurant",
+            "chapter": 3,
+            "difficulty": "beginner",
+            "gender": null,
+            "pronunciation": "be-re",
+            "tags": [
+                "verb",
+                "action"
+            ]
+        },
+        {
+            "id": "restaurant-vino",
+            "italian": "vino",
+            "english": "wine",
+            "category": "Restaurant",
+            "chapter": 3,
+            "difficulty": "beginner",
+            "gender": "masculine",
+            "pronunciation": "vi-no",
+            "tags": [
+                "drink",
+                "alcohol"
+            ]
+        },
+        {
+            "id": "restaurant-acqua",
+            "italian": "acqua",
+            "english": "water",
+            "category": "Restaurant",
+            "chapter": 3,
+            "difficulty": "beginner",
+            "gender": "feminine",
+            "pronunciation": "ak-kua",
+            "tags": [
+                "drink",
+                "basic"
+            ]
+        },
+        {
+            "id": "restaurant-pane",
+            "italian": "pane",
+            "english": "bread",
+            "category": "Restaurant",
+            "chapter": 3,
+            "difficulty": "beginner",
+            "gender": "masculine",
+            "pronunciation": "pa-ne",
+            "tags": [
+                "food",
+                "basic"
+            ]
+        },
+        {
+            "id": "chapter-6-la-citt\u00e0",
+            "italian": "la citt\u00e0",
+            "english": "city",
+            "category": "City & Transportation",
+            "chapter": 6,
+            "difficulty": "intermediate",
+            "gender": "feminine",
+            "pronunciation": "lah cheet-tah",
+            "tags": [
+                "In giro per la citt\u00e0"
+            ]
+        },
+        {
+            "id": "chapter-6-il-centro",
+            "italian": "il centro",
+            "english": "center, downtown",
+            "category": "City & Transportation",
+            "chapter": 6,
+            "difficulty": "intermediate",
+            "gender": "masculine",
+            "pronunciation": "eel chen-troh",
+            "tags": [
+                "In giro per la citt\u00e0"
+            ]
+        },
+        {
+            "id": "chapter-6-la-piazza",
+            "italian": "la piazza",
+            "english": "square, plaza",
+            "category": "City & Transportation",
+            "chapter": 6,
+            "difficulty": "intermediate",
+            "gender": "feminine",
+            "pronunciation": "lah pee-aht-tsah",
+            "tags": [
+                "In giro per la citt\u00e0"
+            ]
+        },
+        {
+            "id": "chapter-6-la-strada",
+            "italian": "la strada",
+            "english": "street, road",
+            "category": "City & Transportation",
+            "chapter": 6,
+            "difficulty": "intermediate",
+            "gender": "feminine",
+            "pronunciation": "lah strah-dah",
+            "tags": [
+                "In giro per la citt\u00e0"
+            ]
+        },
+        {
+            "id": "chapter-6-il-museo",
+            "italian": "il museo",
+            "english": "museum",
+            "category": "City & Transportation",
+            "chapter": 6,
+            "difficulty": "intermediate",
+            "gender": "masculine",
+            "pronunciation": "eel moo-zeh-oh",
+            "tags": [
+                "In giro per la citt\u00e0"
+            ]
+        },
+        {
+            "id": "chapter-6-la-chiesa",
+            "italian": "la chiesa",
+            "english": "church",
+            "category": "City & Transportation",
+            "chapter": 6,
+            "difficulty": "intermediate",
+            "gender": "feminine",
+            "pronunciation": "lah kee-eh-zah",
+            "tags": [
+                "In giro per la citt\u00e0"
+            ]
+        },
+        {
+            "id": "chapter-6-il-ristorante",
+            "italian": "il ristorante",
+            "english": "restaurant",
+            "category": "City & Transportation",
+            "chapter": 6,
+            "difficulty": "intermediate",
+            "gender": "masculine",
+            "pronunciation": "eel ree-stoh-rahn-teh",
+            "tags": [
+                "In giro per la citt\u00e0"
+            ]
+        },
+        {
+            "id": "chapter-6-il-bar",
+            "italian": "il bar",
+            "english": "caf\u00e9, bar",
+            "category": "City & Transportation",
+            "chapter": 6,
+            "difficulty": "intermediate",
+            "gender": "masculine",
+            "pronunciation": "eel bahr",
+            "tags": [
+                "In giro per la citt\u00e0"
+            ]
+        },
+        {
+            "id": "chapter-6-la-stazione",
+            "italian": "la stazione",
+            "english": "station",
+            "category": "City & Transportation",
+            "chapter": 6,
+            "difficulty": "intermediate",
+            "gender": "feminine",
+            "pronunciation": "lah stah-tsee-oh-neh",
+            "tags": [
+                "In giro per la citt\u00e0"
+            ]
+        },
+        {
+            "id": "chapter-6-l'autobus",
+            "italian": "l'autobus",
+            "english": "bus",
+            "category": "City & Transportation",
+            "chapter": 6,
+            "difficulty": "intermediate",
+            "gender": "masculine",
+            "pronunciation": "low-toh-boos",
+            "tags": [
+                "In giro per la citt\u00e0"
+            ]
+        },
+        {
+            "id": "chapter-6-il-treno",
+            "italian": "il treno",
+            "english": "train",
+            "category": "City & Transportation",
+            "chapter": 6,
+            "difficulty": "intermediate",
+            "gender": "masculine",
+            "pronunciation": "eel treh-noh",
+            "tags": [
+                "In giro per la citt\u00e0"
+            ]
+        },
+        {
+            "id": "chapter-6-la-metropolitana",
+            "italian": "la metropolitana",
+            "english": "subway, metro",
+            "category": "City & Transportation",
+            "chapter": 6,
+            "difficulty": "intermediate",
+            "gender": "feminine",
+            "pronunciation": "lah meh-troh-poh-lee-tah-nah",
+            "tags": [
+                "In giro per la citt\u00e0"
+            ]
+        },
+        {
+            "id": "chapter-6-il-tass\u00ec/taxi",
+            "italian": "il tass\u00ec/taxi",
+            "english": "taxi",
+            "category": "City & Transportation",
+            "chapter": 6,
+            "difficulty": "intermediate",
+            "gender": "masculine",
+            "pronunciation": "eel tahs-see/tahk-see",
+            "tags": [
+                "In giro per la citt\u00e0"
+            ]
+        },
+        {
+            "id": "chapter-7-fare-spese/fare-shopping",
+            "italian": "fare spese/fare shopping",
+            "english": "to go shopping",
+            "category": "Shopping & Clothing",
+            "chapter": 7,
+            "difficulty": "intermediate",
+            "gender": null,
+            "pronunciation": "fah-reh speh-zeh/fah-reh shop-ping",
+            "tags": [
+                "Fare spese"
+            ]
+        },
+        {
+            "id": "chapter-7-il-negozio",
+            "italian": "il negozio",
+            "english": "store, shop",
+            "category": "Shopping & Clothing",
+            "chapter": 7,
+            "difficulty": "intermediate",
+            "gender": "masculine",
+            "pronunciation": "eel neh-goh-tsee-oh",
+            "tags": [
+                "Fare spese"
+            ]
+        },
+        {
+            "id": "chapter-7-il-centro-commerciale",
+            "italian": "il centro commerciale",
+            "english": "shopping mall",
+            "category": "Shopping & Clothing",
+            "chapter": 7,
+            "difficulty": "intermediate",
+            "gender": "masculine",
+            "pronunciation": "eel chen-troh kom-mer-chah-leh",
+            "tags": [
+                "Fare spese"
+            ]
+        },
+        {
+            "id": "chapter-7-il-mercato",
+            "italian": "il mercato",
+            "english": "market",
+            "category": "Shopping & Clothing",
+            "chapter": 7,
+            "difficulty": "intermediate",
+            "gender": "masculine",
+            "pronunciation": "eel mer-kah-toh",
+            "tags": [
+                "Fare spese"
+            ]
+        },
+        {
+            "id": "chapter-7-il-prezzo",
+            "italian": "il prezzo",
+            "english": "price",
+            "category": "Shopping & Clothing",
+            "chapter": 7,
+            "difficulty": "intermediate",
+            "gender": "masculine",
+            "pronunciation": "eel pret-tsoh",
+            "tags": [
+                "Fare spese"
+            ]
+        },
+        {
+            "id": "chapter-7-lo-sconto",
+            "italian": "lo sconto",
+            "english": "discount",
+            "category": "Shopping & Clothing",
+            "chapter": 7,
+            "difficulty": "intermediate",
+            "gender": "masculine",
+            "pronunciation": "loh skohn-toh",
+            "tags": [
+                "Fare spese"
+            ]
+        },
+        {
+            "id": "chapter-7-la-taglia",
+            "italian": "la taglia",
+            "english": "size",
+            "category": "Shopping & Clothing",
+            "chapter": 7,
+            "difficulty": "intermediate",
+            "gender": "feminine",
+            "pronunciation": "lah tah-lyah",
+            "tags": [
+                "Fare spese"
+            ]
+        },
+        {
+            "id": "chapter-7-provare",
+            "italian": "provare",
+            "english": "to try on",
+            "category": "Shopping & Clothing",
+            "chapter": 7,
+            "difficulty": "intermediate",
+            "gender": null,
+            "pronunciation": "proh-vah-reh",
+            "tags": [
+                "Fare spese"
+            ]
+        },
+        {
+            "id": "chapter-7-i-vestiti",
+            "italian": "i vestiti",
+            "english": "clothes",
+            "category": "Shopping & Clothing",
+            "chapter": 7,
+            "difficulty": "intermediate",
+            "gender": "masculine",
+            "pronunciation": "ee ves-tee-tee",
+            "tags": [
+                "Fare spese"
+            ]
+        },
+        {
+            "id": "chapter-7-la-camicia",
+            "italian": "la camicia",
+            "english": "shirt",
+            "category": "Shopping & Clothing",
+            "chapter": 7,
+            "difficulty": "intermediate",
+            "gender": "feminine",
+            "pronunciation": "lah kah-mee-chah",
+            "tags": [
+                "Fare spese"
+            ]
+        },
+        {
+            "id": "chapter-7-i-pantaloni",
+            "italian": "i pantaloni",
+            "english": "pants, trousers",
+            "category": "Shopping & Clothing",
+            "chapter": 7,
+            "difficulty": "intermediate",
+            "gender": "masculine",
+            "pronunciation": "ee pahn-tah-loh-nee",
+            "tags": [
+                "Fare spese"
+            ]
+        },
+        {
+            "id": "chapter-7-la-gonna",
+            "italian": "la gonna",
+            "english": "skirt",
+            "category": "Shopping & Clothing",
+            "chapter": 7,
+            "difficulty": "intermediate",
+            "gender": "feminine",
+            "pronunciation": "lah gohn-nah",
+            "tags": [
+                "Fare spese"
+            ]
+        },
+        {
+            "id": "chapter-7-le-scarpe",
+            "italian": "le scarpe",
+            "english": "shoes",
+            "category": "Shopping & Clothing",
+            "chapter": 7,
+            "difficulty": "intermediate",
+            "gender": "feminine",
+            "pronunciation": "leh skahr-peh",
+            "tags": [
+                "Fare spese"
+            ]
+        },
+        {
+            "id": "chapter-7-la-borsa",
+            "italian": "la borsa",
+            "english": "bag, purse",
+            "category": "Shopping & Clothing",
+            "chapter": 7,
+            "difficulty": "intermediate",
+            "gender": "feminine",
+            "pronunciation": "lah bor-sah",
+            "tags": [
+                "Fare spese"
+            ]
+        },
+        {
+            "id": "chapter-7-la-giacca",
+            "italian": "la giacca",
+            "english": "jacket",
+            "category": "Shopping & Clothing",
+            "chapter": 7,
+            "difficulty": "intermediate",
+            "gender": "feminine",
+            "pronunciation": "lah jahk-kah",
+            "tags": [
+                "Fare spese"
+            ]
+        },
+        {
+            "id": "chapter-7-il-cappotto",
+            "italian": "il cappotto",
+            "english": "coat",
+            "category": "Shopping & Clothing",
+            "chapter": 7,
+            "difficulty": "intermediate",
+            "gender": "masculine",
+            "pronunciation": "eel kahp-pot-toh",
+            "tags": [
+                "Fare spese"
+            ]
+        },
+        {
+            "id": "ch1-nome",
+            "italian": "il nome",
+            "english": "the name",
+            "category": "Personal Information",
+            "chapter": 1,
+            "difficulty": "beginner",
+            "gender": "masculine",
+            "pronunciation": "eel no-meh",
+            "tags": [
+                "identity",
+                "basic"
+            ]
+        },
+        {
+            "id": "ch1-cognome",
+            "italian": "il cognome",
+            "english": "the surname",
+            "category": "Personal Information",
+            "chapter": 1,
+            "difficulty": "beginner",
+            "gender": "masculine",
+            "pronunciation": "eel ko-nyo-meh",
+            "tags": [
+                "identity",
+                "basic"
+            ]
+        },
+        {
+            "id": "ch1-studente",
+            "italian": "lo studente",
+            "english": "the student (male)",
+            "category": "Personal Information",
+            "chapter": 1,
+            "difficulty": "beginner",
+            "gender": "masculine",
+            "pronunciation": "loh stu-den-teh",
+            "tags": [
+                "profession",
+                "education"
+            ]
+        },
+        {
+            "id": "ch1-studentessa",
+            "italian": "la studentessa",
+            "english": "the student (female)",
+            "category": "Personal Information",
+            "chapter": 1,
+            "difficulty": "beginner",
+            "gender": "feminine",
+            "pronunciation": "lah stu-den-tes-sah",
+            "tags": [
+                "profession",
+                "education"
+            ]
+        },
+        {
+            "id": "ch1-professore",
+            "italian": "il professore",
+            "english": "the professor (male)",
+            "category": "Personal Information",
+            "chapter": 1,
+            "difficulty": "beginner",
+            "gender": "masculine",
+            "pronunciation": "eel pro-fes-so-reh",
+            "tags": [
+                "profession",
+                "education"
+            ]
+        },
+        {
+            "id": "ch1-professoressa",
+            "italian": "la professoressa",
+            "english": "the professor (female)",
+            "category": "Personal Information",
+            "chapter": 1,
+            "difficulty": "beginner",
+            "gender": "feminine",
+            "pronunciation": "lah pro-fes-so-res-sah",
+            "tags": [
+                "profession",
+                "education"
+            ]
+        },
+        {
+            "id": "ch1-americano",
+            "italian": "americano",
+            "english": "American (male)",
+            "category": "Personal Information",
+            "chapter": 1,
+            "difficulty": "beginner",
+            "gender": "masculine",
+            "pronunciation": "ah-meh-ree-ka-no",
+            "tags": [
+                "nationality",
+                "adjective"
+            ]
+        },
+        {
+            "id": "ch1-americana",
+            "italian": "americana",
+            "english": "American (female)",
+            "category": "Personal Information",
+            "chapter": 1,
+            "difficulty": "beginner",
+            "gender": "feminine",
+            "pronunciation": "ah-meh-ree-ka-nah",
+            "tags": [
+                "nationality",
+                "adjective"
+            ]
+        },
+        {
+            "id": "ch1-italiano",
+            "italian": "italiano",
+            "english": "Italian (male)",
+            "category": "Personal Information",
+            "chapter": 1,
+            "difficulty": "beginner",
+            "gender": "masculine",
+            "pronunciation": "ee-tah-lee-ah-no",
+            "tags": [
+                "nationality",
+                "adjective"
+            ]
+        },
+        {
+            "id": "ch1-italiana",
+            "italian": "italiana",
+            "english": "Italian (female)",
+            "category": "Personal Information",
+            "chapter": 1,
+            "difficulty": "beginner",
+            "gender": "feminine",
+            "pronunciation": "ee-tah-lee-ah-nah",
+            "tags": [
+                "nationality",
+                "adjective"
+            ]
+        },
+        {
+            "id": "ch1-molto",
+            "italian": "molto",
+            "english": "very, much",
+            "category": "Personal Information",
+            "chapter": 1,
+            "difficulty": "beginner",
+            "gender": null,
+            "pronunciation": "mol-toh",
+            "tags": [
+                "adverb",
+                "intensity"
+            ]
+        },
+        {
+            "id": "ch1-bene",
+            "italian": "bene",
+            "english": "well, good",
+            "category": "Personal Information",
+            "chapter": 1,
+            "difficulty": "beginner",
+            "gender": null,
+            "pronunciation": "beh-neh",
+            "tags": [
+                "adverb",
+                "basic"
+            ]
+        },
+        {
+            "id": "ch1-anche",
+            "italian": "anche",
+            "english": "also, too",
+            "category": "Personal Information",
+            "chapter": 1,
+            "difficulty": "beginner",
+            "gender": null,
+            "pronunciation": "an-keh",
+            "tags": [
+                "adverb",
+                "basic"
+            ]
+        },
+        {
+            "id": "ch2-figlio",
+            "italian": "il figlio",
+            "english": "the son",
+            "category": "Family",
+            "chapter": 2,
+            "difficulty": "beginner",
+            "gender": "masculine",
+            "pronunciation": "eel fee-lyoh",
+            "tags": [
+                "family",
+                "immediate_family",
+                "children"
+            ]
+        },
+        {
+            "id": "ch2-figlia",
+            "italian": "la figlia",
+            "english": "the daughter",
+            "category": "Family",
+            "chapter": 2,
+            "difficulty": "beginner",
+            "gender": "feminine",
+            "pronunciation": "lah fee-lyah",
+            "tags": [
+                "family",
+                "immediate_family",
+                "children"
+            ]
+        },
+        {
+            "id": "ch2-fratello",
+            "italian": "il fratello",
+            "english": "the brother",
+            "category": "Family",
+            "chapter": 2,
+            "difficulty": "beginner",
+            "gender": "masculine",
+            "pronunciation": "eel frah-tel-loh",
+            "tags": [
+                "family",
+                "immediate_family",
+                "siblings"
+            ]
+        },
+        {
+            "id": "ch2-sorella",
+            "italian": "la sorella",
+            "english": "the sister",
+            "category": "Family",
+            "chapter": 2,
+            "difficulty": "beginner",
+            "gender": "feminine",
+            "pronunciation": "lah so-rel-lah",
+            "tags": [
+                "family",
+                "immediate_family",
+                "siblings"
+            ]
+        },
+        {
+            "id": "ch2-nonno",
+            "italian": "il nonno",
+            "english": "the grandfather",
+            "category": "Family",
+            "chapter": 2,
+            "difficulty": "beginner",
+            "gender": "masculine",
+            "pronunciation": "eel non-noh",
+            "tags": [
+                "family",
+                "extended_family",
+                "grandparents"
+            ]
+        },
+        {
+            "id": "ch2-nonna",
+            "italian": "la nonna",
+            "english": "the grandmother",
+            "category": "Family",
+            "chapter": 2,
+            "difficulty": "beginner",
+            "gender": "feminine",
+            "pronunciation": "lah non-nah",
+            "tags": [
+                "family",
+                "extended_family",
+                "grandparents"
+            ]
+        },
+        {
+            "id": "ch2-zio",
+            "italian": "lo zio",
+            "english": "the uncle",
+            "category": "Family",
+            "chapter": 2,
+            "difficulty": "beginner",
+            "gender": "masculine",
+            "pronunciation": "loh tsee-oh",
+            "tags": [
+                "family",
+                "extended_family"
+            ]
+        },
+        {
+            "id": "ch2-zia",
+            "italian": "la zia",
+            "english": "the aunt",
+            "category": "Family",
+            "chapter": 2,
+            "difficulty": "beginner",
+            "gender": "feminine",
+            "pronunciation": "lah tsee-ah",
+            "tags": [
+                "family",
+                "extended_family"
+            ]
+        },
+        {
+            "id": "ch2-alto",
+            "italian": "alto",
+            "english": "tall",
+            "category": "Descriptions",
+            "chapter": 2,
+            "difficulty": "beginner",
+            "gender": "masculine",
+            "pronunciation": "al-toh",
+            "tags": [
+                "adjective",
+                "physical_description"
+            ]
+        },
+        {
+            "id": "ch2-basso",
+            "italian": "basso",
+            "english": "short",
+            "category": "Descriptions",
+            "chapter": 2,
+            "difficulty": "beginner",
+            "gender": "masculine",
+            "pronunciation": "bas-soh",
+            "tags": [
+                "adjective",
+                "physical_description"
+            ]
+        },
+        {
+            "id": "ch2-giovane",
+            "italian": "giovane",
+            "english": "young",
+            "category": "Descriptions",
+            "chapter": 2,
+            "difficulty": "beginner",
+            "gender": null,
+            "pronunciation": "jo-vah-neh",
+            "tags": [
+                "adjective",
+                "age"
+            ]
+        },
+        {
+            "id": "ch2-vecchio",
+            "italian": "vecchio",
+            "english": "old",
+            "category": "Descriptions",
+            "chapter": 2,
+            "difficulty": "beginner",
+            "gender": "masculine",
+            "pronunciation": "vek-kee-oh",
+            "tags": [
+                "adjective",
+                "age"
+            ]
+        },
+        {
+            "id": "ch2-bello",
+            "italian": "bello",
+            "english": "beautiful, handsome",
+            "category": "Descriptions",
+            "chapter": 2,
+            "difficulty": "beginner",
+            "gender": "masculine",
+            "pronunciation": "bel-loh",
+            "tags": [
+                "adjective",
+                "appearance"
+            ]
+        },
+        {
+            "id": "ch2-brutto",
+            "italian": "brutto",
+            "english": "ugly",
+            "category": "Descriptions",
+            "chapter": 2,
+            "difficulty": "beginner",
+            "gender": "masculine",
+            "pronunciation": "brut-toh",
+            "tags": [
+                "adjective",
+                "appearance"
+            ]
+        },
+        {
+            "id": "ch3-pasta",
+            "italian": "la pasta",
+            "english": "pasta",
+            "category": "Food",
+            "chapter": 3,
+            "difficulty": "beginner",
+            "gender": "feminine",
+            "pronunciation": "lah pas-tah",
+            "tags": [
+                "food",
+                "italian_cuisine",
+                "primo_piatto"
+            ]
+        },
+        {
+            "id": "ch3-pizza",
+            "italian": "la pizza",
+            "english": "pizza",
+            "category": "Food",
+            "chapter": 3,
+            "difficulty": "beginner",
+            "gender": "feminine",
+            "pronunciation": "lah peet-tsah",
+            "tags": [
+                "food",
+                "italian_cuisine"
+            ]
+        },
+        {
+            "id": "ch3-risotto",
+            "italian": "il risotto",
+            "english": "risotto",
+            "category": "Food",
+            "chapter": 3,
+            "difficulty": "beginner",
+            "gender": "masculine",
+            "pronunciation": "eel ree-sot-toh",
+            "tags": [
+                "food",
+                "italian_cuisine",
+                "primo_piatto"
+            ]
+        },
+        {
+            "id": "ch3-pollo",
+            "italian": "il pollo",
+            "english": "chicken",
+            "category": "Food",
+            "chapter": 3,
+            "difficulty": "beginner",
+            "gender": "masculine",
+            "pronunciation": "eel pol-loh",
+            "tags": [
+                "food",
+                "meat",
+                "secondo_piatto"
+            ]
+        },
+        {
+            "id": "ch3-pesce",
+            "italian": "il pesce",
+            "english": "fish",
+            "category": "Food",
+            "chapter": 3,
+            "difficulty": "beginner",
+            "gender": "masculine",
+            "pronunciation": "eel peh-sheh",
+            "tags": [
+                "food",
+                "seafood",
+                "secondo_piatto"
+            ]
+        },
+        {
+            "id": "ch3-carne",
+            "italian": "la carne",
+            "english": "meat",
+            "category": "Food",
+            "chapter": 3,
+            "difficulty": "beginner",
+            "gender": "feminine",
+            "pronunciation": "lah kar-neh",
+            "tags": [
+                "food",
+                "meat",
+                "secondo_piatto"
+            ]
+        },
+        {
+            "id": "ch3-verdura",
+            "italian": "la verdura",
+            "english": "vegetables",
+            "category": "Food",
+            "chapter": 3,
+            "difficulty": "beginner",
+            "gender": "feminine",
+            "pronunciation": "lah ver-du-rah",
+            "tags": [
+                "food",
+                "vegetables",
+                "contorno"
+            ]
+        },
+        {
+            "id": "ch3-formaggio",
+            "italian": "il formaggio",
+            "english": "cheese",
+            "category": "Food",
+            "chapter": 3,
+            "difficulty": "beginner",
+            "gender": "masculine",
+            "pronunciation": "eel for-mad-joh",
+            "tags": [
+                "food",
+                "dairy",
+                "antipasto"
+            ]
+        },
+        {
+            "id": "ch3-gelato",
+            "italian": "il gelato",
+            "english": "ice cream",
+            "category": "Food",
+            "chapter": 3,
+            "difficulty": "beginner",
+            "gender": "masculine",
+            "pronunciation": "eel jeh-lah-toh",
+            "tags": [
+                "food",
+                "dessert",
+                "dolce"
+            ]
+        },
+        {
+            "id": "ch3-caffe",
+            "italian": "il caff\u00e8",
+            "english": "coffee",
+            "category": "Food",
+            "chapter": 3,
+            "difficulty": "beginner",
+            "gender": "masculine",
+            "pronunciation": "eel kaf-feh",
+            "tags": [
+                "drink",
+                "italian_culture"
+            ]
+        },
+        {
+            "id": "ch3-te",
+            "italian": "il t\u00e8",
+            "english": "tea",
+            "category": "Food",
+            "chapter": 3,
+            "difficulty": "beginner",
+            "gender": "masculine",
+            "pronunciation": "eel teh",
+            "tags": [
+                "drink",
+                "hot_beverage"
+            ]
+        },
+        {
+            "id": "ch3-latte",
+            "italian": "il latte",
+            "english": "milk",
+            "category": "Food",
+            "chapter": 3,
+            "difficulty": "beginner",
+            "gender": "masculine",
+            "pronunciation": "eel lat-teh",
+            "tags": [
+                "drink",
+                "dairy"
+            ]
+        },
+        {
+            "id": "ch3-frutta",
+            "italian": "la frutta",
+            "english": "fruit",
+            "category": "Food",
+            "chapter": 3,
+            "difficulty": "beginner",
+            "gender": "feminine",
+            "pronunciation": "lah frut-tah",
+            "tags": [
+                "food",
+                "fruit",
+                "dessert"
+            ]
+        },
+        {
+            "id": "ch3-insalata",
+            "italian": "l'insalata",
+            "english": "salad",
+            "category": "Food",
+            "chapter": 3,
+            "difficulty": "beginner",
+            "gender": "feminine",
+            "pronunciation": "leen-sah-lah-tah",
+            "tags": [
+                "food",
+                "vegetables",
+                "antipasto"
+            ]
+        },
+        {
+            "id": "ch3-minestra",
+            "italian": "la minestra",
+            "english": "soup",
+            "category": "Food",
+            "chapter": 3,
+            "difficulty": "beginner",
+            "gender": "feminine",
+            "pronunciation": "lah mee-nes-trah",
+            "tags": [
+                "food",
+                "primo_piatto",
+                "soup"
+            ]
+        },
+        {
+            "id": "ch3-buono",
+            "italian": "buono",
+            "english": "good, tasty",
+            "category": "Food",
+            "chapter": 3,
+            "difficulty": "beginner",
+            "gender": "masculine",
+            "pronunciation": "buo-noh",
+            "tags": [
+                "adjective",
+                "taste",
+                "quality"
+            ]
+        },
+        {
+            "id": "ch3-cattivo",
+            "italian": "cattivo",
+            "english": "bad",
+            "category": "Food",
+            "chapter": 3,
+            "difficulty": "beginner",
+            "gender": "masculine",
+            "pronunciation": "kat-tee-voh",
+            "tags": [
+                "adjective",
+                "taste",
+                "quality"
+            ]
+        },
+        {
+            "id": "ch3-caldo",
+            "italian": "caldo",
+            "english": "hot, warm",
+            "category": "Food",
+            "chapter": 3,
+            "difficulty": "beginner",
+            "gender": "masculine",
+            "pronunciation": "kal-doh",
+            "tags": [
+                "adjective",
+                "temperature"
+            ]
+        },
+        {
+            "id": "ch3-freddo",
+            "italian": "freddo",
+            "english": "cold",
+            "category": "Food",
+            "chapter": 3,
+            "difficulty": "beginner",
+            "gender": "masculine",
+            "pronunciation": "fred-doh",
+            "tags": [
+                "adjective",
+                "temperature"
+            ]
+        },
+        {
+            "id": "ch3-prenotazione",
+            "italian": "la prenotazione",
+            "english": "reservation",
+            "category": "Restaurant",
+            "chapter": 3,
+            "difficulty": "intermediate",
+            "gender": "feminine",
+            "pronunciation": "lah preh-no-tah-tsee-oh-neh",
+            "tags": [
+                "restaurant",
+                "booking"
+            ]
+        },
+        {
+            "id": "page13-prego-1",
+            "italian": "Prego?",
+            "english": "Excuse me? / Pardon?",
+            "category": "Classroom Language",
+            "chapter": 1,
+            "difficulty": "beginner",
+            "gender": null,
+            "pronunciation": "preh-go",
+            "tags": [
+                "classroom",
+                "polite_expressions"
+            ]
+        },
+        {
+            "id": "page13-come",
+            "italian": "Come?",
+            "english": "What? / How?",
+            "category": "Classroom Language",
+            "chapter": 1,
+            "difficulty": "beginner",
+            "gender": null,
+            "pronunciation": "ko-meh",
+            "tags": [
+                "classroom",
+                "questions"
+            ]
+        },
+        {
+            "id": "page13-ripeta",
+            "italian": "Ripeta, per favore",
+            "english": "Repeat, please",
+            "category": "Classroom Language",
+            "chapter": 1,
+            "difficulty": "beginner",
+            "gender": null,
+            "pronunciation": "ree-peh-tah per fah-vo-reh",
+            "tags": [
+                "classroom",
+                "requests"
+            ]
+        },
+        {
+            "id": "page13-capisce",
+            "italian": "Capisce?",
+            "english": "Do you understand?",
+            "category": "Classroom Language",
+            "chapter": 1,
+            "difficulty": "beginner",
+            "gender": null,
+            "pronunciation": "kah-pee-sheh",
+            "tags": [
+                "classroom",
+                "understanding"
+            ]
+        },
+        {
+            "id": "page13-capisco",
+            "italian": "S\u00ec, capisco",
+            "english": "Yes, I understand",
+            "category": "Classroom Language",
+            "chapter": 1,
+            "difficulty": "beginner",
+            "gender": null,
+            "pronunciation": "see kah-pee-sko",
+            "tags": [
+                "classroom",
+                "understanding"
+            ]
+        },
+        {
+            "id": "page13-non-capisco",
+            "italian": "Non capisco",
+            "english": "I don't understand",
+            "category": "Classroom Language",
+            "chapter": 1,
+            "difficulty": "beginner",
+            "gender": null,
+            "pronunciation": "non kah-pee-sko",
+            "tags": [
+                "classroom",
+                "understanding",
+                "negative"
+            ]
+        },
+        {
+            "id": "page17-zero",
+            "italian": "zero",
+            "english": "zero",
+            "category": "Numbers",
+            "chapter": 1,
+            "difficulty": "beginner",
+            "gender": null,
+            "pronunciation": "dzeh-ro",
+            "tags": [
+                "numbers",
+                "basic"
+            ]
+        },
+        {
+            "id": "page17-uno",
+            "italian": "uno",
+            "english": "one",
+            "category": "Numbers",
+            "chapter": 1,
+            "difficulty": "beginner",
+            "gender": "masculine",
+            "pronunciation": "oo-no",
+            "tags": [
+                "numbers",
+                "basic"
+            ]
+        },
+        {
+            "id": "page17-due",
+            "italian": "due",
+            "english": "two",
+            "category": "Numbers",
+            "chapter": 1,
+            "difficulty": "beginner",
+            "gender": null,
+            "pronunciation": "doo-eh",
+            "tags": [
+                "numbers",
+                "basic"
+            ]
+        },
+        {
+            "id": "page17-tre",
+            "italian": "tre",
+            "english": "three",
+            "category": "Numbers",
+            "chapter": 1,
+            "difficulty": "beginner",
+            "gender": null,
+            "pronunciation": "treh",
+            "tags": [
+                "numbers",
+                "basic"
+            ]
+        },
+        {
+            "id": "page17-quattro",
+            "italian": "quattro",
+            "english": "four",
+            "category": "Numbers",
+            "chapter": 1,
+            "difficulty": "beginner",
+            "gender": null,
+            "pronunciation": "kwaht-tro",
+            "tags": [
+                "numbers",
+                "basic"
+            ]
+        },
+        {
+            "id": "page17-cinque",
+            "italian": "cinque",
+            "english": "five",
+            "category": "Numbers",
+            "chapter": 1,
+            "difficulty": "beginner",
+            "gender": null,
+            "pronunciation": "cheen-kweh",
+            "tags": [
+                "numbers",
+                "basic"
+            ]
+        },
+        {
+            "id": "page17-sei",
+            "italian": "sei",
+            "english": "six",
+            "category": "Numbers",
+            "chapter": 1,
+            "difficulty": "beginner",
+            "gender": null,
+            "pronunciation": "say",
+            "tags": [
+                "numbers",
+                "basic"
+            ]
+        },
+        {
+            "id": "page17-sette",
+            "italian": "sette",
+            "english": "seven",
+            "category": "Numbers",
+            "chapter": 1,
+            "difficulty": "beginner",
+            "gender": null,
+            "pronunciation": "set-teh",
+            "tags": [
+                "numbers",
+                "basic"
+            ]
+        },
+        {
+            "id": "page17-otto",
+            "italian": "otto",
+            "english": "eight",
+            "category": "Numbers",
+            "chapter": 1,
+            "difficulty": "beginner",
+            "gender": null,
+            "pronunciation": "oht-to",
+            "tags": [
+                "numbers",
+                "basic"
+            ]
+        },
+        {
+            "id": "page17-nove",
+            "italian": "nove",
+            "english": "nine",
+            "category": "Numbers",
+            "chapter": 1,
+            "difficulty": "beginner",
+            "gender": null,
+            "pronunciation": "no-veh",
+            "tags": [
+                "numbers",
+                "basic"
+            ]
+        },
+        {
+            "id": "page17-dieci",
+            "italian": "dieci",
+            "english": "ten",
+            "category": "Numbers",
+            "chapter": 1,
+            "difficulty": "beginner",
+            "gender": null,
+            "pronunciation": "dee-eh-chee",
+            "tags": [
+                "numbers",
+                "basic"
+            ]
+        },
+        {
+            "id": "page42-universita",
+            "italian": "l'universit\u00e0",
+            "english": "the university",
+            "category": "Education",
+            "chapter": 2,
+            "difficulty": "beginner",
+            "gender": "feminine",
+            "pronunciation": "loo-nee-ver-see-tah",
+            "tags": [
+                "education",
+                "places"
+            ]
+        },
+        {
+            "id": "page42-facolta",
+            "italian": "la facolt\u00e0",
+            "english": "the faculty",
+            "category": "Education",
+            "chapter": 2,
+            "difficulty": "intermediate",
+            "gender": "feminine",
+            "pronunciation": "lah fah-kol-tah",
+            "tags": [
+                "education",
+                "university"
+            ]
+        },
+        {
+            "id": "page42-corso",
+            "italian": "il corso",
+            "english": "the course",
+            "category": "Education",
+            "chapter": 2,
+            "difficulty": "beginner",
+            "gender": "masculine",
+            "pronunciation": "eel kor-so",
+            "tags": [
+                "education",
+                "university"
+            ]
+        },
+        {
+            "id": "page42-lezione",
+            "italian": "la lezione",
+            "english": "the lesson",
+            "category": "Education",
+            "chapter": 2,
+            "difficulty": "beginner",
+            "gender": "feminine",
+            "pronunciation": "lah leh-tsee-oh-neh",
+            "tags": [
+                "education",
+                "classroom"
+            ]
+        },
+        {
+            "id": "page42-esame",
+            "italian": "l'esame",
+            "english": "the exam",
+            "category": "Education",
+            "chapter": 2,
+            "difficulty": "beginner",
+            "gender": "masculine",
+            "pronunciation": "leh-sah-meh",
+            "tags": [
+                "education",
+                "assessment"
+            ]
+        },
+        {
+            "id": "page42-voto",
+            "italian": "il voto",
+            "english": "the grade",
+            "category": "Education",
+            "chapter": 2,
+            "difficulty": "beginner",
+            "gender": "masculine",
+            "pronunciation": "eel vo-to",
+            "tags": [
+                "education",
+                "assessment"
+            ]
+        },
+        {
+            "id": "page42-libro",
+            "italian": "il libro",
+            "english": "the book",
+            "category": "Education",
+            "chapter": 2,
+            "difficulty": "beginner",
+            "gender": "masculine",
+            "pronunciation": "eel lee-bro",
+            "tags": [
+                "education",
+                "materials"
+            ]
+        },
+        {
+            "id": "page42-quaderno",
+            "italian": "il quaderno",
+            "english": "the notebook",
+            "category": "Education",
+            "chapter": 2,
+            "difficulty": "beginner",
+            "gender": "masculine",
+            "pronunciation": "eel kwah-der-no",
+            "tags": [
+                "education",
+                "materials"
+            ]
+        },
+        {
+            "id": "page42-penna",
+            "italian": "la penna",
+            "english": "the pen",
+            "category": "Education",
+            "chapter": 2,
+            "difficulty": "beginner",
+            "gender": "feminine",
+            "pronunciation": "lah pen-nah",
+            "tags": [
+                "education",
+                "materials"
+            ]
+        },
+        {
+            "id": "page42-matita",
+            "italian": "la matita",
+            "english": "the pencil",
+            "category": "Education",
+            "chapter": 2,
+            "difficulty": "beginner",
+            "gender": "feminine",
+            "pronunciation": "lah mah-tee-tah",
+            "tags": [
+                "education",
+                "materials"
+            ]
+        },
+        {
+            "id": "page63-colazione",
+            "italian": "la colazione",
+            "english": "breakfast",
+            "category": "Meals",
+            "chapter": 3,
+            "difficulty": "beginner",
+            "gender": "feminine",
+            "pronunciation": "lah ko-lah-tsee-oh-neh",
+            "tags": [
+                "meals",
+                "daily_routine"
+            ]
+        },
+        {
+            "id": "page63-pranzo",
+            "italian": "il pranzo",
+            "english": "lunch",
+            "category": "Meals",
+            "chapter": 3,
+            "difficulty": "beginner",
+            "gender": "masculine",
+            "pronunciation": "eel prahn-tso",
+            "tags": [
+                "meals",
+                "daily_routine"
+            ]
+        },
+        {
+            "id": "page63-cena",
+            "italian": "la cena",
+            "english": "dinner",
+            "category": "Meals",
+            "chapter": 3,
+            "difficulty": "beginner",
+            "gender": "feminine",
+            "pronunciation": "lah cheh-nah",
+            "tags": [
+                "meals",
+                "daily_routine"
+            ]
+        },
+        {
+            "id": "page63-antipasto",
+            "italian": "l'antipasto",
+            "english": "appetizer",
+            "category": "Food Courses",
+            "chapter": 3,
+            "difficulty": "intermediate",
+            "gender": "masculine",
+            "pronunciation": "lan-tee-pas-to",
+            "tags": [
+                "food",
+                "restaurant",
+                "courses"
+            ]
+        },
+        {
+            "id": "page63-primo",
+            "italian": "il primo piatto",
+            "english": "first course",
+            "category": "Food Courses",
+            "chapter": 3,
+            "difficulty": "intermediate",
+            "gender": "masculine",
+            "pronunciation": "eel pree-mo pee-aht-to",
+            "tags": [
+                "food",
+                "restaurant",
+                "courses"
+            ]
+        },
+        {
+            "id": "page63-secondo",
+            "italian": "il secondo piatto",
+            "english": "main course",
+            "category": "Food Courses",
+            "chapter": 3,
+            "difficulty": "intermediate",
+            "gender": "masculine",
+            "pronunciation": "eel seh-kon-do pee-aht-to",
+            "tags": [
+                "food",
+                "restaurant",
+                "courses"
+            ]
+        },
+        {
+            "id": "page63-contorno",
+            "italian": "il contorno",
+            "english": "side dish",
+            "category": "Food Courses",
+            "chapter": 3,
+            "difficulty": "intermediate",
+            "gender": "masculine",
+            "pronunciation": "eel kon-tor-no",
+            "tags": [
+                "food",
+                "restaurant",
+                "courses"
+            ]
+        },
+        {
+            "id": "page63-dolce",
+            "italian": "il dolce",
+            "english": "dessert",
+            "category": "Food Courses",
+            "chapter": 3,
+            "difficulty": "beginner",
+            "gender": "masculine",
+            "pronunciation": "eel dol-cheh",
+            "tags": [
+                "food",
+                "restaurant",
+                "dessert"
+            ]
+        },
+        {
+            "id": "page63-caffe",
+            "italian": "il caff\u00e8",
+            "english": "coffee",
+            "category": "Beverages",
+            "chapter": 3,
+            "difficulty": "beginner",
+            "gender": "masculine",
+            "pronunciation": "eel kaf-feh",
+            "tags": [
+                "drinks",
+                "italian_culture"
+            ]
+        },
+        {
+            "id": "page63-bicchiere",
+            "italian": "il bicchiere",
+            "english": "glass",
+            "category": "Tableware",
+            "chapter": 3,
+            "difficulty": "beginner",
+            "gender": "masculine",
+            "pronunciation": "eel bee-kee-eh-reh",
+            "tags": [
+                "tableware",
+                "restaurant"
+            ]
+        },
+        {
+            "id": "page63-bottiglia",
+            "italian": "la bottiglia",
+            "english": "bottle",
+            "category": "Tableware",
+            "chapter": 3,
+            "difficulty": "beginner",
+            "gender": "feminine",
+            "pronunciation": "lah bot-tee-lyah",
+            "tags": [
+                "tableware",
+                "restaurant"
+            ]
+        },
+        {
+            "id": "page63-forchetta",
+            "italian": "la forchetta",
+            "english": "fork",
+            "category": "Tableware",
+            "chapter": 3,
+            "difficulty": "beginner",
+            "gender": "feminine",
+            "pronunciation": "lah for-ket-tah",
+            "tags": [
+                "tableware",
+                "restaurant"
+            ]
+        },
+        {
+            "id": "page63-coltello",
+            "italian": "il coltello",
+            "english": "knife",
+            "category": "Tableware",
+            "chapter": 3,
+            "difficulty": "beginner",
+            "gender": "masculine",
+            "pronunciation": "eel kol-tel-lo",
+            "tags": [
+                "tableware",
+                "restaurant"
+            ]
+        },
+        {
+            "id": "page63-cucchiaio",
+            "italian": "il cucchiaio",
+            "english": "spoon",
+            "category": "Tableware",
+            "chapter": 3,
+            "difficulty": "beginner",
+            "gender": "masculine",
+            "pronunciation": "eel kook-kee-ah-ee-o",
+            "tags": [
+                "tableware",
+                "restaurant"
+            ]
+        },
+        {
+            "id": "page63-tovagliolo",
+            "italian": "il tovagliolo",
+            "english": "napkin",
+            "category": "Tableware",
+            "chapter": 3,
+            "difficulty": "beginner",
+            "gender": "masculine",
+            "pronunciation": "eel to-vah-lyoh-lo",
+            "tags": [
+                "tableware",
+                "restaurant"
+            ]
+        },
+        {
+            "id": "page88-ora",
+            "italian": "l'ora",
+            "english": "the hour/time",
+            "category": "Time",
+            "chapter": 4,
+            "difficulty": "beginner",
+            "gender": "feminine",
+            "pronunciation": "lo-rah",
+            "tags": [
+                "time",
+                "clock"
+            ]
+        },
+        {
+            "id": "page88-orologio",
+            "italian": "l'orologio",
+            "english": "the clock/watch",
+            "category": "Time",
+            "chapter": 4,
+            "difficulty": "beginner",
+            "gender": "masculine",
+            "pronunciation": "lo-ro-lo-joh",
+            "tags": [
+                "time",
+                "objects"
+            ]
+        },
+        {
+            "id": "page88-che-ora",
+            "italian": "Che ora \u00e8?",
+            "english": "What time is it?",
+            "category": "Time Expressions",
+            "chapter": 4,
+            "difficulty": "beginner",
+            "gender": null,
+            "pronunciation": "keh o-rah eh",
+            "tags": [
+                "time",
+                "questions"
+            ]
+        },
+        {
+            "id": "page88-e-lora",
+            "italian": "\u00c8 l'una",
+            "english": "It's one o'clock",
+            "category": "Time Expressions",
+            "chapter": 4,
+            "difficulty": "beginner",
+            "gender": null,
+            "pronunciation": "eh loo-nah",
+            "tags": [
+                "time",
+                "clock"
+            ]
+        },
+        {
+            "id": "page88-sono-le",
+            "italian": "Sono le due",
+            "english": "It's two o'clock",
+            "category": "Time Expressions",
+            "chapter": 4,
+            "difficulty": "beginner",
+            "gender": null,
+            "pronunciation": "so-no leh doo-eh",
+            "tags": [
+                "time",
+                "clock"
+            ]
+        },
+        {
+            "id": "page88-e-mezzo",
+            "italian": "e mezzo",
+            "english": "and a half",
+            "category": "Time Expressions",
+            "chapter": 4,
+            "difficulty": "beginner",
+            "gender": null,
+            "pronunciation": "eh med-dzo",
+            "tags": [
+                "time",
+                "fractions"
+            ]
+        },
+        {
+            "id": "page88-e-un-quarto",
+            "italian": "e un quarto",
+            "english": "and a quarter",
+            "category": "Time Expressions",
+            "chapter": 4,
+            "difficulty": "beginner",
+            "gender": null,
+            "pronunciation": "eh oon kwar-to",
+            "tags": [
+                "time",
+                "fractions"
+            ]
+        },
+        {
+            "id": "page88-meno-un-quarto",
+            "italian": "meno un quarto",
+            "english": "quarter to",
+            "category": "Time Expressions",
+            "chapter": 4,
+            "difficulty": "beginner",
+            "gender": null,
+            "pronunciation": "meh-no oon kwar-to",
+            "tags": [
+                "time",
+                "fractions"
+            ]
+        },
+        {
+            "id": "page88-minuto",
+            "italian": "il minuto",
+            "english": "the minute",
+            "category": "Time",
+            "chapter": 4,
+            "difficulty": "beginner",
+            "gender": "masculine",
+            "pronunciation": "eel mee-noo-to",
+            "tags": [
+                "time",
+                "measurement"
+            ]
+        },
+        {
+            "id": "page88-presto",
+            "italian": "presto",
+            "english": "early",
+            "category": "Time Descriptions",
+            "chapter": 4,
+            "difficulty": "beginner",
+            "gender": null,
+            "pronunciation": "pres-to",
+            "tags": [
+                "time",
+                "descriptions"
+            ]
+        },
+        {
+            "id": "page88-tardi",
+            "italian": "tardi",
+            "english": "late",
+            "category": "Time Descriptions",
+            "chapter": 4,
+            "difficulty": "beginner",
+            "gender": null,
+            "pronunciation": "tar-dee",
+            "tags": [
+                "time",
+                "descriptions"
+            ]
+        },
+        {
+            "id": "page88-in-ritardo",
+            "italian": "in ritardo",
+            "english": "late (running late)",
+            "category": "Time Descriptions",
+            "chapter": 4,
+            "difficulty": "intermediate",
+            "gender": null,
+            "pronunciation": "een ree-tar-do",
+            "tags": [
+                "time",
+                "descriptions"
+            ]
+        },
+        {
+            "id": "page88-in-orario",
+            "italian": "in orario",
+            "english": "on time",
+            "category": "Time Descriptions",
+            "chapter": 4,
+            "difficulty": "intermediate",
+            "gender": null,
+            "pronunciation": "een o-rah-ree-o",
+            "tags": [
+                "time",
+                "descriptions"
+            ]
+        },
+        {
+            "id": "page113-marito",
+            "italian": "il marito",
+            "english": "the husband",
+            "category": "Family Relations",
+            "chapter": 5,
+            "difficulty": "beginner",
+            "gender": "masculine",
+            "pronunciation": "eel mah-ree-to",
+            "tags": [
+                "family",
+                "marriage"
+            ]
+        },
+        {
+            "id": "page113-moglie",
+            "italian": "la moglie",
+            "english": "the wife",
+            "category": "Family Relations",
+            "chapter": 5,
+            "difficulty": "beginner",
+            "gender": "feminine",
+            "pronunciation": "lah mo-lyeh",
+            "tags": [
+                "family",
+                "marriage"
+            ]
+        },
+        {
+            "id": "page113-fidanzato",
+            "italian": "il fidanzato",
+            "english": "the boyfriend/fianc\u00e9",
+            "category": "Family Relations",
+            "chapter": 5,
+            "difficulty": "intermediate",
+            "gender": "masculine",
+            "pronunciation": "eel fee-dan-tsah-to",
+            "tags": [
+                "family",
+                "relationships"
+            ]
+        },
+        {
+            "id": "page113-fidanzata",
+            "italian": "la fidanzata",
+            "english": "the girlfriend/fianc\u00e9e",
+            "category": "Family Relations",
+            "chapter": 5,
+            "difficulty": "intermediate",
+            "gender": "feminine",
+            "pronunciation": "lah fee-dan-tsah-tah",
+            "tags": [
+                "family",
+                "relationships"
+            ]
+        },
+        {
+            "id": "page113-nipote-m",
+            "italian": "il nipote",
+            "english": "the nephew/grandson",
+            "category": "Extended Family",
+            "chapter": 5,
+            "difficulty": "intermediate",
+            "gender": "masculine",
+            "pronunciation": "eel nee-po-teh",
+            "tags": [
+                "family",
+                "extended_family"
+            ]
+        },
+        {
+            "id": "page113-nipote-f",
+            "italian": "la nipote",
+            "english": "the niece/granddaughter",
+            "category": "Extended Family",
+            "chapter": 5,
+            "difficulty": "intermediate",
+            "gender": "feminine",
+            "pronunciation": "lah nee-po-teh",
+            "tags": [
+                "family",
+                "extended_family"
+            ]
+        },
+        {
+            "id": "page114-suocero",
+            "italian": "il suocero",
+            "english": "the father-in-law",
+            "category": "Extended Family",
+            "chapter": 5,
+            "difficulty": "intermediate",
+            "gender": "masculine",
+            "pronunciation": "eel swoh-cheh-ro",
+            "tags": [
+                "family",
+                "in_laws"
+            ]
+        },
+        {
+            "id": "page114-suocera",
+            "italian": "la suocera",
+            "english": "the mother-in-law",
+            "category": "Extended Family",
+            "chapter": 5,
+            "difficulty": "intermediate",
+            "gender": "feminine",
+            "pronunciation": "lah swoh-cheh-rah",
+            "tags": [
+                "family",
+                "in_laws"
+            ]
+        },
+        {
+            "id": "page114-cognato",
+            "italian": "il cognato",
+            "english": "the brother-in-law",
+            "category": "Extended Family",
+            "chapter": 5,
+            "difficulty": "intermediate",
+            "gender": "masculine",
+            "pronunciation": "eel ko-nyah-to",
+            "tags": [
+                "family",
+                "in_laws"
+            ]
+        },
+        {
+            "id": "page114-cognata",
+            "italian": "la cognata",
+            "english": "the sister-in-law",
+            "category": "Extended Family",
+            "chapter": 5,
+            "difficulty": "intermediate",
+            "gender": "feminine",
+            "pronunciation": "lah ko-nyah-tah",
+            "tags": [
+                "family",
+                "in_laws"
+            ]
+        },
+        {
+            "id": "page114-sposato",
+            "italian": "sposato",
+            "english": "married (male)",
+            "category": "Marital Status",
+            "chapter": 5,
+            "difficulty": "beginner",
+            "gender": "masculine",
+            "pronunciation": "spo-sah-to",
+            "tags": [
+                "family",
+                "marital_status"
+            ]
+        },
+        {
+            "id": "page114-sposata",
+            "italian": "sposata",
+            "english": "married (female)",
+            "category": "Marital Status",
+            "chapter": 5,
+            "difficulty": "beginner",
+            "gender": "feminine",
+            "pronunciation": "spo-sah-tah",
+            "tags": [
+                "family",
+                "marital_status"
+            ]
+        },
+        {
+            "id": "page114-single",
+            "italian": "single",
+            "english": "single",
+            "category": "Marital Status",
+            "chapter": 5,
+            "difficulty": "beginner",
+            "gender": null,
+            "pronunciation": "seen-gleh",
+            "tags": [
+                "family",
+                "marital_status"
+            ]
+        },
+        {
+            "id": "page114-divorziato",
+            "italian": "divorziato",
+            "english": "divorced (male)",
+            "category": "Marital Status",
+            "chapter": 5,
+            "difficulty": "intermediate",
+            "gender": "masculine",
+            "pronunciation": "dee-vor-tsee-ah-to",
+            "tags": [
+                "family",
+                "marital_status"
+            ]
+        },
+        {
+            "id": "page114-divorziata",
+            "italian": "divorziata",
+            "english": "divorced (female)",
+            "category": "Marital Status",
+            "chapter": 5,
+            "difficulty": "intermediate",
+            "gender": "feminine",
+            "pronunciation": "dee-vor-tsee-ah-tah",
+            "tags": [
+                "family",
+                "marital_status"
+            ]
+        },
+        {
+            "id": "word-1",
+            "italian": "la mattina",
+            "english": "the morning",
+            "category": "time_periods",
+            "chapter": 4,
+            "difficulty": "intermediate",
+            "gender": "feminine",
+            "pronunciation": "lah maht-tee-nah",
+            "tags": [
+                "time_periods",
+                "daily_routine"
+            ]
+        },
+        {
+            "id": "word-2",
+            "italian": "il pomeriggio",
+            "english": "the afternoon",
+            "category": "time_periods",
+            "chapter": 4,
+            "difficulty": "intermediate",
+            "gender": "masculine",
+            "pronunciation": "eel poh-meh-ree-joh",
+            "tags": [
+                "time_periods",
+                "daily_routine"
+            ]
+        },
+        {
+            "id": "word-3",
+            "italian": "la sera",
+            "english": "the evening",
+            "category": "time_periods",
+            "chapter": 4,
+            "difficulty": "intermediate",
+            "gender": "feminine",
+            "pronunciation": "lah seh-rah",
+            "tags": [
+                "time_periods",
+                "daily_routine"
+            ]
+        },
+        {
+            "id": "word-4",
+            "italian": "la notte",
+            "english": "the night",
+            "category": "time_periods",
+            "chapter": 4,
+            "difficulty": "intermediate",
+            "gender": "feminine",
+            "pronunciation": "lah noht-teh",
+            "tags": [
+                "time_periods",
+                "daily_routine"
+            ]
+        },
+        {
+            "id": "word-5",
+            "italian": "alzarsi",
+            "english": "to get up",
+            "category": "daily_activities",
+            "chapter": 4,
+            "difficulty": "intermediate",
+            "pronunciation": "ahl-tsahr-see",
+            "tags": [
+                "daily_activities",
+                "reflexive_verbs"
+            ]
+        },
+        {
+            "id": "word-6",
+            "italian": "fare colazione",
+            "english": "to have breakfast",
+            "category": "daily_activities",
+            "chapter": 4,
+            "difficulty": "intermediate",
+            "pronunciation": "fah-reh koh-lah-tsee-oh-neh",
+            "tags": [
+                "daily_activities",
+                "expressions_with_fare"
+            ]
+        },
+        {
+            "id": "word-7",
+            "italian": "andare al lavoro",
+            "english": "to go to work",
+            "category": "daily_activities",
+            "chapter": 4,
+            "difficulty": "intermediate",
+            "pronunciation": "ahn-dah-reh ahl lah-voh-roh",
+            "tags": [
+                "daily_activities",
+                "work"
+            ]
+        },
+        {
+            "id": "word-8",
+            "italian": "pranzare",
+            "english": "to have lunch",
+            "category": "daily_activities",
+            "chapter": 4,
+            "difficulty": "intermediate",
+            "pronunciation": "prahn-tsah-reh",
+            "tags": [
+                "daily_activities",
+                "meals"
+            ]
+        },
+        {
+            "id": "word-9",
+            "italian": "cenare",
+            "english": "to have dinner",
+            "category": "daily_activities",
+            "chapter": 4,
+            "difficulty": "intermediate",
+            "pronunciation": "cheh-nah-reh",
+            "tags": [
+                "daily_activities",
+                "meals"
+            ]
+        },
+        {
+            "id": "word-10",
+            "italian": "andare a letto",
+            "english": "to go to bed",
+            "category": "daily_activities",
+            "chapter": 4,
+            "difficulty": "intermediate",
+            "pronunciation": "ahn-dah-reh ah leht-toh",
+            "tags": [
+                "daily_activities",
+                "evening_routine"
+            ]
+        },
+        {
+            "id": "word-11",
+            "italian": "sempre",
+            "english": "always",
+            "category": "frequency_adverbs",
+            "chapter": 4,
+            "difficulty": "intermediate",
+            "pronunciation": "sem-preh",
+            "tags": [
+                "frequency_adverbs",
+                "100_percent"
+            ]
+        },
+        {
+            "id": "word-12",
+            "italian": "spesso",
+            "english": "often",
+            "category": "frequency_adverbs",
+            "chapter": 4,
+            "difficulty": "intermediate",
+            "pronunciation": "spess-soh",
+            "tags": [
+                "frequency_adverbs",
+                "75_percent"
+            ]
+        },
+        {
+            "id": "word-13",
+            "italian": "qualche volta",
+            "english": "sometimes",
+            "category": "frequency_adverbs",
+            "chapter": 4,
+            "difficulty": "intermediate",
+            "pronunciation": "kwal-keh vol-tah",
+            "tags": [
+                "frequency_adverbs",
+                "50_percent"
+            ]
+        },
+        {
+            "id": "word-14",
+            "italian": "raramente",
+            "english": "rarely",
+            "category": "frequency_adverbs",
+            "chapter": 4,
+            "difficulty": "intermediate",
+            "pronunciation": "rah-rah-men-teh",
+            "tags": [
+                "frequency_adverbs",
+                "25_percent"
+            ]
+        },
+        {
+            "id": "word-15",
+            "italian": "mai",
+            "english": "never",
+            "category": "frequency_adverbs",
+            "chapter": 4,
+            "difficulty": "intermediate",
+            "pronunciation": "my",
+            "tags": [
+                "frequency_adverbs",
+                "0_percent",
+                "negative"
+            ]
+        },
+        {
+            "id": "word-16",
+            "italian": "di solito",
+            "english": "usually",
+            "category": "frequency_adverbs",
+            "chapter": 4,
+            "difficulty": "intermediate",
+            "pronunciation": "dee soh-lee-toh",
+            "tags": [
+                "frequency_adverbs",
+                "80_percent"
+            ]
+        },
+        {
+            "id": "word-17",
+            "italian": "la famiglia",
+            "english": "the family",
+            "category": "family_general",
+            "chapter": 5,
+            "difficulty": "intermediate",
+            "gender": "feminine",
+            "pronunciation": "lah fah-mee-lyah",
+            "tags": [
+                "family_general"
+            ]
+        },
+        {
+            "id": "word-18",
+            "italian": "i genitori",
+            "english": "the parents",
+            "category": "immediate_family",
+            "chapter": 5,
+            "difficulty": "intermediate",
+            "gender": "masculine_plural",
+            "pronunciation": "ee jeh-nee-toh-ree",
+            "tags": [
+                "immediate_family",
+                "plural"
+            ]
+        },
+        {
+            "id": "word-19",
+            "italian": "il padre",
+            "english": "the father",
+            "category": "immediate_family",
+            "chapter": 5,
+            "difficulty": "intermediate",
+            "gender": "masculine",
+            "pronunciation": "eel pah-dreh",
+            "tags": [
+                "immediate_family",
+                "male"
+            ]
+        },
+        {
+            "id": "word-20",
+            "italian": "la madre",
+            "english": "the mother",
+            "category": "immediate_family",
+            "chapter": 5,
+            "difficulty": "intermediate",
+            "gender": "feminine",
+            "pronunciation": "lah mah-dreh",
+            "tags": [
+                "immediate_family",
+                "female"
+            ]
+        },
+        {
+            "id": "word-21",
+            "italian": "il figlio",
+            "english": "the son",
+            "category": "immediate_family",
+            "chapter": 5,
+            "difficulty": "intermediate",
+            "gender": "masculine",
+            "pronunciation": "eel fee-lyoh",
+            "tags": [
+                "immediate_family",
+                "male",
+                "children"
+            ]
+        },
+        {
+            "id": "word-22",
+            "italian": "la figlia",
+            "english": "the daughter",
+            "category": "immediate_family",
+            "chapter": 5,
+            "difficulty": "intermediate",
+            "gender": "feminine",
+            "pronunciation": "lah fee-lyah",
+            "tags": [
+                "immediate_family",
+                "female",
+                "children"
+            ]
+        },
+        {
+            "id": "word-23",
+            "italian": "il fratello",
+            "english": "the brother",
+            "category": "immediate_family",
+            "chapter": 5,
+            "difficulty": "intermediate",
+            "gender": "masculine",
+            "pronunciation": "eel frah-tehl-loh",
+            "tags": [
+                "immediate_family",
+                "male",
+                "siblings"
+            ]
+        },
+        {
+            "id": "word-24",
+            "italian": "la sorella",
+            "english": "the sister",
+            "category": "immediate_family",
+            "chapter": 5,
+            "difficulty": "intermediate",
+            "gender": "feminine",
+            "pronunciation": "lah soh-rehl-lah",
+            "tags": [
+                "immediate_family",
+                "female",
+                "siblings"
+            ]
+        },
+        {
+            "id": "word-25",
+            "italian": "i nonni",
+            "english": "the grandparents",
+            "category": "extended_family",
+            "chapter": 5,
+            "difficulty": "intermediate",
+            "gender": "masculine_plural",
+            "pronunciation": "ee nohn-nee",
+            "tags": [
+                "extended_family",
+                "plural",
+                "grandparents"
+            ]
+        },
+        {
+            "id": "word-26",
+            "italian": "il nonno",
+            "english": "the grandfather",
+            "category": "extended_family",
+            "chapter": 5,
+            "difficulty": "intermediate",
+            "gender": "masculine",
+            "pronunciation": "eel nohn-noh",
+            "tags": [
+                "extended_family",
+                "male",
+                "grandparents"
+            ]
+        },
+        {
+            "id": "word-27",
+            "italian": "la nonna",
+            "english": "the grandmother",
+            "category": "extended_family",
+            "chapter": 5,
+            "difficulty": "intermediate",
+            "gender": "feminine",
+            "pronunciation": "lah nohn-nah",
+            "tags": [
+                "extended_family",
+                "female",
+                "grandparents"
+            ]
+        },
+        {
+            "id": "word-28",
+            "italian": "lo zio",
+            "english": "the uncle",
+            "category": "extended_family",
+            "chapter": 5,
+            "difficulty": "intermediate",
+            "gender": "masculine",
+            "pronunciation": "loh tsee-oh",
+            "tags": [
+                "extended_family",
+                "male",
+                "uncles_aunts"
+            ]
+        },
+        {
+            "id": "word-29",
+            "italian": "la zia",
+            "english": "the aunt",
+            "category": "extended_family",
+            "chapter": 5,
+            "difficulty": "intermediate",
+            "gender": "feminine",
+            "pronunciation": "lah tsee-ah",
+            "tags": [
+                "extended_family",
+                "female",
+                "uncles_aunts"
+            ]
+        },
+        {
+            "id": "word-30",
+            "italian": "il cugino",
+            "english": "the cousin (male)",
+            "category": "extended_family",
+            "chapter": 5,
+            "difficulty": "intermediate",
+            "gender": "masculine",
+            "pronunciation": "eel koo-jee-noh",
+            "tags": [
+                "extended_family",
+                "male",
+                "cousins"
+            ]
+        },
+        {
+            "id": "word-31",
+            "italian": "la cugina",
+            "english": "the cousin (female)",
+            "category": "extended_family",
+            "chapter": 5,
+            "difficulty": "intermediate",
+            "gender": "feminine",
+            "pronunciation": "lah koo-jee-nah",
+            "tags": [
+                "extended_family",
+                "female",
+                "cousins"
+            ]
+        }
+    ]
+}

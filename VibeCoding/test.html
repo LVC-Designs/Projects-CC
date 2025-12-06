@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Professional Website Development Packages</title>
+    <meta name="description" content="Choose from our Basic, Standard, or Premium website development packages with built-in SEO optimization">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            height: 100vh;
+            overflow: hidden;
+            background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%);
+            color: #333;
+        }
+
+        .container {
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            padding: 2rem;
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+
+        .header {
+            text-align: center;
+            margin-bottom: 2rem;
+        }
+
+        .header h1 {
+            font-size: 2.5rem;
+            color: white;
+            margin-bottom: 0.5rem;
+            font-weight: 700;
+        }
+
+        .header p {
+            font-size: 1.2rem;
+            color: rgba(255, 255, 255, 0.9);
+            font-weight: 300;
+        }
+
+        .packages {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 2rem;
+            flex: 1;
+            align-items: start;
+        }
+
+        .package {
+            background: white;
+            border-radius: 20px;
+            padding: 2rem;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            height: 100%;
+            display: flex;
+            flex-direction: column;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .package:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 25px 80px rgba(0, 0, 0, 0.15);
+        }
+
+        .package.featured {
+            transform: scale(1.05);
+            border: 3px solid #4CAF50;
+        }
+
+        .package.featured::before {
+            content: 'MOST POPULAR';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            background: #4CAF50;
+            color: white;
+            text-align: center;
+            padding: 0.5rem;
+            font-size: 0.8rem;
+            font-weight: 600;
+            letter-spacing: 1px;
+        }
+
+        .package-header {
+            text-align: center;
+            margin-bottom: 1.5rem;
+        }
+
+        .package-name {
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: #2c3e50;
+            margin-bottom: 0.5rem;
+        }
+
+        .package-price {
+            font-size: 2.2rem;
+            font-weight: 800;
+            color: #3498db;
+            margin-bottom: 0.3rem;
+        }
+
+        .package-duration {
+            font-size: 0.9rem;
+            color: #7f8c8d;
+            font-weight: 500;
+        }
+
+        .features-list {
+            list-style: none;
+            flex: 1;
+            margin-bottom: 1.5rem;
+        }
+
+        .features-list li {
+            padding: 0.4rem 0;
+            font-size: 0.85rem;
+            color: #555;
+            display: flex;
+            align-items: center;
+            line-height: 1.4;
+        }
+
+        .features-list li::before {
+            content: '✓';
+            color: #27ae60;
+            font-weight: bold;
+            margin-right: 0.8rem;
+            font-size: 1rem;
+        }
+
+        .cta-button {
+            background: linear-gradient(45deg, #3498db, #2980b9);
+            color: white;
+            border: none;
+            padding: 1rem 1.5rem;
+            border-radius: 50px;
+            font-size: 1rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            margin-top: auto;
+        }
+
+        .cta-button:hover {
+            background: linear-gradient(45deg, #2980b9, #3498db);
+            transform: translateY(-2px);
+        }
+
+        .package.featured .cta-button {
+            background: linear-gradient(45deg, #27ae60, #2ecc71);
+        }
+
+        .package.featured .cta-button:hover {
+            background: linear-gradient(45deg, #2ecc71, #27ae60);
+        }
+
+        .seo-badge {
+            background: #e74c3c;
+            color: white;
+            padding: 0.3rem 0.8rem;
+            border-radius: 20px;
+            font-size: 0.7rem;
+            font-weight: 600;
+            position: absolute;
+            top: 1rem;
+            right: 1rem;
+            text-transform: uppercase;
+        }
+
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .package {
+            animation: fadeInUp 0.6s ease forwards;
+        }
+
+        .package:nth-child(2) {
+            animation-delay: 0.1s;
+        }
+
+        .package:nth-child(3) {
+            animation-delay: 0.2s;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>Website Development Packages</h1>
+            <p>Professional websites with built-in SEO optimization</p>
+        </div>
+        
+        <div class="packages">
+            <!-- Basic Package -->
+            <div class="package">
+                <div class="seo-badge">SEO Included</div>
+                <div class="package-header">
+                    <h2 class="package-name">BASIC</h2>
+                    <div class="package-price">$800-1,200</div>
+                    <div class="package-duration">7-10 Business Days</div>
+                </div>
+                
+                <ul class="features-list">
+                    <li>Functional responsive website</li>
+                    <li>Up to 5 pages</li>
+                    <li>2 rounds of revisions</li>
+                    <li>Basic content upload</li>
+                    <li>Standard plugin installation</li>
+                    <li>Basic hosting setup</li>
+                    <li>Social media icons</li>
+                    <li>Basic on-page SEO setup</li>
+                    <li>Google Analytics installation</li>
+                    <li>XML sitemap creation</li>
+                    <li>Meta titles & descriptions</li>
+                </ul>
+                
+                <button class="cta-button">Get Started</button>
+            </div>
+
+            <!-- Standard Package -->
+            <div class="package featured">
+                <div class="seo-badge">Advanced SEO</div>
+                <div class="package-header">
+                    <h2 class="package-name">STANDARD</h2>
+                    <div class="package-price">$1,500-2,500</div>
+                    <div class="package-duration">14-21 Business Days</div>
+                </div>
+                
+                <ul class="features-list">
+                    <li>Professional responsive website</li>
+                    <li>Up to 10 pages</li>
+                    <li>3 rounds of revisions</li>
+                    <li>Full content upload & formatting</li>
+                    <li>Advanced plugin installation</li>
+                    <li>E-commerce functionality (25 products)</li>
+                    <li>Payment integration (PayPal, Stripe)</li>
+                    <li>Opt-in form integration</li>
+                    <li>Speed optimization</li>
+                    <li>Complete hosting setup</li>
+                    <li>Comprehensive SEO optimization</li>
+                    <li>Schema markup implementation</li>
+                    <li>Local SEO setup</li>
+                </ul>
+                
+                <button class="cta-button">Most Popular</button>
+            </div>
+
+            <!-- Premium Package -->
+            <div class="package">
+                <div class="seo-badge">Enterprise SEO</div>
+                <div class="package-header">
+                    <h2 class="package-name">PREMIUM</h2>
+                    <div class="package-price">$2,800-4,500</div>
+                    <div class="package-duration">21-30 Business Days</div>
+                </div>
+                
+                <ul class="features-list">
+                    <li>Custom responsive website design</li>
+                    <li>Up to 20 pages</li>
+                    <li>5 rounds of revisions</li>
+                    <li>Professional content optimization</li>
+                    <li>Custom plugin development</li>
+                    <li>Advanced e-commerce (100 products)</li>
+                    <li>Multiple payment integrations</li>
+                    <li>Autoresponder integration</li>
+                    <li>Premium speed optimization</li>
+                    <li>Complete hosting & maintenance</li>
+                    <li>Full social media integration</li>
+                    <li>Licensed stock images (20)</li>
+                    <li>Advanced SEO audit & strategy</li>
+                    <li>Technical SEO optimization</li>
+                    <li>3-month SEO performance reports</li>
+                </ul>
+                
+                <button class="cta-button">Go Premium</button>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

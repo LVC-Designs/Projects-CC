@@ -1,0 +1,1929 @@
+{
+  "metadata": {
+    "totalWords": 146,
+    "categories": [
+      "Greetings",
+      "Family",
+      "Restaurant",
+      "Daily Routine",
+      "Family Relations",
+      "City & Transportation",
+      "Shopping & Clothing"
+    ],
+    "difficulties": [
+      "beginner",
+      "intermediate",
+      "advanced"
+    ],
+    "chapters": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "createdAt": "2025-09-20T11:20:46.531Z",
+    "enhancement": "Chapters 4-5 enhanced with comprehensive vocabulary including all Vocabolario sections"
+  },
+  "words": [
+    {
+      "id": "greetings-ciao",
+      "italian": "ciao",
+      "english": "hello, goodbye",
+      "category": "Greetings",
+      "chapter": 1,
+      "difficulty": "beginner",
+      "gender": null,
+      "pronunciation": "chao",
+      "tags": [
+        "greeting",
+        "informal"
+      ]
+    },
+    {
+      "id": "greetings-buongiorno",
+      "italian": "buongiorno",
+      "english": "good morning",
+      "category": "Greetings",
+      "chapter": 1,
+      "difficulty": "beginner",
+      "gender": null,
+      "pronunciation": "buon-jor-no",
+      "tags": [
+        "greeting",
+        "formal"
+      ]
+    },
+    {
+      "id": "greetings-buonasera",
+      "italian": "buonasera",
+      "english": "good evening",
+      "category": "Greetings",
+      "chapter": 1,
+      "difficulty": "beginner",
+      "gender": null,
+      "pronunciation": "buona-se-ra",
+      "tags": [
+        "greeting",
+        "formal"
+      ]
+    },
+    {
+      "id": "greetings-grazie",
+      "italian": "grazie",
+      "english": "thank you",
+      "category": "Greetings",
+      "chapter": 1,
+      "difficulty": "beginner",
+      "gender": null,
+      "pronunciation": "gra-tsie",
+      "tags": [
+        "politeness"
+      ]
+    },
+    {
+      "id": "greetings-prego",
+      "italian": "prego",
+      "english": "you're welcome",
+      "category": "Greetings",
+      "chapter": 1,
+      "difficulty": "beginner",
+      "gender": null,
+      "pronunciation": "pre-go",
+      "tags": [
+        "politeness"
+      ]
+    },
+    {
+      "id": "greetings-scusi",
+      "italian": "scusi",
+      "english": "excuse me (formal)",
+      "category": "Greetings",
+      "chapter": 1,
+      "difficulty": "beginner",
+      "gender": null,
+      "pronunciation": "sku-zi",
+      "tags": [
+        "politeness",
+        "formal"
+      ]
+    },
+    {
+      "id": "greetings-perfavore",
+      "italian": "per favore",
+      "english": "please",
+      "category": "Greetings",
+      "chapter": 1,
+      "difficulty": "beginner",
+      "gender": null,
+      "pronunciation": "per fa-vo-re",
+      "tags": [
+        "politeness"
+      ]
+    },
+    {
+      "id": "greetings-si",
+      "italian": "sì",
+      "english": "yes",
+      "category": "Greetings",
+      "chapter": 1,
+      "difficulty": "beginner",
+      "gender": null,
+      "pronunciation": "si",
+      "tags": [
+        "basic"
+      ]
+    },
+    {
+      "id": "greetings-no",
+      "italian": "no",
+      "english": "no",
+      "category": "Greetings",
+      "chapter": 1,
+      "difficulty": "beginner",
+      "gender": null,
+      "pronunciation": "no",
+      "tags": [
+        "basic"
+      ]
+    },
+    {
+      "id": "greetings-bene",
+      "italian": "bene",
+      "english": "well, good",
+      "category": "Greetings",
+      "chapter": 1,
+      "difficulty": "beginner",
+      "gender": null,
+      "pronunciation": "be-ne",
+      "tags": [
+        "basic"
+      ]
+    },
+    {
+      "id": "greetings-sono",
+      "italian": "sono",
+      "english": "I am",
+      "category": "Greetings",
+      "chapter": 1,
+      "difficulty": "beginner",
+      "gender": null,
+      "pronunciation": "so-no",
+      "tags": [
+        "verb",
+        "essere"
+      ]
+    },
+    {
+      "id": "greetings-michiamo",
+      "italian": "mi chiamo",
+      "english": "my name is",
+      "category": "Greetings",
+      "chapter": 1,
+      "difficulty": "beginner",
+      "gender": null,
+      "pronunciation": "mi kia-mo",
+      "tags": [
+        "introduction"
+      ]
+    },
+    {
+      "id": "greetings-piacere",
+      "italian": "piacere",
+      "english": "pleasure",
+      "category": "Greetings",
+      "chapter": 1,
+      "difficulty": "beginner",
+      "gender": null,
+      "pronunciation": "pia-che-re",
+      "tags": [
+        "introduction"
+      ]
+    },
+    {
+      "id": "family-famiglia",
+      "italian": "famiglia",
+      "english": "family",
+      "category": "Family",
+      "chapter": 2,
+      "difficulty": "beginner",
+      "gender": "feminine",
+      "pronunciation": "fa-mi-lya",
+      "tags": [
+        "family",
+        "group"
+      ]
+    },
+    {
+      "id": "family-padre",
+      "italian": "padre",
+      "english": "father",
+      "category": "Family",
+      "chapter": 2,
+      "difficulty": "beginner",
+      "gender": "masculine",
+      "pronunciation": "pa-dre",
+      "tags": [
+        "family",
+        "parent"
+      ]
+    },
+    {
+      "id": "family-madre",
+      "italian": "madre",
+      "english": "mother",
+      "category": "Family",
+      "chapter": 2,
+      "difficulty": "beginner",
+      "gender": "feminine",
+      "pronunciation": "ma-dre",
+      "tags": [
+        "family",
+        "parent"
+      ]
+    },
+    {
+      "id": "family-figlio",
+      "italian": "figlio",
+      "english": "son",
+      "category": "Family",
+      "chapter": 2,
+      "difficulty": "beginner",
+      "gender": "masculine",
+      "pronunciation": "fi-lyo",
+      "tags": [
+        "family",
+        "child"
+      ]
+    },
+    {
+      "id": "family-figlia",
+      "italian": "figlia",
+      "english": "daughter",
+      "category": "Family",
+      "chapter": 2,
+      "difficulty": "beginner",
+      "gender": "feminine",
+      "pronunciation": "fi-lya",
+      "tags": [
+        "family",
+        "child"
+      ]
+    },
+    {
+      "id": "family-fratello",
+      "italian": "fratello",
+      "english": "brother",
+      "category": "Family",
+      "chapter": 2,
+      "difficulty": "beginner",
+      "gender": "masculine",
+      "pronunciation": "fra-tel-lo",
+      "tags": [
+        "family",
+        "sibling"
+      ]
+    },
+    {
+      "id": "family-sorella",
+      "italian": "sorella",
+      "english": "sister",
+      "category": "Family",
+      "chapter": 2,
+      "difficulty": "beginner",
+      "gender": "feminine",
+      "pronunciation": "so-rel-la",
+      "tags": [
+        "family",
+        "sibling"
+      ]
+    },
+    {
+      "id": "family-nonno",
+      "italian": "nonno",
+      "english": "grandfather",
+      "category": "Family",
+      "chapter": 2,
+      "difficulty": "beginner",
+      "gender": "masculine",
+      "pronunciation": "non-no",
+      "tags": [
+        "family",
+        "grandparent"
+      ]
+    },
+    {
+      "id": "family-nonna",
+      "italian": "nonna",
+      "english": "grandmother",
+      "category": "Family",
+      "chapter": 2,
+      "difficulty": "beginner",
+      "gender": "feminine",
+      "pronunciation": "non-na",
+      "tags": [
+        "family",
+        "grandparent"
+      ]
+    },
+    {
+      "id": "family-zio",
+      "italian": "zio",
+      "english": "uncle",
+      "category": "Family",
+      "chapter": 2,
+      "difficulty": "beginner",
+      "gender": "masculine",
+      "pronunciation": "tsi-o",
+      "tags": [
+        "family",
+        "relative"
+      ]
+    },
+    {
+      "id": "family-zia",
+      "italian": "zia",
+      "english": "aunt",
+      "category": "Family",
+      "chapter": 2,
+      "difficulty": "beginner",
+      "gender": "feminine",
+      "pronunciation": "tsi-a",
+      "tags": [
+        "family",
+        "relative"
+      ]
+    },
+    {
+      "id": "family-marito",
+      "italian": "marito",
+      "english": "husband",
+      "category": "Family",
+      "chapter": 2,
+      "difficulty": "beginner",
+      "gender": "masculine",
+      "pronunciation": "ma-ri-to",
+      "tags": [
+        "family",
+        "spouse"
+      ]
+    },
+    {
+      "id": "family-moglie",
+      "italian": "moglie",
+      "english": "wife",
+      "category": "Family",
+      "chapter": 2,
+      "difficulty": "beginner",
+      "gender": "feminine",
+      "pronunciation": "mo-lye",
+      "tags": [
+        "family",
+        "spouse"
+      ]
+    },
+    {
+      "id": "restaurant-ristorante",
+      "italian": "ristorante",
+      "english": "restaurant",
+      "category": "Restaurant",
+      "chapter": 3,
+      "difficulty": "beginner",
+      "gender": "masculine",
+      "pronunciation": "ri-sto-ran-te",
+      "tags": [
+        "place",
+        "dining"
+      ]
+    },
+    {
+      "id": "restaurant-cameriere",
+      "italian": "cameriere",
+      "english": "waiter",
+      "category": "Restaurant",
+      "chapter": 3,
+      "difficulty": "beginner",
+      "gender": "masculine",
+      "pronunciation": "ka-me-rie-re",
+      "tags": [
+        "person",
+        "service"
+      ]
+    },
+    {
+      "id": "restaurant-cameriera",
+      "italian": "cameriera",
+      "english": "waitress",
+      "category": "Restaurant",
+      "chapter": 3,
+      "difficulty": "beginner",
+      "gender": "feminine",
+      "pronunciation": "ka-me-rie-ra",
+      "tags": [
+        "person",
+        "service"
+      ]
+    },
+    {
+      "id": "restaurant-tavolo",
+      "italian": "tavolo",
+      "english": "table",
+      "category": "Restaurant",
+      "chapter": 3,
+      "difficulty": "beginner",
+      "gender": "masculine",
+      "pronunciation": "ta-vo-lo",
+      "tags": [
+        "furniture",
+        "dining"
+      ]
+    },
+    {
+      "id": "restaurant-menu",
+      "italian": "menu",
+      "english": "menu",
+      "category": "Restaurant",
+      "chapter": 3,
+      "difficulty": "beginner",
+      "gender": "masculine",
+      "pronunciation": "me-nu",
+      "tags": [
+        "food",
+        "list"
+      ]
+    },
+    {
+      "id": "restaurant-primopiatto",
+      "italian": "primo piatto",
+      "english": "first course",
+      "category": "Restaurant",
+      "chapter": 3,
+      "difficulty": "intermediate",
+      "gender": "masculine",
+      "pronunciation": "pri-mo piat-to",
+      "tags": [
+        "food",
+        "course"
+      ]
+    },
+    {
+      "id": "restaurant-secondopiatto",
+      "italian": "secondo piatto",
+      "english": "main course",
+      "category": "Restaurant",
+      "chapter": 3,
+      "difficulty": "intermediate",
+      "gender": "masculine",
+      "pronunciation": "se-kon-do piat-to",
+      "tags": [
+        "food",
+        "course"
+      ]
+    },
+    {
+      "id": "restaurant-contorno",
+      "italian": "contorno",
+      "english": "side dish",
+      "category": "Restaurant",
+      "chapter": 3,
+      "difficulty": "intermediate",
+      "gender": "masculine",
+      "pronunciation": "kon-tor-no",
+      "tags": [
+        "food",
+        "side"
+      ]
+    },
+    {
+      "id": "restaurant-dolce",
+      "italian": "dolce",
+      "english": "dessert",
+      "category": "Restaurant",
+      "chapter": 3,
+      "difficulty": "beginner",
+      "gender": "masculine",
+      "pronunciation": "dol-che",
+      "tags": [
+        "food",
+        "sweet"
+      ]
+    },
+    {
+      "id": "restaurant-conto",
+      "italian": "conto",
+      "english": "bill",
+      "category": "Restaurant",
+      "chapter": 3,
+      "difficulty": "beginner",
+      "gender": "masculine",
+      "pronunciation": "kon-to",
+      "tags": [
+        "payment",
+        "money"
+      ]
+    },
+    {
+      "id": "restaurant-ordinare",
+      "italian": "ordinare",
+      "english": "to order",
+      "category": "Restaurant",
+      "chapter": 3,
+      "difficulty": "beginner",
+      "gender": null,
+      "pronunciation": "or-di-na-re",
+      "tags": [
+        "verb",
+        "action"
+      ]
+    },
+    {
+      "id": "restaurant-mangiare",
+      "italian": "mangiare",
+      "english": "to eat",
+      "category": "Restaurant",
+      "chapter": 3,
+      "difficulty": "beginner",
+      "gender": null,
+      "pronunciation": "man-ja-re",
+      "tags": [
+        "verb",
+        "action"
+      ]
+    },
+    {
+      "id": "restaurant-bere",
+      "italian": "bere",
+      "english": "to drink",
+      "category": "Restaurant",
+      "chapter": 3,
+      "difficulty": "beginner",
+      "gender": null,
+      "pronunciation": "be-re",
+      "tags": [
+        "verb",
+        "action"
+      ]
+    },
+    {
+      "id": "restaurant-vino",
+      "italian": "vino",
+      "english": "wine",
+      "category": "Restaurant",
+      "chapter": 3,
+      "difficulty": "beginner",
+      "gender": "masculine",
+      "pronunciation": "vi-no",
+      "tags": [
+        "drink",
+        "alcohol"
+      ]
+    },
+    {
+      "id": "restaurant-acqua",
+      "italian": "acqua",
+      "english": "water",
+      "category": "Restaurant",
+      "chapter": 3,
+      "difficulty": "beginner",
+      "gender": "feminine",
+      "pronunciation": "ak-kua",
+      "tags": [
+        "drink",
+        "basic"
+      ]
+    },
+    {
+      "id": "restaurant-pane",
+      "italian": "pane",
+      "english": "bread",
+      "category": "Restaurant",
+      "chapter": 3,
+      "difficulty": "beginner",
+      "gender": "masculine",
+      "pronunciation": "pa-ne",
+      "tags": [
+        "food",
+        "basic"
+      ]
+    },
+    {
+      "id": "chapter-6-la-città",
+      "italian": "la città",
+      "english": "city",
+      "category": "City & Transportation",
+      "chapter": 6,
+      "difficulty": "intermediate",
+      "gender": "feminine",
+      "pronunciation": "lah cheet-tah",
+      "tags": [
+        "In giro per la città"
+      ]
+    },
+    {
+      "id": "chapter-6-il-centro",
+      "italian": "il centro",
+      "english": "center, downtown",
+      "category": "City & Transportation",
+      "chapter": 6,
+      "difficulty": "intermediate",
+      "gender": "masculine",
+      "pronunciation": "eel chen-troh",
+      "tags": [
+        "In giro per la città"
+      ]
+    },
+    {
+      "id": "chapter-6-la-piazza",
+      "italian": "la piazza",
+      "english": "square, plaza",
+      "category": "City & Transportation",
+      "chapter": 6,
+      "difficulty": "intermediate",
+      "gender": "feminine",
+      "pronunciation": "lah pee-aht-tsah",
+      "tags": [
+        "In giro per la città"
+      ]
+    },
+    {
+      "id": "chapter-6-la-strada",
+      "italian": "la strada",
+      "english": "street, road",
+      "category": "City & Transportation",
+      "chapter": 6,
+      "difficulty": "intermediate",
+      "gender": "feminine",
+      "pronunciation": "lah strah-dah",
+      "tags": [
+        "In giro per la città"
+      ]
+    },
+    {
+      "id": "chapter-6-il-museo",
+      "italian": "il museo",
+      "english": "museum",
+      "category": "City & Transportation",
+      "chapter": 6,
+      "difficulty": "intermediate",
+      "gender": "masculine",
+      "pronunciation": "eel moo-zeh-oh",
+      "tags": [
+        "In giro per la città"
+      ]
+    },
+    {
+      "id": "chapter-6-la-chiesa",
+      "italian": "la chiesa",
+      "english": "church",
+      "category": "City & Transportation",
+      "chapter": 6,
+      "difficulty": "intermediate",
+      "gender": "feminine",
+      "pronunciation": "lah kee-eh-zah",
+      "tags": [
+        "In giro per la città"
+      ]
+    },
+    {
+      "id": "chapter-6-il-ristorante",
+      "italian": "il ristorante",
+      "english": "restaurant",
+      "category": "City & Transportation",
+      "chapter": 6,
+      "difficulty": "intermediate",
+      "gender": "masculine",
+      "pronunciation": "eel ree-stoh-rahn-teh",
+      "tags": [
+        "In giro per la città"
+      ]
+    },
+    {
+      "id": "chapter-6-il-bar",
+      "italian": "il bar",
+      "english": "café, bar",
+      "category": "City & Transportation",
+      "chapter": 6,
+      "difficulty": "intermediate",
+      "gender": "masculine",
+      "pronunciation": "eel bahr",
+      "tags": [
+        "In giro per la città"
+      ]
+    },
+    {
+      "id": "chapter-6-la-stazione",
+      "italian": "la stazione",
+      "english": "station",
+      "category": "City & Transportation",
+      "chapter": 6,
+      "difficulty": "intermediate",
+      "gender": "feminine",
+      "pronunciation": "lah stah-tsee-oh-neh",
+      "tags": [
+        "In giro per la città"
+      ]
+    },
+    {
+      "id": "chapter-6-l'autobus",
+      "italian": "l'autobus",
+      "english": "bus",
+      "category": "City & Transportation",
+      "chapter": 6,
+      "difficulty": "intermediate",
+      "gender": "masculine",
+      "pronunciation": "low-toh-boos",
+      "tags": [
+        "In giro per la città"
+      ]
+    },
+    {
+      "id": "chapter-6-il-treno",
+      "italian": "il treno",
+      "english": "train",
+      "category": "City & Transportation",
+      "chapter": 6,
+      "difficulty": "intermediate",
+      "gender": "masculine",
+      "pronunciation": "eel treh-noh",
+      "tags": [
+        "In giro per la città"
+      ]
+    },
+    {
+      "id": "chapter-6-la-metropolitana",
+      "italian": "la metropolitana",
+      "english": "subway, metro",
+      "category": "City & Transportation",
+      "chapter": 6,
+      "difficulty": "intermediate",
+      "gender": "feminine",
+      "pronunciation": "lah meh-troh-poh-lee-tah-nah",
+      "tags": [
+        "In giro per la città"
+      ]
+    },
+    {
+      "id": "chapter-6-il-tassì/taxi",
+      "italian": "il tassì/taxi",
+      "english": "taxi",
+      "category": "City & Transportation",
+      "chapter": 6,
+      "difficulty": "intermediate",
+      "gender": "masculine",
+      "pronunciation": "eel tahs-see/tahk-see",
+      "tags": [
+        "In giro per la città"
+      ]
+    },
+    {
+      "id": "chapter-7-fare-spese/fare-shopping",
+      "italian": "fare spese/fare shopping",
+      "english": "to go shopping",
+      "category": "Shopping & Clothing",
+      "chapter": 7,
+      "difficulty": "intermediate",
+      "gender": null,
+      "pronunciation": "fah-reh speh-zeh/fah-reh shop-ping",
+      "tags": [
+        "Fare spese"
+      ]
+    },
+    {
+      "id": "chapter-7-il-negozio",
+      "italian": "il negozio",
+      "english": "store, shop",
+      "category": "Shopping & Clothing",
+      "chapter": 7,
+      "difficulty": "intermediate",
+      "gender": "masculine",
+      "pronunciation": "eel neh-goh-tsee-oh",
+      "tags": [
+        "Fare spese"
+      ]
+    },
+    {
+      "id": "chapter-7-il-centro-commerciale",
+      "italian": "il centro commerciale",
+      "english": "shopping mall",
+      "category": "Shopping & Clothing",
+      "chapter": 7,
+      "difficulty": "intermediate",
+      "gender": "masculine",
+      "pronunciation": "eel chen-troh kom-mer-chah-leh",
+      "tags": [
+        "Fare spese"
+      ]
+    },
+    {
+      "id": "chapter-7-il-mercato",
+      "italian": "il mercato",
+      "english": "market",
+      "category": "Shopping & Clothing",
+      "chapter": 7,
+      "difficulty": "intermediate",
+      "gender": "masculine",
+      "pronunciation": "eel mer-kah-toh",
+      "tags": [
+        "Fare spese"
+      ]
+    },
+    {
+      "id": "chapter-7-il-prezzo",
+      "italian": "il prezzo",
+      "english": "price",
+      "category": "Shopping & Clothing",
+      "chapter": 7,
+      "difficulty": "intermediate",
+      "gender": "masculine",
+      "pronunciation": "eel pret-tsoh",
+      "tags": [
+        "Fare spese"
+      ]
+    },
+    {
+      "id": "chapter-7-lo-sconto",
+      "italian": "lo sconto",
+      "english": "discount",
+      "category": "Shopping & Clothing",
+      "chapter": 7,
+      "difficulty": "intermediate",
+      "gender": "masculine",
+      "pronunciation": "loh skohn-toh",
+      "tags": [
+        "Fare spese"
+      ]
+    },
+    {
+      "id": "chapter-7-la-taglia",
+      "italian": "la taglia",
+      "english": "size",
+      "category": "Shopping & Clothing",
+      "chapter": 7,
+      "difficulty": "intermediate",
+      "gender": "feminine",
+      "pronunciation": "lah tah-lyah",
+      "tags": [
+        "Fare spese"
+      ]
+    },
+    {
+      "id": "chapter-7-provare",
+      "italian": "provare",
+      "english": "to try on",
+      "category": "Shopping & Clothing",
+      "chapter": 7,
+      "difficulty": "intermediate",
+      "gender": null,
+      "pronunciation": "proh-vah-reh",
+      "tags": [
+        "Fare spese"
+      ]
+    },
+    {
+      "id": "chapter-7-i-vestiti",
+      "italian": "i vestiti",
+      "english": "clothes",
+      "category": "Shopping & Clothing",
+      "chapter": 7,
+      "difficulty": "intermediate",
+      "gender": "masculine",
+      "pronunciation": "ee ves-tee-tee",
+      "tags": [
+        "Fare spese"
+      ]
+    },
+    {
+      "id": "chapter-7-la-camicia",
+      "italian": "la camicia",
+      "english": "shirt",
+      "category": "Shopping & Clothing",
+      "chapter": 7,
+      "difficulty": "intermediate",
+      "gender": "feminine",
+      "pronunciation": "lah kah-mee-chah",
+      "tags": [
+        "Fare spese"
+      ]
+    },
+    {
+      "id": "chapter-7-i-pantaloni",
+      "italian": "i pantaloni",
+      "english": "pants, trousers",
+      "category": "Shopping & Clothing",
+      "chapter": 7,
+      "difficulty": "intermediate",
+      "gender": "masculine",
+      "pronunciation": "ee pahn-tah-loh-nee",
+      "tags": [
+        "Fare spese"
+      ]
+    },
+    {
+      "id": "chapter-7-la-gonna",
+      "italian": "la gonna",
+      "english": "skirt",
+      "category": "Shopping & Clothing",
+      "chapter": 7,
+      "difficulty": "intermediate",
+      "gender": "feminine",
+      "pronunciation": "lah gohn-nah",
+      "tags": [
+        "Fare spese"
+      ]
+    },
+    {
+      "id": "chapter-7-le-scarpe",
+      "italian": "le scarpe",
+      "english": "shoes",
+      "category": "Shopping & Clothing",
+      "chapter": 7,
+      "difficulty": "intermediate",
+      "gender": "feminine",
+      "pronunciation": "leh skahr-peh",
+      "tags": [
+        "Fare spese"
+      ]
+    },
+    {
+      "id": "chapter-7-la-borsa",
+      "italian": "la borsa",
+      "english": "bag, purse",
+      "category": "Shopping & Clothing",
+      "chapter": 7,
+      "difficulty": "intermediate",
+      "gender": "feminine",
+      "pronunciation": "lah bor-sah",
+      "tags": [
+        "Fare spese"
+      ]
+    },
+    {
+      "id": "chapter-7-la-giacca",
+      "italian": "la giacca",
+      "english": "jacket",
+      "category": "Shopping & Clothing",
+      "chapter": 7,
+      "difficulty": "intermediate",
+      "gender": "feminine",
+      "pronunciation": "lah jahk-kah",
+      "tags": [
+        "Fare spese"
+      ]
+    },
+    {
+      "id": "chapter-7-il-cappotto",
+      "italian": "il cappotto",
+      "english": "coat",
+      "category": "Shopping & Clothing",
+      "chapter": 7,
+      "difficulty": "intermediate",
+      "gender": "masculine",
+      "pronunciation": "eel kahp-pot-toh",
+      "tags": [
+        "Fare spese"
+      ]
+    },
+    {
+      "id": "comprehensive-chapter-4-la-mattina-il-mattino",
+      "italian": "la mattina/il mattino",
+      "english": "morning",
+      "category": "Daily Routine",
+      "chapter": 4,
+      "difficulty": "intermediate",
+      "gender": "feminine/masculine",
+      "pronunciation": "lah mat-tee-nah/eel mat-tee-noh",
+      "tags": [
+        "Che cosa fai di solito?"
+      ]
+    },
+    {
+      "id": "comprehensive-chapter-4-il-pomeriggio",
+      "italian": "il pomeriggio",
+      "english": "afternoon",
+      "category": "Daily Routine",
+      "chapter": 4,
+      "difficulty": "intermediate",
+      "gender": "masculine",
+      "pronunciation": "eel poh-meh-ree-joh",
+      "tags": [
+        "Che cosa fai di solito?"
+      ]
+    },
+    {
+      "id": "comprehensive-chapter-4-la-sera",
+      "italian": "la sera",
+      "english": "evening",
+      "category": "Daily Routine",
+      "chapter": 4,
+      "difficulty": "intermediate",
+      "gender": "feminine",
+      "pronunciation": "lah seh-rah",
+      "tags": [
+        "Che cosa fai di solito?"
+      ]
+    },
+    {
+      "id": "comprehensive-chapter-4-la-notte",
+      "italian": "la notte",
+      "english": "night",
+      "category": "Daily Routine",
+      "chapter": 4,
+      "difficulty": "intermediate",
+      "gender": "feminine",
+      "pronunciation": "lah not-teh",
+      "tags": [
+        "Che cosa fai di solito?"
+      ]
+    },
+    {
+      "id": "comprehensive-chapter-4-presto",
+      "italian": "presto",
+      "english": "early",
+      "category": "Daily Routine",
+      "chapter": 4,
+      "difficulty": "intermediate",
+      "pronunciation": "pres-toh",
+      "tags": [
+        "Che cosa fai di solito?"
+      ]
+    },
+    {
+      "id": "comprehensive-chapter-4-tardi",
+      "italian": "tardi",
+      "english": "late",
+      "category": "Daily Routine",
+      "chapter": 4,
+      "difficulty": "intermediate",
+      "pronunciation": "tahr-dee",
+      "tags": [
+        "Che cosa fai di solito?"
+      ]
+    },
+    {
+      "id": "comprehensive-chapter-4-svegliarsi",
+      "italian": "svegliarsi",
+      "english": "to wake up",
+      "category": "Daily Routine",
+      "chapter": 4,
+      "difficulty": "intermediate",
+      "gender": null,
+      "pronunciation": "sveh-lyahr-see",
+      "tags": [
+        "Che cosa fai di solito?"
+      ]
+    },
+    {
+      "id": "comprehensive-chapter-4-alzarsi",
+      "italian": "alzarsi",
+      "english": "to get up (out of bed)",
+      "category": "Daily Routine",
+      "chapter": 4,
+      "difficulty": "intermediate",
+      "gender": null,
+      "pronunciation": "ahl-tsahr-see",
+      "tags": [
+        "Che cosa fai di solito?"
+      ]
+    },
+    {
+      "id": "comprehensive-chapter-4-fare-la-doccia",
+      "italian": "fare la doccia",
+      "english": "to take a shower",
+      "category": "Daily Routine",
+      "chapter": 4,
+      "difficulty": "intermediate",
+      "gender": "feminine",
+      "pronunciation": "fah-reh lah dot-chah",
+      "tags": [
+        "Che cosa fai di solito?"
+      ]
+    },
+    {
+      "id": "comprehensive-chapter-4-lavarsi",
+      "italian": "lavarsi",
+      "english": "to wash oneself",
+      "category": "Daily Routine",
+      "chapter": 4,
+      "difficulty": "intermediate",
+      "pronunciation": "lah-vahr-see",
+      "tags": [
+        "Che cosa fai di solito?"
+      ]
+    },
+    {
+      "id": "comprehensive-chapter-4-vestirsi",
+      "italian": "vestirsi",
+      "english": "to get dressed",
+      "category": "Daily Routine",
+      "chapter": 4,
+      "difficulty": "intermediate",
+      "pronunciation": "ves-teer-see",
+      "tags": [
+        "Che cosa fai di solito?"
+      ]
+    },
+    {
+      "id": "comprehensive-chapter-4-fare-colazione",
+      "italian": "fare colazione",
+      "english": "to have breakfast",
+      "category": "Daily Routine",
+      "chapter": 4,
+      "difficulty": "intermediate",
+      "gender": "feminine",
+      "pronunciation": "fah-reh koh-lah-tsee-oh-neh",
+      "tags": [
+        "Che cosa fai di solito?"
+      ]
+    },
+    {
+      "id": "comprehensive-chapter-4-uscire-di-casa",
+      "italian": "uscire di casa",
+      "english": "to leave the house",
+      "category": "Daily Routine",
+      "chapter": 4,
+      "difficulty": "intermediate",
+      "pronunciation": "oo-shee-reh dee kah-sah",
+      "tags": [
+        "Che cosa fai di solito?"
+      ]
+    },
+    {
+      "id": "comprehensive-chapter-4-andare-al-lavoro",
+      "italian": "andare al lavoro",
+      "english": "to go to work",
+      "category": "Daily Routine",
+      "chapter": 4,
+      "difficulty": "intermediate",
+      "pronunciation": "ahn-dah-reh ahl lah-voh-roh",
+      "tags": [
+        "Che cosa fai di solito?"
+      ]
+    },
+    {
+      "id": "comprehensive-chapter-4-lavorare",
+      "italian": "lavorare",
+      "english": "to work",
+      "category": "Daily Routine",
+      "chapter": 4,
+      "difficulty": "intermediate",
+      "pronunciation": "lah-voh-rah-reh",
+      "tags": [
+        "Che cosa fai di solito?"
+      ]
+    },
+    {
+      "id": "comprehensive-chapter-4-pranzare",
+      "italian": "pranzare",
+      "english": "to have lunch",
+      "category": "Daily Routine",
+      "chapter": 4,
+      "difficulty": "intermediate",
+      "pronunciation": "prahn-tsah-reh",
+      "tags": [
+        "Che cosa fai di solito?"
+      ]
+    },
+    {
+      "id": "comprehensive-chapter-4-riposare-riposarsi",
+      "italian": "riposare/riposarsi",
+      "english": "to rest",
+      "category": "Daily Routine",
+      "chapter": 4,
+      "difficulty": "intermediate",
+      "pronunciation": "ree-poh-sah-reh/ree-poh-sahr-see",
+      "tags": [
+        "Che cosa fai di solito?"
+      ]
+    },
+    {
+      "id": "comprehensive-chapter-4-studiare",
+      "italian": "studiare",
+      "english": "to study",
+      "category": "Daily Routine",
+      "chapter": 4,
+      "difficulty": "intermediate",
+      "pronunciation": "stoo-dee-ah-reh",
+      "tags": [
+        "Che cosa fai di solito?"
+      ]
+    },
+    {
+      "id": "comprehensive-chapter-4-tornare-a-casa",
+      "italian": "tornare a casa",
+      "english": "to return home",
+      "category": "Daily Routine",
+      "chapter": 4,
+      "difficulty": "intermediate",
+      "pronunciation": "tor-nah-reh ah kah-sah",
+      "tags": [
+        "Che cosa fai di solito?"
+      ]
+    },
+    {
+      "id": "comprehensive-chapter-4-fare-la-spesa",
+      "italian": "fare la spesa",
+      "english": "to do the grocery shopping",
+      "category": "Daily Routine",
+      "chapter": 4,
+      "difficulty": "intermediate",
+      "gender": "feminine",
+      "pronunciation": "fah-reh lah speh-sah",
+      "tags": [
+        "Che cosa fai di solito?"
+      ]
+    },
+    {
+      "id": "comprehensive-chapter-4-cucinare",
+      "italian": "cucinare",
+      "english": "to cook",
+      "category": "Daily Routine",
+      "chapter": 4,
+      "difficulty": "intermediate",
+      "pronunciation": "koo-chee-nah-reh",
+      "tags": [
+        "Che cosa fai di solito?"
+      ]
+    },
+    {
+      "id": "comprehensive-chapter-4-cenare",
+      "italian": "cenare",
+      "english": "to have dinner",
+      "category": "Daily Routine",
+      "chapter": 4,
+      "difficulty": "intermediate",
+      "pronunciation": "cheh-nah-reh",
+      "tags": [
+        "Che cosa fai di solito?"
+      ]
+    },
+    {
+      "id": "comprehensive-chapter-4-guardare-la-tv",
+      "italian": "guardare la TV",
+      "english": "to watch TV",
+      "category": "Daily Routine",
+      "chapter": 4,
+      "difficulty": "intermediate",
+      "pronunciation": "goo-ahr-dah-reh lah tee-voo",
+      "tags": [
+        "Che cosa fai di solito?"
+      ]
+    },
+    {
+      "id": "comprehensive-chapter-4-andare-a-dormire",
+      "italian": "andare a dormire",
+      "english": "to go to sleep",
+      "category": "Daily Routine",
+      "chapter": 4,
+      "difficulty": "intermediate",
+      "pronunciation": "ahn-dah-reh ah dor-mee-reh",
+      "tags": [
+        "Che cosa fai di solito?"
+      ]
+    },
+    {
+      "id": "comprehensive-chapter-4-sempre",
+      "italian": "sempre",
+      "english": "always",
+      "category": "Daily Routine",
+      "chapter": 4,
+      "difficulty": "intermediate",
+      "pronunciation": "sem-preh",
+      "tags": [
+        "Che cosa fai di solito?"
+      ]
+    },
+    {
+      "id": "comprehensive-chapter-4-spesso",
+      "italian": "spesso",
+      "english": "often",
+      "category": "Daily Routine",
+      "chapter": 4,
+      "difficulty": "intermediate",
+      "pronunciation": "spes-soh",
+      "tags": [
+        "Che cosa fai di solito?"
+      ]
+    },
+    {
+      "id": "comprehensive-chapter-4-qualche-volta",
+      "italian": "qualche volta",
+      "english": "sometimes",
+      "category": "Daily Routine",
+      "chapter": 4,
+      "difficulty": "intermediate",
+      "pronunciation": "koo-ahl-keh vol-tah",
+      "tags": [
+        "Che cosa fai di solito?"
+      ]
+    },
+    {
+      "id": "comprehensive-chapter-4-a-volte",
+      "italian": "a volte",
+      "english": "sometimes",
+      "category": "Daily Routine",
+      "chapter": 4,
+      "difficulty": "intermediate",
+      "pronunciation": "ah vol-teh",
+      "tags": [
+        "Che cosa fai di solito?"
+      ]
+    },
+    {
+      "id": "comprehensive-chapter-4-raramente",
+      "italian": "raramente",
+      "english": "rarely",
+      "category": "Daily Routine",
+      "chapter": 4,
+      "difficulty": "intermediate",
+      "pronunciation": "rah-rah-men-teh",
+      "tags": [
+        "Che cosa fai di solito?"
+      ]
+    },
+    {
+      "id": "comprehensive-chapter-4-mai",
+      "italian": "mai",
+      "english": "never",
+      "category": "Daily Routine",
+      "chapter": 4,
+      "difficulty": "intermediate",
+      "pronunciation": "my",
+      "tags": [
+        "Che cosa fai di solito?"
+      ]
+    },
+    {
+      "id": "comprehensive-chapter-4-che-ora-è?-che-ore-sono?",
+      "italian": "Che ora è?/Che ore sono?",
+      "english": "What time is it?",
+      "category": "Daily Routine",
+      "chapter": 4,
+      "difficulty": "intermediate",
+      "pronunciation": "keh oh-rah eh/keh oh-reh soh-noh",
+      "tags": [
+        "Che cosa fai di solito?"
+      ]
+    },
+    {
+      "id": "comprehensive-chapter-4-è-l'una",
+      "italian": "È l'una",
+      "english": "It's one o'clock",
+      "category": "Daily Routine",
+      "chapter": 4,
+      "difficulty": "intermediate",
+      "pronunciation": "eh loo-nah",
+      "tags": [
+        "Che cosa fai di solito?"
+      ]
+    },
+    {
+      "id": "comprehensive-chapter-4-sono-le-due-tre-quattro...",
+      "italian": "Sono le due/tre/quattro...",
+      "english": "It's two/three/four o'clock...",
+      "category": "Daily Routine",
+      "chapter": 4,
+      "difficulty": "intermediate",
+      "pronunciation": "soh-noh leh doo-eh/treh/koo-aht-troh",
+      "tags": [
+        "Che cosa fai di solito?"
+      ]
+    },
+    {
+      "id": "comprehensive-chapter-4-e-un-quarto",
+      "italian": "e un quarto",
+      "english": "quarter past",
+      "category": "Daily Routine",
+      "chapter": 4,
+      "difficulty": "intermediate",
+      "pronunciation": "eh oon koo-ahr-toh",
+      "tags": [
+        "Che cosa fai di solito?"
+      ]
+    },
+    {
+      "id": "comprehensive-chapter-4-e-mezza-e-mezzo",
+      "italian": "e mezza/e mezzo",
+      "english": "half past",
+      "category": "Daily Routine",
+      "chapter": 4,
+      "difficulty": "intermediate",
+      "pronunciation": "eh med-tsah/eh med-tsoh",
+      "tags": [
+        "Che cosa fai di solito?"
+      ]
+    },
+    {
+      "id": "comprehensive-chapter-4-meno-un-quarto",
+      "italian": "meno un quarto",
+      "english": "quarter to",
+      "category": "Daily Routine",
+      "chapter": 4,
+      "difficulty": "intermediate",
+      "pronunciation": "meh-noh oon koo-ahr-toh",
+      "tags": [
+        "Che cosa fai di solito?"
+      ]
+    },
+    {
+      "id": "comprehensive-chapter-4-in-punto",
+      "italian": "in punto",
+      "english": "exactly/sharp",
+      "category": "Daily Routine",
+      "chapter": 4,
+      "difficulty": "intermediate",
+      "pronunciation": "een poon-toh",
+      "tags": [
+        "Che cosa fai di solito?"
+      ]
+    },
+    {
+      "id": "comprehensive-chapter-5-la-famiglia",
+      "italian": "la famiglia",
+      "english": "family",
+      "category": "Family Relations",
+      "chapter": 5,
+      "difficulty": "intermediate",
+      "gender": "feminine",
+      "pronunciation": "lah fah-mee-lyah",
+      "tags": [
+        "Ecco la mia famiglia"
+      ]
+    },
+    {
+      "id": "comprehensive-chapter-5-i-genitori",
+      "italian": "i genitori",
+      "english": "parents",
+      "category": "Family Relations",
+      "chapter": 5,
+      "difficulty": "intermediate",
+      "gender": "masculine",
+      "pronunciation": "ee jeh-nee-toh-ree",
+      "tags": [
+        "Ecco la mia famiglia"
+      ]
+    },
+    {
+      "id": "comprehensive-chapter-5-il-padre-papà-babbo",
+      "italian": "il padre/papà/babbo",
+      "english": "father/dad/daddy",
+      "category": "Family Relations",
+      "chapter": 5,
+      "difficulty": "intermediate",
+      "gender": "masculine",
+      "pronunciation": "eel pah-dreh/pah-pah/bahb-boh",
+      "tags": [
+        "Ecco la mia famiglia"
+      ]
+    },
+    {
+      "id": "comprehensive-chapter-5-la-madre-mamma-mami",
+      "italian": "la madre/mamma/mami",
+      "english": "mother/mom/mama",
+      "category": "Family Relations",
+      "chapter": 5,
+      "difficulty": "intermediate",
+      "gender": "feminine",
+      "pronunciation": "lah mah-dreh/mahm-mah/mah-mee",
+      "tags": [
+        "Ecco la mia famiglia"
+      ]
+    },
+    {
+      "id": "comprehensive-chapter-5-il-figlio",
+      "italian": "il figlio",
+      "english": "son",
+      "category": "Family Relations",
+      "chapter": 5,
+      "difficulty": "intermediate",
+      "gender": "masculine",
+      "pronunciation": "eel fee-lyoh",
+      "tags": [
+        "Ecco la mia famiglia"
+      ]
+    },
+    {
+      "id": "comprehensive-chapter-5-la-figlia",
+      "italian": "la figlia",
+      "english": "daughter",
+      "category": "Family Relations",
+      "chapter": 5,
+      "difficulty": "intermediate",
+      "gender": "feminine",
+      "pronunciation": "lah fee-lyah",
+      "tags": [
+        "Ecco la mia famiglia"
+      ]
+    },
+    {
+      "id": "comprehensive-chapter-5-i-figli",
+      "italian": "i figli",
+      "english": "children (mixed gender or sons)",
+      "category": "Family Relations",
+      "chapter": 5,
+      "difficulty": "intermediate",
+      "gender": "masculine",
+      "pronunciation": "ee fee-lyee",
+      "tags": [
+        "Ecco la mia famiglia"
+      ]
+    },
+    {
+      "id": "comprehensive-chapter-5-il-fratello",
+      "italian": "il fratello",
+      "english": "brother",
+      "category": "Family Relations",
+      "chapter": 5,
+      "difficulty": "intermediate",
+      "gender": "masculine",
+      "pronunciation": "eel frah-tel-loh",
+      "tags": [
+        "Ecco la mia famiglia"
+      ]
+    },
+    {
+      "id": "comprehensive-chapter-5-la-sorella",
+      "italian": "la sorella",
+      "english": "sister",
+      "category": "Family Relations",
+      "chapter": 5,
+      "difficulty": "intermediate",
+      "gender": "feminine",
+      "pronunciation": "lah soh-rel-lah",
+      "tags": [
+        "Ecco la mia famiglia"
+      ]
+    },
+    {
+      "id": "comprehensive-chapter-5-i-fratelli",
+      "italian": "i fratelli",
+      "english": "brothers/siblings",
+      "category": "Family Relations",
+      "chapter": 5,
+      "difficulty": "intermediate",
+      "gender": "masculine",
+      "pronunciation": "ee frah-tel-lee",
+      "tags": [
+        "Ecco la mia famiglia"
+      ]
+    },
+    {
+      "id": "comprehensive-chapter-5-i-nonni",
+      "italian": "i nonni",
+      "english": "grandparents",
+      "category": "Family Relations",
+      "chapter": 5,
+      "difficulty": "intermediate",
+      "gender": "masculine",
+      "pronunciation": "ee non-nee",
+      "tags": [
+        "Ecco la mia famiglia"
+      ]
+    },
+    {
+      "id": "comprehensive-chapter-5-il-nonno",
+      "italian": "il nonno",
+      "english": "grandfather",
+      "category": "Family Relations",
+      "chapter": 5,
+      "difficulty": "intermediate",
+      "gender": "masculine",
+      "pronunciation": "eel non-noh",
+      "tags": [
+        "Ecco la mia famiglia"
+      ]
+    },
+    {
+      "id": "comprehensive-chapter-5-la-nonna",
+      "italian": "la nonna",
+      "english": "grandmother",
+      "category": "Family Relations",
+      "chapter": 5,
+      "difficulty": "intermediate",
+      "gender": "feminine",
+      "pronunciation": "lah non-nah",
+      "tags": [
+        "Ecco la mia famiglia"
+      ]
+    },
+    {
+      "id": "comprehensive-chapter-5-il-bisnonno",
+      "italian": "il bisnonno",
+      "english": "great-grandfather",
+      "category": "Family Relations",
+      "chapter": 5,
+      "difficulty": "intermediate",
+      "gender": "masculine",
+      "pronunciation": "eel bee-snon-noh",
+      "tags": [
+        "Ecco la mia famiglia"
+      ]
+    },
+    {
+      "id": "comprehensive-chapter-5-la-bisnonna",
+      "italian": "la bisnonna",
+      "english": "great-grandmother",
+      "category": "Family Relations",
+      "chapter": 5,
+      "difficulty": "intermediate",
+      "gender": "feminine",
+      "pronunciation": "lah bee-snon-nah",
+      "tags": [
+        "Ecco la mia famiglia"
+      ]
+    },
+    {
+      "id": "comprehensive-chapter-5-lo-zio",
+      "italian": "lo zio",
+      "english": "uncle",
+      "category": "Family Relations",
+      "chapter": 5,
+      "difficulty": "intermediate",
+      "gender": "masculine",
+      "pronunciation": "loh tsee-oh",
+      "tags": [
+        "Ecco la mia famiglia"
+      ]
+    },
+    {
+      "id": "comprehensive-chapter-5-la-zia",
+      "italian": "la zia",
+      "english": "aunt",
+      "category": "Family Relations",
+      "chapter": 5,
+      "difficulty": "intermediate",
+      "gender": "feminine",
+      "pronunciation": "lah tsee-ah",
+      "tags": [
+        "Ecco la mia famiglia"
+      ]
+    },
+    {
+      "id": "comprehensive-chapter-5-il-nipote",
+      "italian": "il nipote",
+      "english": "nephew/grandson",
+      "category": "Family Relations",
+      "chapter": 5,
+      "difficulty": "intermediate",
+      "gender": "masculine",
+      "pronunciation": "eel nee-poh-teh",
+      "tags": [
+        "Ecco la mia famiglia"
+      ]
+    },
+    {
+      "id": "comprehensive-chapter-5-la-nipote",
+      "italian": "la nipote",
+      "english": "niece/granddaughter",
+      "category": "Family Relations",
+      "chapter": 5,
+      "difficulty": "intermediate",
+      "gender": "feminine",
+      "pronunciation": "lah nee-poh-teh",
+      "tags": [
+        "Ecco la mia famiglia"
+      ]
+    },
+    {
+      "id": "comprehensive-chapter-5-il-cugino",
+      "italian": "il cugino",
+      "english": "male cousin",
+      "category": "Family Relations",
+      "chapter": 5,
+      "difficulty": "intermediate",
+      "gender": "masculine",
+      "pronunciation": "eel koo-jee-noh",
+      "tags": [
+        "Ecco la mia famiglia"
+      ]
+    },
+    {
+      "id": "comprehensive-chapter-5-la-cugina",
+      "italian": "la cugina",
+      "english": "female cousin",
+      "category": "Family Relations",
+      "chapter": 5,
+      "difficulty": "intermediate",
+      "gender": "feminine",
+      "pronunciation": "lah koo-jee-nah",
+      "tags": [
+        "Ecco la mia famiglia"
+      ]
+    },
+    {
+      "id": "comprehensive-chapter-5-il-marito",
+      "italian": "il marito",
+      "english": "husband",
+      "category": "Family Relations",
+      "chapter": 5,
+      "difficulty": "intermediate",
+      "gender": "masculine",
+      "pronunciation": "eel mah-ree-toh",
+      "tags": [
+        "Ecco la mia famiglia"
+      ]
+    },
+    {
+      "id": "comprehensive-chapter-5-la-moglie",
+      "italian": "la moglie",
+      "english": "wife",
+      "category": "Family Relations",
+      "chapter": 5,
+      "difficulty": "intermediate",
+      "gender": "feminine",
+      "pronunciation": "lah moh-lyeh",
+      "tags": [
+        "Ecco la mia famiglia"
+      ]
+    },
+    {
+      "id": "comprehensive-chapter-5-il-fidanzato",
+      "italian": "il fidanzato",
+      "english": "boyfriend/fiancé",
+      "category": "Family Relations",
+      "chapter": 5,
+      "difficulty": "intermediate",
+      "gender": "masculine",
+      "pronunciation": "eel fee-dahn-tsah-toh",
+      "tags": [
+        "Ecco la mia famiglia"
+      ]
+    },
+    {
+      "id": "comprehensive-chapter-5-la-fidanzata",
+      "italian": "la fidanzata",
+      "english": "girlfriend/fiancée",
+      "category": "Family Relations",
+      "chapter": 5,
+      "difficulty": "intermediate",
+      "gender": "feminine",
+      "pronunciation": "lah fee-dahn-tsah-tah",
+      "tags": [
+        "Ecco la mia famiglia"
+      ]
+    },
+    {
+      "id": "comprehensive-chapter-5-i-suoceri",
+      "italian": "i suoceri",
+      "english": "parents-in-law",
+      "category": "Family Relations",
+      "chapter": 5,
+      "difficulty": "intermediate",
+      "gender": "masculine",
+      "pronunciation": "ee soo-oh-cheh-ree",
+      "tags": [
+        "Ecco la mia famiglia"
+      ]
+    },
+    {
+      "id": "comprehensive-chapter-5-il-suocero",
+      "italian": "il suocero",
+      "english": "father-in-law",
+      "category": "Family Relations",
+      "chapter": 5,
+      "difficulty": "intermediate",
+      "gender": "masculine",
+      "pronunciation": "eel soo-oh-cheh-roh",
+      "tags": [
+        "Ecco la mia famiglia"
+      ]
+    },
+    {
+      "id": "comprehensive-chapter-5-la-suocera",
+      "italian": "la suocera",
+      "english": "mother-in-law",
+      "category": "Family Relations",
+      "chapter": 5,
+      "difficulty": "intermediate",
+      "gender": "feminine",
+      "pronunciation": "lah soo-oh-cheh-rah",
+      "tags": [
+        "Ecco la mia famiglia"
+      ]
+    },
+    {
+      "id": "comprehensive-chapter-5-il-cognato",
+      "italian": "il cognato",
+      "english": "brother-in-law",
+      "category": "Family Relations",
+      "chapter": 5,
+      "difficulty": "intermediate",
+      "gender": "masculine",
+      "pronunciation": "eel koh-nyah-toh",
+      "tags": [
+        "Ecco la mia famiglia"
+      ]
+    },
+    {
+      "id": "comprehensive-chapter-5-la-cognata",
+      "italian": "la cognata",
+      "english": "sister-in-law",
+      "category": "Family Relations",
+      "chapter": 5,
+      "difficulty": "intermediate",
+      "gender": "feminine",
+      "pronunciation": "lah koh-nyah-tah",
+      "tags": [
+        "Ecco la mia famiglia"
+      ]
+    },
+    {
+      "id": "comprehensive-chapter-5-maggiore-più-grande",
+      "italian": "maggiore/più grande",
+      "english": "older/eldest",
+      "category": "Family Relations",
+      "chapter": 5,
+      "difficulty": "intermediate",
+      "pronunciation": "mahj-joh-reh/pyu grahn-deh",
+      "tags": [
+        "Ecco la mia famiglia"
+      ]
+    },
+    {
+      "id": "comprehensive-chapter-5-minore-più-piccolo",
+      "italian": "minore/più piccolo",
+      "english": "younger/youngest",
+      "category": "Family Relations",
+      "chapter": 5,
+      "difficulty": "intermediate",
+      "pronunciation": "mee-noh-reh/pyu peek-koh-loh",
+      "tags": [
+        "Ecco la mia famiglia"
+      ]
+    },
+    {
+      "id": "comprehensive-chapter-5-gemello-gemella",
+      "italian": "gemello/gemella",
+      "english": "twin (male/female)",
+      "category": "Family Relations",
+      "chapter": 5,
+      "difficulty": "intermediate",
+      "gender": "masculine/feminine",
+      "pronunciation": "jeh-mel-loh/jeh-mel-lah",
+      "tags": [
+        "Ecco la mia famiglia"
+      ]
+    },
+    {
+      "id": "comprehensive-chapter-5-adottivo-adottiva",
+      "italian": "adottivo/adottiva",
+      "english": "adopted (male/female)",
+      "category": "Family Relations",
+      "chapter": 5,
+      "difficulty": "intermediate",
+      "pronunciation": "ah-dot-tee-voh/ah-dot-tee-vah",
+      "tags": [
+        "Ecco la mia famiglia"
+      ]
+    },
+    {
+      "id": "comprehensive-chapter-5-single-nubile",
+      "italian": "single/nubile",
+      "english": "single/unmarried",
+      "category": "Family Relations",
+      "chapter": 5,
+      "difficulty": "intermediate",
+      "pronunciation": "seen-gleh/noo-bee-leh",
+      "tags": [
+        "Ecco la mia famiglia"
+      ]
+    },
+    {
+      "id": "comprehensive-chapter-5-sposato-sposata",
+      "italian": "sposato/sposata",
+      "english": "married (male/female)",
+      "category": "Family Relations",
+      "chapter": 5,
+      "difficulty": "intermediate",
+      "pronunciation": "spoh-sah-toh/spoh-sah-tah",
+      "tags": [
+        "Ecco la mia famiglia"
+      ]
+    },
+    {
+      "id": "comprehensive-chapter-5-divorziato-divorziata",
+      "italian": "divorziato/divorziata",
+      "english": "divorced (male/female)",
+      "category": "Family Relations",
+      "chapter": 5,
+      "difficulty": "intermediate",
+      "pronunciation": "dee-vor-tsee-ah-toh/dee-vor-tsee-ah-tah",
+      "tags": [
+        "Ecco la mia famiglia"
+      ]
+    },
+    {
+      "id": "comprehensive-chapter-5-vedovo-vedova",
+      "italian": "vedovo/vedova",
+      "english": "widowed (male/female)",
+      "category": "Family Relations",
+      "chapter": 5,
+      "difficulty": "intermediate",
+      "pronunciation": "veh-doh-voh/veh-doh-vah",
+      "tags": [
+        "Ecco la mia famiglia"
+      ]
+    }
+  ]
+}

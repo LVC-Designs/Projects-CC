@@ -1,0 +1,267 @@
+{
+  "id": "chapter-4",
+  "number": 4,
+  "title": "Che cosa fai di solito? - What do you usually do?",
+  "description": "Learn about daily routines, time expressions, and present tense regular verbs",
+  "culturalContext": "Understanding Italian daily life and schedules is essential for meaningful conversations about work, leisure, and family time.",
+  "estimatedTime": "2-3 hours",
+  "difficulty": "intermediate",
+  "learningObjectives": [
+    "Master present tense conjugations of regular -are, -ere, -ire verbs",
+    "Learn time expressions and daily routine vocabulary",
+    "Practice describing typical daily activities",
+    "Understand Italian work culture and leisure activities",
+    "Form questions and answers about schedules and routines"
+  ],
+  "sections": [
+    {
+      "id": "daily-routine-intro",
+      "type": "introduction",
+      "title": "Italian Daily Life",
+      "content": "Italians have a distinctive approach to daily life that balances work, family, and leisure. Understanding these patterns will help you connect with Italian culture.",
+      "culturalNote": "Italian meals are sacred times for family gathering. Lunch (pranzo) is often the main meal, and dinner (cena) is typically late by international standards."
+    },
+    {
+      "id": "daily-activities-vocab",
+      "type": "vocabulary",
+      "title": "Daily Activities Vocabulary",
+      "introduction": "Learn essential verbs and expressions for describing your daily routine.",
+      "vocabulary": [
+        {
+          "italian": "alzarsi",
+          "english": "to get up, to wake up",
+          "pronunciation": "ahl-tsahr-see",
+          "usage": "Reflexive verb used for waking up in the morning",
+          "example": "Mi alzo alle sette. (I get up at seven.)",
+          "cultural_tip": "Italians typically wake up later than in northern European countries",
+          "gender": null,
+          "article": null
+        },
+        {
+          "italian": "fare colazione",
+          "english": "to have breakfast",
+          "pronunciation": "fah-reh koh-lah-tsee-oh-neh",
+          "usage": "Standard expression for eating breakfast",
+          "example": "Faccio colazione al bar. (I have breakfast at the café.)",
+          "cultural_tip": "Italian breakfast is usually light: coffee and a pastry",
+          "gender": "feminine",
+          "article": "la"
+        },
+        {
+          "italian": "andare al lavoro",
+          "english": "to go to work",
+          "pronunciation": "ahn-dah-reh ahl lah-voh-roh",
+          "usage": "Common daily activity expression",
+          "example": "Vado al lavoro in autobus. (I go to work by bus.)",
+          "cultural_tip": "Many Italians commute by public transport or scooter",
+          "gender": "masculine",
+          "article": "il"
+        },
+        {
+          "italian": "lavorare",
+          "english": "to work",
+          "pronunciation": "lah-voh-rah-reh",
+          "usage": "Regular -are verb for working",
+          "example": "Lavoro in ufficio. (I work in an office.)",
+          "cultural_tip": "Italian work culture values relationships and long lunch breaks",
+          "gender": null,
+          "article": null
+        },
+        {
+          "italian": "pranzo",
+          "english": "lunch",
+          "pronunciation": "prahn-tsoh",
+          "usage": "The main meal of the day in Italy",
+          "example": "Il pranzo è alle due. (Lunch is at two.)",
+          "cultural_tip": "Traditionally the most important meal, often eaten with family",
+          "gender": "masculine",
+          "article": "il"
+        },
+        {
+          "italian": "studiare",
+          "english": "to study",
+          "pronunciation": "stoo-dee-ah-reh",
+          "usage": "Regular -are verb for studying",
+          "example": "Studio italiano ogni giorno. (I study Italian every day.)",
+          "cultural_tip": "Italian students often study in groups at cafés",
+          "gender": null,
+          "article": null
+        },
+        {
+          "italian": "guardare la televisione",
+          "english": "to watch television",
+          "pronunciation": "goo-ahr-dah-reh lah teh-leh-vee-see-oh-neh",
+          "usage": "Common evening activity",
+          "example": "Guardo la televisione dopo cena. (I watch TV after dinner.)",
+          "cultural_tip": "Italian TV includes many game shows and variety programs",
+          "gender": "feminine",
+          "article": "la"
+        },
+        {
+          "italian": "cenare",
+          "english": "to have dinner",
+          "pronunciation": "cheh-nah-reh",
+          "usage": "Verb for eating dinner",
+          "example": "Ceniamo alle otto. (We have dinner at eight.)",
+          "cultural_tip": "Dinner in Italy is typically between 8-10 PM",
+          "gender": null,
+          "article": null
+        }
+      ]
+    },
+    {
+      "id": "present-tense-grammar",
+      "type": "grammar",
+      "title": "Present Tense Regular Verbs",
+      "introduction": "Master the present tense conjugations of regular Italian verbs in all three groups.",
+      "grammarConcept": {
+        "rule": "Present Tense Regular Verb Conjugations",
+        "explanation": "Italian regular verbs fall into three groups based on their infinitive endings: -are, -ere, and -ire. Each group has specific conjugation patterns.",
+        "pattern": {
+          "stem": "Remove the infinitive ending and add the appropriate ending",
+          "endings": {
+            "io": "-o (all groups)",
+            "tu": "-i (are), -i (ere), -i (ire)",
+            "lui/lei": "-a (are), -e (ere), -e (ire)",
+            "noi": "-iamo (are), -iamo (ere), -iamo (ire)",
+            "voi": "-ate (are), -ete (ere), -ite (ire)",
+            "loro": "-ano (are), -ono (ere), -ono (ire)"
+          }
+        },
+        "memoryTip": "Remember: -are verbs use 'a' sounds, -ere and -ire verbs use 'e' sounds for 3rd person"
+      },
+      "examples": [
+        {
+          "italian": "Io lavoro ogni giorno.",
+          "english": "I work every day.",
+          "pronunciation": "ee-oh lah-voh-roh oh-nyee jor-noh",
+          "explanation": "Example of -are verb 'lavorare' conjugated for 'io'"
+        },
+        {
+          "italian": "Tu studi l'italiano.",
+          "english": "You study Italian.",
+          "pronunciation": "too stoo-dee lee-tah-lee-ah-noh",
+          "explanation": "Example of -are verb 'studiare' conjugated for 'tu'"
+        },
+        {
+          "italian": "Lei scrive una lettera.",
+          "english": "She writes a letter.",
+          "pronunciation": "lay skree-veh oo-nah let-teh-rah",
+          "explanation": "Example of -ere verb 'scrivere' conjugated for 'lei'"
+        }
+      ]
+    },
+    {
+      "id": "time-expressions",
+      "type": "vocabulary",
+      "title": "Time Expressions",
+      "introduction": "Learn how to express time and frequency in Italian.",
+      "vocabulary": [
+        {
+          "italian": "sempre",
+          "english": "always",
+          "pronunciation": "sem-preh",
+          "usage": "Adverb of frequency",
+          "example": "Vado sempre a piedi. (I always walk.)",
+          "cultural_tip": "Used to express habitual actions"
+        },
+        {
+          "italian": "spesso",
+          "english": "often",
+          "pronunciation": "spes-soh",
+          "usage": "Adverb of frequency",
+          "example": "Mangio spesso al ristorante. (I often eat at restaurants.)",
+          "cultural_tip": "Italians often eat out, especially for lunch"
+        },
+        {
+          "italian": "qualche volta",
+          "english": "sometimes",
+          "pronunciation": "koo-ahl-keh vol-tah",
+          "usage": "Expression for occasional actions",
+          "example": "Qualche volta cucino a casa. (Sometimes I cook at home.)",
+          "cultural_tip": "Used for actions that happen irregularly"
+        },
+        {
+          "italian": "mai",
+          "english": "never",
+          "pronunciation": "my",
+          "usage": "Negative adverb of frequency",
+          "example": "Non studio mai la domenica. (I never study on Sunday.)",
+          "cultural_tip": "Remember to use 'non' before the verb with 'mai'"
+        }
+      ]
+    },
+    {
+      "id": "daily-routine-dialogue",
+      "type": "conversation",
+      "title": "Talking About Daily Routines",
+      "introduction": "Practice describing daily activities and asking about others' routines.",
+      "dialogue": {
+        "title": "Una giornata tipica (A Typical Day)",
+        "context": "Marco and Sofia are discussing their daily routines.",
+        "lines": [
+          {
+            "speaker": "Marco",
+            "italian": "A che ora ti alzi la mattina?",
+            "english": "What time do you get up in the morning?",
+            "pronunciation": "ah keh oh-rah tee ahl-tsee lah mat-tee-nah",
+            "grammar_note": "Question formation with 'a che ora' (at what time)"
+          },
+          {
+            "speaker": "Sofia",
+            "italian": "Mi alzo alle sette e mezza. E tu?",
+            "english": "I get up at seven thirty. And you?",
+            "pronunciation": "mee ahl-tsoh ah-leh set-teh eh med-tsah. eh too",
+            "grammar_note": "Reflexive verb 'alzarsi' and time expression"
+          },
+          {
+            "speaker": "Marco",
+            "italian": "Io mi alzo presto, alle sei e un quarto.",
+            "english": "I get up early, at quarter past six.",
+            "pronunciation": "ee-oh mee ahl-tsoh pres-toh, ah-leh say eh oon koo-ahr-toh",
+            "grammar_note": "'Presto' means early, time expression with 'un quarto'"
+          },
+          {
+            "speaker": "Sofia",
+            "italian": "Che cosa fai dopo colazione?",
+            "english": "What do you do after breakfast?",
+            "pronunciation": "keh koh-sah fy doh-poh koh-lah-tsee-oh-neh",
+            "grammar_note": "Question with 'che cosa' (what) and time preposition 'dopo'"
+          },
+          {
+            "speaker": "Marco",
+            "italian": "Vado in palestra, poi vado al lavoro.",
+            "english": "I go to the gym, then I go to work.",
+            "pronunciation": "vah-doh een pah-les-trah, poy vah-doh ahl lah-voh-roh",
+            "grammar_note": "Sequence with 'poi' (then) connecting activities"
+          }
+        ]
+      }
+    },
+    {
+      "id": "chapter-4-summary",
+      "type": "summary",
+      "title": "Chapter 4 Summary",
+      "accomplishments": [
+        "Learned essential daily routine vocabulary",
+        "Mastered present tense regular verb conjugations",
+        "Practiced time expressions and frequency adverbs",
+        "Understood Italian daily life patterns",
+        "Can describe your own daily routine in Italian"
+      ],
+      "keyTakeaways": [
+        "Italian daily life revolves around family meals and social connections",
+        "Present tense regular verbs follow predictable patterns",
+        "Time expressions are essential for describing routines",
+        "Cultural context enhances language learning"
+      ],
+      "nextChapterPreview": "In Chapter 5, you'll learn about family relationships, possessive adjectives, and how to describe family members in Italian.",
+      "practiceRecommendations": [
+        "Practice conjugating regular verbs daily",
+        "Describe your daily routine using new vocabulary",
+        "Watch Italian vlogs about daily life",
+        "Use time expressions in sentences"
+      ]
+    }
+  ]
+}

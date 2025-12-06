@@ -1,0 +1,374 @@
+{
+  "id": "chapter-7",
+  "number": 7,
+  "title": "Fare spese - Going shopping",
+  "description": "Learn shopping vocabulary, clothing terms, and how to express preferences and make purchases",
+  "culturalContext": "Shopping in Italy is both a practical necessity and a social activity. Understanding Italian shopping culture and vocabulary is essential for daily life.",
+  "estimatedTime": "2-3 hours",
+  "difficulty": "intermediate",
+  "learningObjectives": [
+    "Master shopping and clothing vocabulary",
+    "Learn to express preferences and opinions",
+    "Practice asking about prices and sizes",
+    "Understand Italian shopping culture and etiquette",
+    "Form polite requests and responses in shops"
+  ],
+  "sections": [
+    {
+      "id": "shopping-intro",
+      "type": "introduction",
+      "title": "Italian Shopping Culture",
+      "content": "Shopping in Italy varies from bustling street markets to elegant boutiques. Each type of shopping experience has its own customs and expectations.",
+      "culturalNote": "Italian shops often close for lunch (riposo) from 1-4 PM and may be closed on Sundays. Small shops value personal relationships with customers."
+    },
+    {
+      "id": "shopping-vocab",
+      "type": "vocabulary",
+      "title": "Shopping Vocabulary",
+      "introduction": "Learn essential vocabulary for shopping in Italian stores and markets.",
+      "vocabulary": [
+        {
+          "italian": "fare spese/fare shopping",
+          "english": "to go shopping",
+          "pronunciation": "fah-reh speh-zeh/fah-reh shop-ping",
+          "usage": "Expression for shopping activity",
+          "example": "Vado a fare spese in centro. (I'm going shopping downtown.)",
+          "cultural_tip": "Italians often separate grocery shopping (spesa) from other shopping",
+          "gender": null,
+          "article": null
+        },
+        {
+          "italian": "il negozio",
+          "english": "store, shop",
+          "pronunciation": "eel neh-goh-tsee-oh",
+          "usage": "General term for any retail store",
+          "example": "Questo negozio vende scarpe italiane. (This store sells Italian shoes.)",
+          "cultural_tip": "Small family-owned shops are still common in Italy",
+          "gender": "masculine",
+          "article": "il"
+        },
+        {
+          "italian": "il centro commerciale",
+          "english": "shopping mall",
+          "pronunciation": "eel chen-troh kom-mer-chah-leh",
+          "usage": "Large shopping complex",
+          "example": "Il centro commerciale è aperto fino alle dieci. (The mall is open until ten.)",
+          "cultural_tip": "Malls are less common than in other countries, but growing in popularity",
+          "gender": "masculine",
+          "article": "il"
+        },
+        {
+          "italian": "il mercato",
+          "english": "market",
+          "pronunciation": "eel mer-kah-toh",
+          "usage": "Outdoor or indoor market",
+          "example": "Al mercato i prezzi sono più bassi. (At the market prices are lower.)",
+          "cultural_tip": "Markets often sell fresh food, clothing, and local products",
+          "gender": "masculine",
+          "article": "il"
+        },
+        {
+          "italian": "il prezzo",
+          "english": "price",
+          "pronunciation": "eel pret-tsoh",
+          "usage": "Cost of an item",
+          "example": "Qual è il prezzo di questa borsa? (What's the price of this bag?)",
+          "cultural_tip": "Haggling is common at markets but not in regular stores",
+          "gender": "masculine",
+          "article": "il"
+        },
+        {
+          "italian": "lo sconto",
+          "english": "discount",
+          "pronunciation": "loh skohn-toh",
+          "usage": "Price reduction",
+          "example": "C'è uno sconto del venti per cento. (There's a twenty percent discount.)",
+          "cultural_tip": "Sales (saldi) happen twice a year: summer and winter",
+          "gender": "masculine",
+          "article": "lo"
+        },
+        {
+          "italian": "la taglia",
+          "english": "size",
+          "pronunciation": "lah tah-lyah",
+          "usage": "Clothing size",
+          "example": "Che taglia porta? (What size do you wear?)",
+          "cultural_tip": "Italian sizes are different from US/UK sizes",
+          "gender": "feminine",
+          "article": "la"
+        },
+        {
+          "italian": "provare",
+          "english": "to try on",
+          "pronunciation": "proh-vah-reh",
+          "usage": "To test clothing fit",
+          "example": "Posso provare questa giacca? (Can I try on this jacket?)",
+          "cultural_tip": "Always ask permission before trying on clothes",
+          "gender": null,
+          "article": null
+        }
+      ]
+    },
+    {
+      "id": "clothing-vocab",
+      "type": "vocabulary",
+      "title": "Clothing and Accessories",
+      "introduction": "Learn vocabulary for describing and shopping for clothes and accessories.",
+      "vocabulary": [
+        {
+          "italian": "i vestiti",
+          "english": "clothes",
+          "pronunciation": "ee ves-tee-tee",
+          "usage": "General term for clothing",
+          "example": "I vestiti italiani sono molto eleganti. (Italian clothes are very elegant.)",
+          "cultural_tip": "Italians are known for their fashion sense and style",
+          "gender": "masculine",
+          "article": "i",
+          "plural": "vestiti"
+        },
+        {
+          "italian": "la camicia",
+          "english": "shirt",
+          "pronunciation": "lah kah-mee-chah",
+          "usage": "Button-up shirt",
+          "example": "Mi piace questa camicia blu. (I like this blue shirt.)",
+          "cultural_tip": "Quality shirts are important in Italian business culture",
+          "gender": "feminine",
+          "article": "la"
+        },
+        {
+          "italian": "i pantaloni",
+          "english": "pants, trousers",
+          "pronunciation": "ee pahn-tah-loh-nee",
+          "usage": "Always plural in Italian",
+          "example": "Questi pantaloni sono comodi. (These pants are comfortable.)",
+          "cultural_tip": "Well-fitted pants are essential in Italian fashion",
+          "gender": "masculine",
+          "article": "i",
+          "plural": "pantaloni"
+        },
+        {
+          "italian": "la gonna",
+          "english": "skirt",
+          "pronunciation": "lah gohn-nah",
+          "usage": "Women's clothing item",
+          "example": "La gonna è troppo lunga. (The skirt is too long.)",
+          "cultural_tip": "Skirt length varies with fashion but modesty is valued",
+          "gender": "feminine",
+          "article": "la"
+        },
+        {
+          "italian": "le scarpe",
+          "english": "shoes",
+          "pronunciation": "leh skahr-peh",
+          "usage": "Always plural in Italian",
+          "example": "Le scarpe italiane sono famose nel mondo. (Italian shoes are famous worldwide.)",
+          "cultural_tip": "Italy is renowned for high-quality leather shoes",
+          "gender": "feminine",
+          "article": "le",
+          "plural": "scarpe"
+        },
+        {
+          "italian": "la borsa",
+          "english": "bag, purse",
+          "pronunciation": "lah bor-sah",
+          "usage": "Handbag or shopping bag",
+          "example": "Cerco una borsa di pelle. (I'm looking for a leather bag.)",
+          "cultural_tip": "Italian leather bags are considered luxury items",
+          "gender": "feminine",
+          "article": "la"
+        },
+        {
+          "italian": "la giacca",
+          "english": "jacket",
+          "pronunciation": "lah jahk-kah",
+          "usage": "Lightweight jacket or blazer",
+          "example": "Questa giacca va bene con i jeans. (This jacket goes well with jeans.)",
+          "cultural_tip": "Jackets are often worn even in warm weather for style",
+          "gender": "feminine",
+          "article": "la"
+        },
+        {
+          "italian": "il cappotto",
+          "english": "coat",
+          "pronunciation": "eel kahp-pot-toh",
+          "usage": "Heavy winter coat",
+          "example": "In inverno ho bisogno di un cappotto caldo. (In winter I need a warm coat.)",
+          "cultural_tip": "Coats are fashion statements as well as functional items",
+          "gender": "masculine",
+          "article": "il"
+        }
+      ]
+    },
+    {
+      "id": "preferences-grammar",
+      "type": "grammar",
+      "title": "Expressing Preferences and Opinions",
+      "introduction": "Learn how to express what you like, dislike, and prefer using various Italian constructions.",
+      "grammarConcept": {
+        "rule": "Expressing Preferences (Mi piace/Mi piacciono)",
+        "explanation": "Italian uses 'piacere' (to be pleasing) to express likes. The construction is different from English - the thing liked is the subject.",
+        "conjugation": {
+          "mi piace": {
+            "form": "mi piace + singular noun",
+            "pronunciation": "mee pee-ah-cheh",
+            "english": "I like (literally: it is pleasing to me)"
+          },
+          "mi piacciono": {
+            "form": "mi piacciono + plural noun",
+            "pronunciation": "mee pee-ah-cho-noh",
+            "english": "I like (literally: they are pleasing to me)"
+          },
+          "ti piace": {
+            "form": "ti piace + singular noun",
+            "pronunciation": "tee pee-ah-cheh",
+            "english": "you like"
+          },
+          "le piace": {
+            "form": "le piace + singular noun",
+            "pronunciation": "leh pee-ah-cheh",
+            "english": "he/she likes (formal)"
+          },
+          "ci piace": {
+            "form": "ci piace + singular noun",
+            "pronunciation": "chee pee-ah-cheh",
+            "english": "we like"
+          },
+          "vi piace": {
+            "form": "vi piace + singular noun",
+            "pronunciation": "vee pee-ah-cheh",
+            "english": "you (plural) like"
+          }
+        },
+        "memoryTip": "Remember: the thing you like is the subject, so it determines if you use 'piace' or 'piacciono'"
+      },
+      "examples": [
+        {
+          "italian": "Mi piace questa camicia rossa.",
+          "english": "I like this red shirt.",
+          "pronunciation": "mee pee-ah-cheh koo-es-tah kah-mee-chah ros-sah",
+          "explanation": "Singular noun 'camicia' requires 'piace'"
+        },
+        {
+          "italian": "Non mi piacciono questi pantaloni.",
+          "english": "I don't like these pants.",
+          "pronunciation": "nohn mee pee-ah-cho-noh koo-es-tee pahn-tah-loh-nee",
+          "explanation": "Plural noun 'pantaloni' requires 'piacciono', negated with 'non'"
+        },
+        {
+          "italian": "Preferisco il colore blu.",
+          "english": "I prefer the blue color.",
+          "pronunciation": "preh-feh-ree-skoh eel koh-loh-reh bloo",
+          "explanation": "'Preferire' works like a normal verb, doesn't use 'piacere' construction"
+        }
+      ]
+    },
+    {
+      "id": "shopping-dialogue",
+      "type": "conversation",
+      "title": "Shopping for Clothes",
+      "introduction": "Practice shopping conversations including asking about sizes, prices, and trying on clothes.",
+      "dialogue": {
+        "title": "In un negozio di abbigliamento (In a clothing store)",
+        "context": "A customer is shopping for a new outfit with help from a sales assistant.",
+        "lines": [
+          {
+            "speaker": "Commessa",
+            "italian": "Buongiorno! Posso aiutarla?",
+            "english": "Good morning! Can I help you?",
+            "pronunciation": "boo-ohn-jor-noh! pos-soh ah-yoo-tahr-lah",
+            "grammar_note": "Formal customer service greeting with 'posso aiutarla'"
+          },
+          {
+            "speaker": "Cliente",
+            "italian": "Sì, grazie. Cerco una camicia elegante per il lavoro.",
+            "english": "Yes, thank you. I'm looking for an elegant shirt for work.",
+            "pronunciation": "see, grah-tsee-eh. cher-koh oo-nah kah-mee-chah eh-leh-gahn-teh per eel lah-voh-roh",
+            "grammar_note": "'Cercare' (to look for) with purpose expressed by 'per'"
+          },
+          {
+            "speaker": "Commessa",
+            "italian": "Che taglia porta?",
+            "english": "What size do you wear?",
+            "pronunciation": "keh tah-lyah por-tah",
+            "grammar_note": "'Portare' used for clothing sizes, literal: 'what size do you carry'"
+          },
+          {
+            "speaker": "Cliente",
+            "italian": "Porto la quarantadue. Mi piacciono i colori chiari.",
+            "english": "I wear size 42. I like light colors.",
+            "pronunciation": "por-toh lah koo-ah-rahn-tah-doo-eh. mee pee-ah-cho-noh ee koh-loh-ree kee-ah-ree",
+            "grammar_note": "Size expression and preference with 'mi piacciono' (plural)"
+          },
+          {
+            "speaker": "Commessa",
+            "italian": "Ecco questa camicia bianca e questa azzurra. Vuole provarle?",
+            "english": "Here's this white shirt and this light blue one. Would you like to try them on?",
+            "pronunciation": "ek-koh koo-es-tah kah-mee-chah bee-ahn-kah eh koo-es-tah aht-tsoor-rah. voo-oh-leh proh-vahr-leh",
+            "grammar_note": "'Ecco' (here is/are) and pronoun 'le' referring to shirts"
+          },
+          {
+            "speaker": "Cliente",
+            "italian": "Sì, dove sono i camerini?",
+            "english": "Yes, where are the fitting rooms?",
+            "pronunciation": "see, doh-veh soh-noh ee kah-meh-ree-nee",
+            "grammar_note": "Question about location using 'dove sono'"
+          },
+          {
+            "speaker": "Commessa",
+            "italian": "Laggiù a destra. Se ha bisogno di altre taglie, mi chiami.",
+            "english": "Over there on the right. If you need other sizes, call me.",
+            "pronunciation": "lahj-joo ah des-trah. seh ah bee-zoh-nyoh dee ahl-treh tah-lyeh, mee kee-ah-mee",
+            "grammar_note": "Direction with 'laggiù' and conditional offer of help"
+          },
+          {
+            "speaker": "Cliente",
+            "italian": "Grazie. Quanto costa questa camicia bianca?",
+            "english": "Thank you. How much does this white shirt cost?",
+            "pronunciation": "grah-tsee-eh. koo-ahn-toh kos-tah koo-es-tah kah-mee-chah bee-ahn-kah",
+            "grammar_note": "'Quanto costa' (how much does it cost) for asking prices"
+          },
+          {
+            "speaker": "Commessa",
+            "italian": "Sessanta euro. È in saldo al trenta per cento.",
+            "english": "Sixty euros. It's on sale at thirty percent off.",
+            "pronunciation": "ses-sahn-tah eh-oo-roh. eh een sahl-doh ahl tren-tah per chen-toh",
+            "grammar_note": "Price expression and sale information with percentages"
+          }
+        ]
+      }
+    },
+    {
+      "id": "chapter-7-summary",
+      "type": "summary",
+      "title": "Chapter 7 Summary",
+      "accomplishments": [
+        "Mastered comprehensive shopping and clothing vocabulary",
+        "Learned to express preferences using 'mi piace/mi piacciono'",
+        "Practiced shopping conversations and etiquette",
+        "Understood Italian shopping culture and customs",
+        "Can confidently shop for clothes and accessories in Italian"
+      ],
+      "keyTakeaways": [
+        "Italian shopping involves both practical and social elements",
+        "'Piacere' construction is different from English 'to like'",
+        "Italian fashion and quality are highly valued worldwide",
+        "Shop hours often include afternoon closures (riposo)"
+      ],
+      "nextChapterPreview": "Congratulations! You've completed Chapters 4-7. Continue practicing these concepts and consider advancing to more complex grammar and vocabulary.",
+      "practiceRecommendations": [
+        "Visit Italian fashion websites to practice vocabulary",
+        "Role-play shopping scenarios with study partners",
+        "Practice expressing preferences about various topics",
+        "Watch Italian shopping and fashion videos online"
+      ],
+      "completionMessage": "Complimenti! You have successfully completed Chapters 4-7 of your Italian learning journey!",
+      "nextSteps": [
+        "Review and practice all vocabulary from Chapters 4-7",
+        "Complete the integrated flashcard exercises",
+        "Apply your knowledge in real conversations",
+        "Consider advancing to intermediate-level content"
+      ]
+    }
+  ]
+}

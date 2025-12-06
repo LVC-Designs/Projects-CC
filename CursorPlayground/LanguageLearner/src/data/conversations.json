@@ -1,0 +1,791 @@
+{
+  "metadata": {
+    "totalDialogues": 8,
+    "scenarios": [
+      "First Meeting",
+      "Family Introduction",
+      "Restaurant Dinner",
+      "Student Introduction",
+      "Family Description",
+      "Food Preferences",
+      "Daily Activities",
+      "University Life"
+    ],
+    "difficulties": [
+      "beginner",
+      "intermediate",
+      "advanced"
+    ],
+    "chapters": [
+      1,
+      2,
+      3
+    ],
+    "createdAt": "2025-09-20T09:44:15.466Z"
+  },
+  "dialogues": [
+    {
+      "id": "dialogue-first-meeting",
+      "title": "Primi incontri",
+      "scenario": "First Meeting",
+      "chapter": 1,
+      "difficulty": "beginner",
+      "context": "Two people meet for the first time in a café",
+      "speakers": [
+        "Marco",
+        "Signora Rossi"
+      ],
+      "lines": [
+        {
+          "id": "line-1",
+          "lineNumber": 1,
+          "speaker": "Marco",
+          "italian": "Buongiorno! Lei è la signora Rossi?",
+          "english": "Good morning! Are you Mrs. Rossi?",
+          "pronunciation": "buon-jor-no lay e la si-nyo-ra ros-si"
+        },
+        {
+          "id": "line-2",
+          "lineNumber": 2,
+          "speaker": "Signora Rossi",
+          "italian": "Sì, sono io. E Lei è il signor Bianchi?",
+          "english": "Yes, that's me. And you are Mr. Bianchi?",
+          "pronunciation": "si so-no i-o e lay e il si-nyor bian-ki"
+        },
+        {
+          "id": "line-3",
+          "lineNumber": 3,
+          "speaker": "Marco",
+          "italian": "Esatto. Piacere di conoscerLa.",
+          "english": "That's right. Pleased to meet you.",
+          "pronunciation": "e-sat-to pia-che-re di ko-no-sher-la"
+        },
+        {
+          "id": "line-4",
+          "lineNumber": 4,
+          "speaker": "Signora Rossi",
+          "italian": "Il piacere è mio. Come sta?",
+          "english": "The pleasure is mine. How are you?",
+          "pronunciation": "il pia-che-re e mi-o ko-me sta"
+        },
+        {
+          "id": "line-5",
+          "lineNumber": 5,
+          "speaker": "Marco",
+          "italian": "Sto molto bene, grazie. E Lei?",
+          "english": "I'm very well, thank you. And you?",
+          "pronunciation": "sto mol-to be-ne gra-tsie e lay"
+        }
+      ],
+      "vocabulary": [
+        {
+          "italian": "buongiorno",
+          "english": "good morning"
+        },
+        {
+          "italian": "piacere",
+          "english": "pleasure"
+        },
+        {
+          "italian": "conoscere",
+          "english": "to meet, to know"
+        }
+      ],
+      "grammarPoints": [
+        "essere conjugation",
+        "formal vs informal"
+      ],
+      "tags": [
+        "greeting",
+        "introduction",
+        "formal"
+      ]
+    },
+    {
+      "id": "dialogue-family-intro",
+      "title": "Presentazioni in famiglia",
+      "scenario": "Family Introduction",
+      "chapter": 2,
+      "difficulty": "beginner",
+      "context": "Marco introduces his family to his friend Sofia",
+      "speakers": [
+        "Marco",
+        "Sofia",
+        "Signora Bianchi",
+        "Signor Bianchi"
+      ],
+      "lines": [
+        {
+          "id": "line-1",
+          "lineNumber": 1,
+          "speaker": "Marco",
+          "italian": "Sofia, questa è mia madre, la signora Bianchi.",
+          "english": "Sofia, this is my mother, Mrs. Bianchi.",
+          "pronunciation": "so-fia kue-sta e mia ma-dre la si-nyo-ra bian-ki"
+        },
+        {
+          "id": "line-2",
+          "lineNumber": 2,
+          "speaker": "Sofia",
+          "italian": "Piacere di conoscerLa, signora Bianchi.",
+          "english": "Pleased to meet you, Mrs. Bianchi.",
+          "pronunciation": "pia-che-re di ko-no-sher-la si-nyo-ra bian-ki"
+        },
+        {
+          "id": "line-3",
+          "lineNumber": 3,
+          "speaker": "Signora Bianchi",
+          "italian": "Il piacere è tutto mio, Sofia.",
+          "english": "The pleasure is all mine, Sofia.",
+          "pronunciation": "il pia-che-re e tut-to mi-o so-fia"
+        },
+        {
+          "id": "line-4",
+          "lineNumber": 4,
+          "speaker": "Marco",
+          "italian": "E questo è mio padre.",
+          "english": "And this is my father.",
+          "pronunciation": "e kue-sto e mi-o pa-dre"
+        },
+        {
+          "id": "line-5",
+          "lineNumber": 5,
+          "speaker": "Sofia",
+          "italian": "La vostra famiglia è molto simpatica.",
+          "english": "Your family is very nice.",
+          "pronunciation": "la vo-stra fa-mi-lya e mol-to sim-pa-ti-ka"
+        }
+      ],
+      "vocabulary": [
+        {
+          "italian": "madre",
+          "english": "mother"
+        },
+        {
+          "italian": "padre",
+          "english": "father"
+        },
+        {
+          "italian": "famiglia",
+          "english": "family"
+        },
+        {
+          "italian": "simpatico",
+          "english": "nice, likeable"
+        }
+      ],
+      "grammarPoints": [
+        "possessive adjectives",
+        "family members"
+      ],
+      "tags": [
+        "family",
+        "introduction",
+        "relationships"
+      ]
+    },
+    {
+      "id": "dialogue-restaurant",
+      "title": "Una cena al ristorante",
+      "scenario": "Restaurant Dinner",
+      "chapter": 3,
+      "difficulty": "intermediate",
+      "context": "A couple orders dinner at an Italian restaurant",
+      "speakers": [
+        "Cameriere",
+        "Signor Rossi",
+        "Signora Rossi"
+      ],
+      "lines": [
+        {
+          "id": "line-1",
+          "lineNumber": 1,
+          "speaker": "Cameriere",
+          "italian": "Buonasera! Avete prenotato?",
+          "english": "Good evening! Do you have a reservation?",
+          "pronunciation": "buona-se-ra a-ve-te pre-no-ta-to"
+        },
+        {
+          "id": "line-2",
+          "lineNumber": 2,
+          "speaker": "Signor Rossi",
+          "italian": "Sì, un tavolo per due persone.",
+          "english": "Yes, a table for two people.",
+          "pronunciation": "si un ta-vo-lo per due per-so-ne"
+        },
+        {
+          "id": "line-3",
+          "lineNumber": 3,
+          "speaker": "Cameriere",
+          "italian": "Che cosa vi consiglio oggi?",
+          "english": "What do I recommend today?",
+          "pronunciation": "ke ko-za vi kon-si-lyo og-gi"
+        },
+        {
+          "id": "line-4",
+          "lineNumber": 4,
+          "speaker": "Signora Rossi",
+          "italian": "Io vorrei le lasagne della casa.",
+          "english": "I would like the house lasagna.",
+          "pronunciation": "i-o vor-rei le la-za-nye del-la ka-sa"
+        },
+        {
+          "id": "line-5",
+          "lineNumber": 5,
+          "speaker": "Cameriere",
+          "italian": "Ottima scelta! E da bere?",
+          "english": "Excellent choice! And to drink?",
+          "pronunciation": "ot-ti-ma shel-ta e da be-re"
+        }
+      ],
+      "vocabulary": [
+        {
+          "italian": "prenotare",
+          "english": "to reserve"
+        },
+        {
+          "italian": "tavolo",
+          "english": "table"
+        },
+        {
+          "italian": "consigliare",
+          "english": "to recommend"
+        },
+        {
+          "italian": "lasagne",
+          "english": "lasagna"
+        },
+        {
+          "italian": "scelta",
+          "english": "choice"
+        }
+      ],
+      "grammarPoints": [
+        "conditional mood",
+        "ARE verbs",
+        "ordering food"
+      ],
+      "tags": [
+        "restaurant",
+        "food",
+        "ordering"
+      ]
+    },
+    {
+      "id": "dialogue-student-introduction",
+      "title": "Presentazione degli Studenti",
+      "scenario": "Student Introduction",
+      "chapter": 1,
+      "difficulty": "beginner",
+      "context": "Two students meet on the first day of Italian class",
+      "speakers": [
+        "Anna",
+        "David"
+      ],
+      "lines": [
+        {
+          "id": "line-1",
+          "lineNumber": 1,
+          "speaker": "Anna",
+          "italian": "Ciao! Sono Anna. Come ti chiami?",
+          "english": "Hi! I'm Anna. What's your name?",
+          "pronunciation": "chao so-no an-na ko-me ti kia-mi"
+        },
+        {
+          "id": "line-2",
+          "lineNumber": 2,
+          "speaker": "David",
+          "italian": "Ciao Anna! Io sono David. Sei italiana?",
+          "english": "Hi Anna! I'm David. Are you Italian?",
+          "pronunciation": "chao an-na i-o so-no da-vid say i-ta-lia-na"
+        },
+        {
+          "id": "line-3",
+          "lineNumber": 3,
+          "speaker": "Anna",
+          "italian": "No, sono americana. E tu? Sei americano anche tu?",
+          "english": "No, I'm American. And you? Are you American too?",
+          "pronunciation": "no so-no a-me-ri-ka-na e tu say a-me-ri-ka-no an-ke tu"
+        },
+        {
+          "id": "line-4",
+          "lineNumber": 4,
+          "speaker": "David",
+          "italian": "Sì, sono americano. Sono studente di italiano.",
+          "english": "Yes, I'm American. I'm a student of Italian.",
+          "pronunciation": "si so-no a-me-ri-ka-no so-no stu-den-te di i-ta-lia-no"
+        },
+        {
+          "id": "line-5",
+          "lineNumber": 5,
+          "speaker": "Anna",
+          "italian": "Anch'io! La professoressa è molto brava.",
+          "english": "Me too! The professor is very good.",
+          "pronunciation": "an-ki-o la pro-fes-so-res-sa e mol-to bra-va"
+        },
+        {
+          "id": "line-6",
+          "lineNumber": 6,
+          "speaker": "David",
+          "italian": "Sì, è vero. È molto gentile.",
+          "english": "Yes, it's true. She's very kind.",
+          "pronunciation": "si e ve-ro e mol-to jen-ti-le"
+        }
+      ],
+      "vocabulary": [
+        {
+          "italian": "studente",
+          "english": "student"
+        },
+        {
+          "italian": "americano/americana",
+          "english": "American"
+        },
+        {
+          "italian": "professoressa",
+          "english": "female professor"
+        },
+        {
+          "italian": "gentile",
+          "english": "kind"
+        }
+      ],
+      "grammarPoints": [
+        "essere conjugation",
+        "nationality adjectives",
+        "masculine vs feminine forms"
+      ],
+      "tags": [
+        "introductions",
+        "nationality",
+        "school"
+      ]
+    },
+    {
+      "id": "dialogue-family-description",
+      "title": "Descrizione della Famiglia",
+      "scenario": "Family Description",
+      "chapter": 2,
+      "difficulty": "beginner",
+      "context": "A person describes their family to a friend",
+      "speakers": [
+        "Giulia",
+        "Marco"
+      ],
+      "lines": [
+        {
+          "id": "line-1",
+          "lineNumber": 1,
+          "speaker": "Marco",
+          "italian": "Giulia, com'è la tua famiglia?",
+          "english": "Giulia, what's your family like?",
+          "pronunciation": "ju-lia ko-me la tu-a fa-mi-lia"
+        },
+        {
+          "id": "line-2",
+          "lineNumber": 2,
+          "speaker": "Giulia",
+          "italian": "La mia famiglia è grande. Ho due fratelli e una sorella.",
+          "english": "My family is big. I have two brothers and one sister.",
+          "pronunciation": "la mi-a fa-mi-lia e gran-de o due fra-tel-li e u-na so-rel-la"
+        },
+        {
+          "id": "line-3",
+          "lineNumber": 3,
+          "speaker": "Marco",
+          "italian": "Che bello! Sono giovani o vecchi?",
+          "english": "How nice! Are they young or old?",
+          "pronunciation": "ke bel-lo so-no jo-va-ni o vek-ki"
+        },
+        {
+          "id": "line-4",
+          "lineNumber": 4,
+          "speaker": "Giulia",
+          "italian": "I miei fratelli sono giovani, ma mia sorella è più vecchia.",
+          "english": "My brothers are young, but my sister is older.",
+          "pronunciation": "i mie-i fra-tel-li so-no jo-va-ni ma mi-a so-rel-la e piu vek-kia"
+        },
+        {
+          "id": "line-5",
+          "lineNumber": 5,
+          "speaker": "Marco",
+          "italian": "E i tuoi genitori? Come sono?",
+          "english": "And your parents? What are they like?",
+          "pronunciation": "e i tu-o-i je-ni-to-ri ko-me so-no"
+        },
+        {
+          "id": "line-6",
+          "lineNumber": 6,
+          "speaker": "Giulia",
+          "italian": "Mio padre è alto e mia madre è molto bella.",
+          "english": "My father is tall and my mother is very beautiful.",
+          "pronunciation": "mi-o pa-dre e al-to e mi-a ma-dre e mol-to bel-la"
+        }
+      ],
+      "vocabulary": [
+        {
+          "italian": "fratelli",
+          "english": "brothers"
+        },
+        {
+          "italian": "sorella",
+          "english": "sister"
+        },
+        {
+          "italian": "giovani",
+          "english": "young"
+        },
+        {
+          "italian": "vecchi/vecchia",
+          "english": "old"
+        },
+        {
+          "italian": "genitori",
+          "english": "parents"
+        },
+        {
+          "italian": "alto",
+          "english": "tall"
+        },
+        {
+          "italian": "bella",
+          "english": "beautiful"
+        }
+      ],
+      "grammarPoints": [
+        "adjective agreement",
+        "possessive adjectives with family",
+        "comparative expressions"
+      ],
+      "tags": [
+        "family",
+        "descriptions",
+        "adjectives"
+      ]
+    },
+    {
+      "id": "dialogue-food-preferences",
+      "title": "Preferenze Alimentari",
+      "scenario": "Food Preferences",
+      "chapter": 3,
+      "difficulty": "beginner",
+      "context": "Friends discuss their food preferences before going to a restaurant",
+      "speakers": [
+        "Luca",
+        "Sofia"
+      ],
+      "lines": [
+        {
+          "id": "line-1",
+          "lineNumber": 1,
+          "speaker": "Luca",
+          "italian": "Sofia, che cosa ti piace mangiare?",
+          "english": "Sofia, what do you like to eat?",
+          "pronunciation": "so-fia ke ko-sa ti pia-che man-ja-re"
+        },
+        {
+          "id": "line-2",
+          "lineNumber": 2,
+          "speaker": "Sofia",
+          "italian": "Mi piace molto la pasta. E tu? Mangi spesso il pesce?",
+          "english": "I really like pasta. And you? Do you often eat fish?",
+          "pronunciation": "mi pia-che mol-to la pas-ta e tu man-ji spes-so il pe-she"
+        },
+        {
+          "id": "line-3",
+          "lineNumber": 3,
+          "speaker": "Luca",
+          "italian": "Sì, mangio il pesce qualche volta. Preferisco il pollo.",
+          "english": "Yes, I eat fish sometimes. I prefer chicken.",
+          "pronunciation": "si man-jo il pe-she kwal-ke vol-ta pre-fe-ris-ko il pol-lo"
+        },
+        {
+          "id": "line-4",
+          "lineNumber": 4,
+          "speaker": "Sofia",
+          "italian": "Dove andiamo a cena stasera?",
+          "english": "Where are we going for dinner tonight?",
+          "pronunciation": "do-ve an-dia-mo a che-na sta-se-ra"
+        },
+        {
+          "id": "line-5",
+          "lineNumber": 5,
+          "speaker": "Luca",
+          "italian": "Andiamo al ristorante italiano. Fanno una pizza buonissima!",
+          "english": "Let's go to the Italian restaurant. They make excellent pizza!",
+          "pronunciation": "an-dia-mo al ri-sto-ran-te i-ta-lia-no fan-no u-na peet-sa buo-nis-si-ma"
+        },
+        {
+          "id": "line-6",
+          "lineNumber": 6,
+          "speaker": "Sofia",
+          "italian": "Perfetto! Non mangio mai pizza durante la settimana.",
+          "english": "Perfect! I never eat pizza during the week.",
+          "pronunciation": "per-fet-to non man-jo mai peet-sa du-ran-te la set-ti-ma-na"
+        }
+      ],
+      "vocabulary": [
+        {
+          "italian": "piacere",
+          "english": "to like"
+        },
+        {
+          "italian": "mangiare",
+          "english": "to eat"
+        },
+        {
+          "italian": "pasta",
+          "english": "pasta"
+        },
+        {
+          "italian": "pesce",
+          "english": "fish"
+        },
+        {
+          "italian": "pollo",
+          "english": "chicken"
+        },
+        {
+          "italian": "preferire",
+          "english": "to prefer"
+        },
+        {
+          "italian": "cena",
+          "english": "dinner"
+        },
+        {
+          "italian": "durante",
+          "english": "during"
+        }
+      ],
+      "grammarPoints": [
+        "ARE verb conjugations",
+        "frequency adverbs",
+        "negative sentences with mai",
+        "question formation"
+      ],
+      "tags": [
+        "food",
+        "preferences",
+        "restaurants",
+        "frequency"
+      ]
+    },
+    {
+      "id": "dialogue-daily-activities",
+      "title": "Attività Quotidiane",
+      "scenario": "Daily Activities",
+      "chapter": 3,
+      "difficulty": "beginner",
+      "context": "Two friends talk about their daily routines and activities",
+      "speakers": [
+        "Elena",
+        "Roberto"
+      ],
+      "lines": [
+        {
+          "id": "line-1",
+          "lineNumber": 1,
+          "speaker": "Elena",
+          "italian": "Roberto, che cosa fai di solito la mattina?",
+          "english": "Roberto, what do you usually do in the morning?",
+          "pronunciation": "ro-ber-to ke ko-sa fai di so-li-to la mat-ti-na"
+        },
+        {
+          "id": "line-2",
+          "lineNumber": 2,
+          "speaker": "Roberto",
+          "italian": "Mi alzo presto, faccio colazione e vado al lavoro. E tu?",
+          "english": "I get up early, have breakfast and go to work. And you?",
+          "pronunciation": "mi al-tso pres-to fac-cho ko-la-tsio-ne e va-do al la-vo-ro e tu"
+        },
+        {
+          "id": "line-3",
+          "lineNumber": 3,
+          "speaker": "Elena",
+          "italian": "Anch'io mi alzo presto. Studiò all'università.",
+          "english": "I also get up early. I study at the university.",
+          "pronunciation": "an-ki-o mi al-tso pres-to stu-dio al-lu-ni-ver-si-ta"
+        },
+        {
+          "id": "line-4",
+          "lineNumber": 4,
+          "speaker": "Roberto",
+          "italian": "Che cosa studi?",
+          "english": "What do you study?",
+          "pronunciation": "ke ko-sa stu-di"
+        },
+        {
+          "id": "line-5",
+          "lineNumber": 5,
+          "speaker": "Elena",
+          "italian": "Studio italiano e spagnolo. Parlo sempre italiano con i miei compagni.",
+          "english": "I study Italian and Spanish. I always speak Italian with my classmates.",
+          "pronunciation": "stu-dio i-ta-lia-no e spa-nyo-lo par-lo sem-pre i-ta-lia-no kon i mie-i kom-pa-ni"
+        },
+        {
+          "id": "line-6",
+          "lineNumber": 6,
+          "speaker": "Roberto",
+          "italian": "Bravo! Non parlo mai altre lingue al lavoro.",
+          "english": "Good! I never speak other languages at work.",
+          "pronunciation": "bra-vo non par-lo mai al-tre lin-gue al la-vo-ro"
+        }
+      ],
+      "vocabulary": [
+        {
+          "italian": "alzarsi",
+          "english": "to get up"
+        },
+        {
+          "italian": "presto",
+          "english": "early"
+        },
+        {
+          "italian": "colazione",
+          "english": "breakfast"
+        },
+        {
+          "italian": "lavoro",
+          "english": "work"
+        },
+        {
+          "italian": "studiare",
+          "english": "to study"
+        },
+        {
+          "italian": "università",
+          "english": "university"
+        },
+        {
+          "italian": "compagni",
+          "english": "classmates"
+        },
+        {
+          "italian": "lingue",
+          "english": "languages"
+        }
+      ],
+      "grammarPoints": [
+        "ARE verb conjugations",
+        "reflexive verbs",
+        "frequency adverbs",
+        "question words"
+      ],
+      "tags": [
+        "daily_routine",
+        "work",
+        "study",
+        "frequency"
+      ]
+    },
+    {
+      "id": "dialogue-university-life",
+      "title": "Vita Universitaria",
+      "scenario": "University Life",
+      "chapter": 1,
+      "difficulty": "beginner",
+      "context": "A professor and student discuss university life",
+      "speakers": [
+        "Professor Bianchi",
+        "Maria"
+      ],
+      "lines": [
+        {
+          "id": "line-1",
+          "lineNumber": 1,
+          "speaker": "Professor Bianchi",
+          "italian": "Buongiorno Maria. Come va con gli studi?",
+          "english": "Good morning Maria. How are your studies going?",
+          "pronunciation": "buon-jor-no ma-ria ko-me va kon li stu-di"
+        },
+        {
+          "id": "line-2",
+          "lineNumber": 2,
+          "speaker": "Maria",
+          "italian": "Buongiorno professore. Va molto bene, grazie.",
+          "english": "Good morning professor. It's going very well, thank you.",
+          "pronunciation": "buon-jor-no pro-fes-so-re va mol-to be-ne gra-tsie"
+        },
+        {
+          "id": "line-3",
+          "lineNumber": 3,
+          "speaker": "Professor Bianchi",
+          "italian": "Lei è una studentessa molto brava. Di dove è?",
+          "english": "You are a very good student. Where are you from?",
+          "pronunciation": "lay e u-na stu-den-tes-sa mol-to bra-va di do-ve e"
+        },
+        {
+          "id": "line-4",
+          "lineNumber": 4,
+          "speaker": "Maria",
+          "italian": "Sono americana, di New York. E Lei professore?",
+          "english": "I'm American, from New York. And you professor?",
+          "pronunciation": "so-no a-me-ri-ka-na di niu york e lay pro-fes-so-re"
+        },
+        {
+          "id": "line-5",
+          "lineNumber": 5,
+          "speaker": "Professor Bianchi",
+          "italian": "Io sono italiano, di Roma. Benvenuta in Italia!",
+          "english": "I'm Italian, from Rome. Welcome to Italy!",
+          "pronunciation": "i-o so-no i-ta-lia-no di ro-ma ben-ve-nu-ta in i-ta-lia"
+        }
+      ],
+      "vocabulary": [
+        {
+          "italian": "studi",
+          "english": "studies"
+        },
+        {
+          "italian": "studentessa",
+          "english": "female student"
+        },
+        {
+          "italian": "brava",
+          "english": "good (female)"
+        },
+        {
+          "italian": "benvenuta",
+          "english": "welcome (female)"
+        }
+      ],
+      "grammarPoints": [
+        "formal vs informal",
+        "essere with origins",
+        "masculine vs feminine adjectives"
+      ],
+      "tags": [
+        "university",
+        "formal",
+        "origins"
+      ]
+    }
+  ],
+  "scenarios": {
+    "First Meeting": {
+      "name": "First Meeting",
+      "dialogues": [
+        "dialogue-first-meeting"
+      ],
+      "difficulty": "beginner",
+      "description": "Basic greetings and introductions between strangers"
+    },
+    "Family Introduction": {
+      "name": "Family Introduction",
+      "dialogues": [
+        "dialogue-family-intro"
+      ],
+      "difficulty": "beginner",
+      "description": "Introducing family members and relationships"
+    },
+    "Restaurant Dinner": {
+      "name": "Restaurant Dinner",
+      "dialogues": [
+        "dialogue-restaurant"
+      ],
+      "difficulty": "intermediate",
+      "description": "Ordering food and drinks at a restaurant"
+    }
+  }
+}

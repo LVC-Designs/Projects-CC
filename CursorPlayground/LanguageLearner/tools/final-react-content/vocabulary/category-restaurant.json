@@ -1,0 +1,1087 @@
+{
+  "name": "Restaurant",
+  "words": [
+    {
+      "id": "restaurant-ristorante",
+      "italian": "ristorante",
+      "english": "restaurant",
+      "category": "Restaurant",
+      "chapter": 3,
+      "difficulty": "beginner",
+      "gender": "masculine",
+      "article": null,
+      "phoneticHint": "ristorante",
+      "examples": [],
+      "conjugations": null,
+      "tags": [
+        "restaurant"
+      ],
+      "lastReviewed": null,
+      "correctCount": 0,
+      "incorrectCount": 0,
+      "masteryLevel": 0,
+      "createdAt": "2025-09-20T09:41:43.588Z"
+    },
+    {
+      "id": "restaurant-bar",
+      "italian": "bar",
+      "english": "bar, café",
+      "category": "Restaurant",
+      "chapter": 3,
+      "difficulty": "beginner",
+      "gender": null,
+      "article": null,
+      "phoneticHint": "bar",
+      "examples": [],
+      "conjugations": null,
+      "tags": [
+        "restaurant",
+        "short"
+      ],
+      "lastReviewed": null,
+      "correctCount": 0,
+      "incorrectCount": 0,
+      "masteryLevel": 0,
+      "createdAt": "2025-09-20T09:41:43.588Z"
+    },
+    {
+      "id": "restaurant-pizzeria",
+      "italian": "pizzeria",
+      "english": "pizzeria",
+      "category": "Restaurant",
+      "chapter": 3,
+      "difficulty": "beginner",
+      "gender": "feminine",
+      "article": null,
+      "phoneticHint": "pizzeria",
+      "examples": [],
+      "conjugations": null,
+      "tags": [
+        "restaurant"
+      ],
+      "lastReviewed": null,
+      "correctCount": 0,
+      "incorrectCount": 0,
+      "masteryLevel": 0,
+      "createdAt": "2025-09-20T09:41:43.588Z"
+    },
+    {
+      "id": "restaurant-trattoria",
+      "italian": "trattoria",
+      "english": "trattoria (family restaurant)",
+      "category": "Restaurant",
+      "chapter": 3,
+      "difficulty": "beginner",
+      "gender": "feminine",
+      "article": null,
+      "phoneticHint": "trattoria",
+      "examples": [],
+      "conjugations": null,
+      "tags": [
+        "restaurant",
+        "family"
+      ],
+      "lastReviewed": null,
+      "correctCount": 0,
+      "incorrectCount": 0,
+      "masteryLevel": 0,
+      "createdAt": "2025-09-20T09:41:43.588Z"
+    },
+    {
+      "id": "restaurant-osteria",
+      "italian": "osteria",
+      "english": "tavern, wine bar",
+      "category": "Restaurant",
+      "chapter": 3,
+      "difficulty": "beginner",
+      "gender": "feminine",
+      "article": null,
+      "phoneticHint": "osteria",
+      "examples": [],
+      "conjugations": null,
+      "tags": [
+        "restaurant"
+      ],
+      "lastReviewed": null,
+      "correctCount": 0,
+      "incorrectCount": 0,
+      "masteryLevel": 0,
+      "createdAt": "2025-09-20T09:41:43.588Z"
+    },
+    {
+      "id": "restaurant-cameriere",
+      "italian": "cameriere",
+      "english": "waiter",
+      "category": "Restaurant",
+      "chapter": 3,
+      "difficulty": "beginner",
+      "gender": "masculine",
+      "article": null,
+      "phoneticHint": "cameriere",
+      "examples": [],
+      "conjugations": {
+        "conjugation": "second",
+        "ending": "ere"
+      },
+      "tags": [
+        "restaurant",
+        "verb"
+      ],
+      "lastReviewed": null,
+      "correctCount": 0,
+      "incorrectCount": 0,
+      "masteryLevel": 0,
+      "createdAt": "2025-09-20T09:41:43.588Z"
+    },
+    {
+      "id": "restaurant-cameriera",
+      "italian": "cameriera",
+      "english": "waitress",
+      "category": "Restaurant",
+      "chapter": 3,
+      "difficulty": "beginner",
+      "gender": "feminine",
+      "article": null,
+      "phoneticHint": "cameriera",
+      "examples": [],
+      "conjugations": null,
+      "tags": [
+        "restaurant"
+      ],
+      "lastReviewed": null,
+      "correctCount": 0,
+      "incorrectCount": 0,
+      "masteryLevel": 0,
+      "createdAt": "2025-09-20T09:41:43.588Z"
+    },
+    {
+      "id": "restaurant-cliente",
+      "italian": "cliente",
+      "english": "customer",
+      "category": "Restaurant",
+      "chapter": 3,
+      "difficulty": "beginner",
+      "gender": "masculine",
+      "article": null,
+      "phoneticHint": "cliente",
+      "examples": [],
+      "conjugations": null,
+      "tags": [
+        "restaurant"
+      ],
+      "lastReviewed": null,
+      "correctCount": 0,
+      "incorrectCount": 0,
+      "masteryLevel": 0,
+      "createdAt": "2025-09-20T09:41:43.588Z"
+    },
+    {
+      "id": "restaurant-tavolo",
+      "italian": "tavolo",
+      "english": "table",
+      "category": "Restaurant",
+      "chapter": 3,
+      "difficulty": "beginner",
+      "gender": "masculine",
+      "article": null,
+      "phoneticHint": "tavolo",
+      "examples": [],
+      "conjugations": null,
+      "tags": [
+        "restaurant"
+      ],
+      "lastReviewed": null,
+      "correctCount": 0,
+      "incorrectCount": 0,
+      "masteryLevel": 0,
+      "createdAt": "2025-09-20T09:41:43.588Z"
+    },
+    {
+      "id": "restaurant-sedia",
+      "italian": "sedia",
+      "english": "chair",
+      "category": "Restaurant",
+      "chapter": 3,
+      "difficulty": "beginner",
+      "gender": "feminine",
+      "article": null,
+      "phoneticHint": "sedia",
+      "examples": [],
+      "conjugations": null,
+      "tags": [
+        "restaurant"
+      ],
+      "lastReviewed": null,
+      "correctCount": 0,
+      "incorrectCount": 0,
+      "masteryLevel": 0,
+      "createdAt": "2025-09-20T09:41:43.588Z"
+    },
+    {
+      "id": "restaurant-menu",
+      "italian": "menu",
+      "english": "menu",
+      "category": "Restaurant",
+      "chapter": 3,
+      "difficulty": "beginner",
+      "gender": null,
+      "article": null,
+      "phoneticHint": "menu",
+      "examples": [],
+      "conjugations": null,
+      "tags": [
+        "restaurant",
+        "short"
+      ],
+      "lastReviewed": null,
+      "correctCount": 0,
+      "incorrectCount": 0,
+      "masteryLevel": 0,
+      "createdAt": "2025-09-20T09:41:43.588Z"
+    },
+    {
+      "id": "restaurant-carta",
+      "italian": "carta",
+      "english": "menu, card",
+      "category": "Restaurant",
+      "chapter": 3,
+      "difficulty": "beginner",
+      "gender": "feminine",
+      "article": null,
+      "phoneticHint": "carta",
+      "examples": [],
+      "conjugations": null,
+      "tags": [
+        "restaurant"
+      ],
+      "lastReviewed": null,
+      "correctCount": 0,
+      "incorrectCount": 0,
+      "masteryLevel": 0,
+      "createdAt": "2025-09-20T09:41:43.588Z"
+    },
+    {
+      "id": "restaurant-lista",
+      "italian": "lista",
+      "english": "list",
+      "category": "Restaurant",
+      "chapter": 3,
+      "difficulty": "beginner",
+      "gender": null,
+      "article": null,
+      "phoneticHint": "lista",
+      "examples": [],
+      "conjugations": null,
+      "tags": [
+        "restaurant"
+      ],
+      "lastReviewed": null,
+      "correctCount": 0,
+      "incorrectCount": 0,
+      "masteryLevel": 0,
+      "createdAt": "2025-09-20T09:41:43.588Z"
+    },
+    {
+      "id": "restaurant-prenotazione",
+      "italian": "prenotazione",
+      "english": "reservation",
+      "category": "Restaurant",
+      "chapter": 3,
+      "difficulty": "beginner",
+      "gender": "masculine",
+      "article": null,
+      "phoneticHint": "prenotazione",
+      "examples": [],
+      "conjugations": null,
+      "tags": [
+        "restaurant",
+        "long"
+      ],
+      "lastReviewed": null,
+      "correctCount": 0,
+      "incorrectCount": 0,
+      "masteryLevel": 0,
+      "createdAt": "2025-09-20T09:41:43.588Z"
+    },
+    {
+      "id": "restaurant-prenotare",
+      "italian": "prenotare",
+      "english": "to book, to reserve",
+      "category": "Restaurant",
+      "chapter": 3,
+      "difficulty": "beginner",
+      "gender": "masculine",
+      "article": null,
+      "phoneticHint": "prenotare",
+      "examples": [],
+      "conjugations": {
+        "conjugation": "first",
+        "ending": "are"
+      },
+      "tags": [
+        "restaurant",
+        "verb"
+      ],
+      "lastReviewed": null,
+      "correctCount": 0,
+      "incorrectCount": 0,
+      "masteryLevel": 0,
+      "createdAt": "2025-09-20T09:41:43.588Z"
+    },
+    {
+      "id": "restaurant-ordinare",
+      "italian": "ordinare",
+      "english": "to order",
+      "category": "Restaurant",
+      "chapter": 3,
+      "difficulty": "beginner",
+      "gender": "masculine",
+      "article": null,
+      "phoneticHint": "ordinare",
+      "examples": [],
+      "conjugations": {
+        "conjugation": "first",
+        "ending": "are"
+      },
+      "tags": [
+        "restaurant",
+        "verb"
+      ],
+      "lastReviewed": null,
+      "correctCount": 0,
+      "incorrectCount": 0,
+      "masteryLevel": 0,
+      "createdAt": "2025-09-20T09:41:43.588Z"
+    },
+    {
+      "id": "restaurant-servire",
+      "italian": "servire",
+      "english": "to serve",
+      "category": "Restaurant",
+      "chapter": 3,
+      "difficulty": "beginner",
+      "gender": "masculine",
+      "article": null,
+      "phoneticHint": "servire",
+      "examples": [],
+      "conjugations": {
+        "conjugation": "third",
+        "ending": "ire"
+      },
+      "tags": [
+        "restaurant",
+        "verb"
+      ],
+      "lastReviewed": null,
+      "correctCount": 0,
+      "incorrectCount": 0,
+      "masteryLevel": 0,
+      "createdAt": "2025-09-20T09:41:43.588Z"
+    },
+    {
+      "id": "restaurant-pagare",
+      "italian": "pagare",
+      "english": "to pay",
+      "category": "Restaurant",
+      "chapter": 3,
+      "difficulty": "beginner",
+      "gender": "masculine",
+      "article": null,
+      "phoneticHint": "pagare",
+      "examples": [],
+      "conjugations": {
+        "conjugation": "first",
+        "ending": "are"
+      },
+      "tags": [
+        "restaurant",
+        "verb"
+      ],
+      "lastReviewed": null,
+      "correctCount": 0,
+      "incorrectCount": 0,
+      "masteryLevel": 0,
+      "createdAt": "2025-09-20T09:41:43.589Z"
+    },
+    {
+      "id": "restaurant-conto",
+      "italian": "conto",
+      "english": "bill, check",
+      "category": "Restaurant",
+      "chapter": 3,
+      "difficulty": "beginner",
+      "gender": "masculine",
+      "article": null,
+      "phoneticHint": "conto",
+      "examples": [],
+      "conjugations": null,
+      "tags": [
+        "restaurant"
+      ],
+      "lastReviewed": null,
+      "correctCount": 0,
+      "incorrectCount": 0,
+      "masteryLevel": 0,
+      "createdAt": "2025-09-20T09:41:43.589Z"
+    },
+    {
+      "id": "restaurant-ricevuta",
+      "italian": "ricevuta",
+      "english": "receipt",
+      "category": "Restaurant",
+      "chapter": 3,
+      "difficulty": "beginner",
+      "gender": "feminine",
+      "article": null,
+      "phoneticHint": "ricevuta",
+      "examples": [],
+      "conjugations": null,
+      "tags": [
+        "restaurant"
+      ],
+      "lastReviewed": null,
+      "correctCount": 0,
+      "incorrectCount": 0,
+      "masteryLevel": 0,
+      "createdAt": "2025-09-20T09:41:43.589Z"
+    },
+    {
+      "id": "restaurant-contanti",
+      "italian": "contanti",
+      "english": "cash",
+      "category": "Restaurant",
+      "chapter": 3,
+      "difficulty": "beginner",
+      "gender": null,
+      "article": null,
+      "phoneticHint": "contanti",
+      "examples": [],
+      "conjugations": null,
+      "tags": [
+        "restaurant"
+      ],
+      "lastReviewed": null,
+      "correctCount": 0,
+      "incorrectCount": 0,
+      "masteryLevel": 0,
+      "createdAt": "2025-09-20T09:41:43.589Z"
+    },
+    {
+      "id": "restaurant-carta-di-credito",
+      "italian": "carta di credito",
+      "english": "credit card",
+      "category": "Restaurant",
+      "chapter": 3,
+      "difficulty": "beginner",
+      "gender": "masculine",
+      "article": null,
+      "phoneticHint": "carta di credito",
+      "examples": [],
+      "conjugations": null,
+      "tags": [
+        "restaurant",
+        "long",
+        "phrase"
+      ],
+      "lastReviewed": null,
+      "correctCount": 0,
+      "incorrectCount": 0,
+      "masteryLevel": 0,
+      "createdAt": "2025-09-20T09:41:43.589Z"
+    },
+    {
+      "id": "restaurant-mancia",
+      "italian": "mancia",
+      "english": "tip",
+      "category": "Restaurant",
+      "chapter": 3,
+      "difficulty": "beginner",
+      "gender": "feminine",
+      "article": null,
+      "phoneticHint": "mancia",
+      "examples": [],
+      "conjugations": null,
+      "tags": [
+        "restaurant"
+      ],
+      "lastReviewed": null,
+      "correctCount": 0,
+      "incorrectCount": 0,
+      "masteryLevel": 0,
+      "createdAt": "2025-09-20T09:41:43.589Z"
+    },
+    {
+      "id": "restaurant-primo-piatto",
+      "italian": "primo piatto",
+      "english": "first course",
+      "category": "Restaurant",
+      "chapter": 3,
+      "difficulty": "beginner",
+      "gender": "masculine",
+      "article": null,
+      "phoneticHint": "primo piatto",
+      "examples": [],
+      "conjugations": null,
+      "tags": [
+        "restaurant",
+        "long",
+        "phrase"
+      ],
+      "lastReviewed": null,
+      "correctCount": 0,
+      "incorrectCount": 0,
+      "masteryLevel": 0,
+      "createdAt": "2025-09-20T09:41:43.589Z"
+    },
+    {
+      "id": "restaurant-secondo-piatto",
+      "italian": "secondo piatto",
+      "english": "second course, main course",
+      "category": "Restaurant",
+      "chapter": 3,
+      "difficulty": "beginner",
+      "gender": "masculine",
+      "article": null,
+      "phoneticHint": "secondo piatto",
+      "examples": [],
+      "conjugations": null,
+      "tags": [
+        "restaurant",
+        "long",
+        "phrase"
+      ],
+      "lastReviewed": null,
+      "correctCount": 0,
+      "incorrectCount": 0,
+      "masteryLevel": 0,
+      "createdAt": "2025-09-20T09:41:43.589Z"
+    },
+    {
+      "id": "restaurant-contorno",
+      "italian": "contorno",
+      "english": "side dish",
+      "category": "Restaurant",
+      "chapter": 3,
+      "difficulty": "beginner",
+      "gender": "masculine",
+      "article": null,
+      "phoneticHint": "contorno",
+      "examples": [],
+      "conjugations": null,
+      "tags": [
+        "restaurant"
+      ],
+      "lastReviewed": null,
+      "correctCount": 0,
+      "incorrectCount": 0,
+      "masteryLevel": 0,
+      "createdAt": "2025-09-20T09:41:43.589Z"
+    },
+    {
+      "id": "restaurant-antipasto",
+      "italian": "antipasto",
+      "english": "appetizer",
+      "category": "Restaurant",
+      "chapter": 3,
+      "difficulty": "beginner",
+      "gender": "masculine",
+      "article": null,
+      "phoneticHint": "antipasto",
+      "examples": [],
+      "conjugations": null,
+      "tags": [
+        "restaurant"
+      ],
+      "lastReviewed": null,
+      "correctCount": 0,
+      "incorrectCount": 0,
+      "masteryLevel": 0,
+      "createdAt": "2025-09-20T09:41:43.589Z"
+    },
+    {
+      "id": "restaurant-dolce",
+      "italian": "dolce",
+      "english": "dessert",
+      "category": "Restaurant",
+      "chapter": 3,
+      "difficulty": "beginner",
+      "gender": "masculine",
+      "article": null,
+      "phoneticHint": "dolce",
+      "examples": [],
+      "conjugations": null,
+      "tags": [
+        "restaurant"
+      ],
+      "lastReviewed": null,
+      "correctCount": 0,
+      "incorrectCount": 0,
+      "masteryLevel": 0,
+      "createdAt": "2025-09-20T09:41:43.589Z"
+    },
+    {
+      "id": "restaurant-frutta",
+      "italian": "frutta",
+      "english": "fruit",
+      "category": "Restaurant",
+      "chapter": 3,
+      "difficulty": "beginner",
+      "gender": "feminine",
+      "article": null,
+      "phoneticHint": "frutta",
+      "examples": [],
+      "conjugations": null,
+      "tags": [
+        "restaurant"
+      ],
+      "lastReviewed": null,
+      "correctCount": 0,
+      "incorrectCount": 0,
+      "masteryLevel": 0,
+      "createdAt": "2025-09-20T09:41:43.589Z"
+    },
+    {
+      "id": "restaurant-formaggio",
+      "italian": "formaggio",
+      "english": "cheese",
+      "category": "Restaurant",
+      "chapter": 3,
+      "difficulty": "beginner",
+      "gender": "masculine",
+      "article": null,
+      "phoneticHint": "formaggio",
+      "examples": [],
+      "conjugations": null,
+      "tags": [
+        "restaurant"
+      ],
+      "lastReviewed": null,
+      "correctCount": 0,
+      "incorrectCount": 0,
+      "masteryLevel": 0,
+      "createdAt": "2025-09-20T09:41:43.589Z"
+    },
+    {
+      "id": "restaurant-pane",
+      "italian": "pane",
+      "english": "bread",
+      "category": "Restaurant",
+      "chapter": 3,
+      "difficulty": "beginner",
+      "gender": "masculine",
+      "article": null,
+      "phoneticHint": "pane",
+      "examples": [],
+      "conjugations": null,
+      "tags": [
+        "restaurant",
+        "short"
+      ],
+      "lastReviewed": null,
+      "correctCount": 0,
+      "incorrectCount": 0,
+      "masteryLevel": 0,
+      "createdAt": "2025-09-20T09:41:43.589Z"
+    },
+    {
+      "id": "restaurant-vino",
+      "italian": "vino",
+      "english": "wine",
+      "category": "Restaurant",
+      "chapter": 3,
+      "difficulty": "beginner",
+      "gender": "masculine",
+      "article": null,
+      "phoneticHint": "vino",
+      "examples": [],
+      "conjugations": null,
+      "tags": [
+        "restaurant",
+        "short"
+      ],
+      "lastReviewed": null,
+      "correctCount": 0,
+      "incorrectCount": 0,
+      "masteryLevel": 0,
+      "createdAt": "2025-09-20T09:41:43.589Z"
+    },
+    {
+      "id": "restaurant-acqua",
+      "italian": "acqua",
+      "english": "water",
+      "category": "Restaurant",
+      "chapter": 3,
+      "difficulty": "beginner",
+      "gender": "feminine",
+      "article": null,
+      "phoneticHint": "acqua",
+      "examples": [],
+      "conjugations": null,
+      "tags": [
+        "restaurant"
+      ],
+      "lastReviewed": null,
+      "correctCount": 0,
+      "incorrectCount": 0,
+      "masteryLevel": 0,
+      "createdAt": "2025-09-20T09:41:43.589Z"
+    },
+    {
+      "id": "restaurant-birra",
+      "italian": "birra",
+      "english": "beer",
+      "category": "Restaurant",
+      "chapter": 3,
+      "difficulty": "beginner",
+      "gender": "feminine",
+      "article": null,
+      "phoneticHint": "birra",
+      "examples": [],
+      "conjugations": null,
+      "tags": [
+        "restaurant"
+      ],
+      "lastReviewed": null,
+      "correctCount": 0,
+      "incorrectCount": 0,
+      "masteryLevel": 0,
+      "createdAt": "2025-09-20T09:41:43.589Z"
+    },
+    {
+      "id": "restaurant-caff-",
+      "italian": "caffè",
+      "english": "coffee",
+      "category": "Restaurant",
+      "chapter": 3,
+      "difficulty": "beginner",
+      "gender": null,
+      "article": null,
+      "phoneticHint": "caffè",
+      "examples": [],
+      "conjugations": null,
+      "tags": [
+        "restaurant"
+      ],
+      "lastReviewed": null,
+      "correctCount": 0,
+      "incorrectCount": 0,
+      "masteryLevel": 0,
+      "createdAt": "2025-09-20T09:41:43.589Z"
+    },
+    {
+      "id": "restaurant-t-",
+      "italian": "tè",
+      "english": "tea",
+      "category": "Restaurant",
+      "chapter": 3,
+      "difficulty": "beginner",
+      "gender": null,
+      "article": null,
+      "phoneticHint": "tè",
+      "examples": [],
+      "conjugations": null,
+      "tags": [
+        "restaurant",
+        "short"
+      ],
+      "lastReviewed": null,
+      "correctCount": 0,
+      "incorrectCount": 0,
+      "masteryLevel": 0,
+      "createdAt": "2025-09-20T09:41:43.589Z"
+    },
+    {
+      "id": "restaurant-spremuta",
+      "italian": "spremuta",
+      "english": "fresh juice",
+      "category": "Restaurant",
+      "chapter": 3,
+      "difficulty": "beginner",
+      "gender": "feminine",
+      "article": null,
+      "phoneticHint": "spremuta",
+      "examples": [],
+      "conjugations": null,
+      "tags": [
+        "restaurant"
+      ],
+      "lastReviewed": null,
+      "correctCount": 0,
+      "incorrectCount": 0,
+      "masteryLevel": 0,
+      "createdAt": "2025-09-20T09:41:43.589Z"
+    },
+    {
+      "id": "restaurant-mangiare",
+      "italian": "mangiare",
+      "english": "to eat",
+      "category": "Restaurant",
+      "chapter": 3,
+      "difficulty": "beginner",
+      "gender": "masculine",
+      "article": null,
+      "phoneticHint": "mangiare",
+      "examples": [],
+      "conjugations": {
+        "conjugation": "first",
+        "ending": "are"
+      },
+      "tags": [
+        "restaurant",
+        "verb"
+      ],
+      "lastReviewed": null,
+      "correctCount": 0,
+      "incorrectCount": 0,
+      "masteryLevel": 0,
+      "createdAt": "2025-09-20T09:41:43.589Z"
+    },
+    {
+      "id": "restaurant-bere",
+      "italian": "bere",
+      "english": "to drink",
+      "category": "Restaurant",
+      "chapter": 3,
+      "difficulty": "beginner",
+      "gender": "masculine",
+      "article": null,
+      "phoneticHint": "bere",
+      "examples": [],
+      "conjugations": {
+        "conjugation": "second",
+        "ending": "ere"
+      },
+      "tags": [
+        "restaurant",
+        "short",
+        "verb"
+      ],
+      "lastReviewed": null,
+      "correctCount": 0,
+      "incorrectCount": 0,
+      "masteryLevel": 0,
+      "createdAt": "2025-09-20T09:41:43.589Z"
+    },
+    {
+      "id": "restaurant-assaggiare",
+      "italian": "assaggiare",
+      "english": "to taste",
+      "category": "Restaurant",
+      "chapter": 3,
+      "difficulty": "beginner",
+      "gender": "masculine",
+      "article": null,
+      "phoneticHint": "assaggiare",
+      "examples": [],
+      "conjugations": {
+        "conjugation": "first",
+        "ending": "are"
+      },
+      "tags": [
+        "restaurant",
+        "verb"
+      ],
+      "lastReviewed": null,
+      "correctCount": 0,
+      "incorrectCount": 0,
+      "masteryLevel": 0,
+      "createdAt": "2025-09-20T09:41:43.589Z"
+    },
+    {
+      "id": "restaurant-cucinare",
+      "italian": "cucinare",
+      "english": "to cook",
+      "category": "Restaurant",
+      "chapter": 3,
+      "difficulty": "beginner",
+      "gender": "masculine",
+      "article": null,
+      "phoneticHint": "cucinare",
+      "examples": [],
+      "conjugations": {
+        "conjugation": "first",
+        "ending": "are"
+      },
+      "tags": [
+        "restaurant",
+        "verb"
+      ],
+      "lastReviewed": null,
+      "correctCount": 0,
+      "incorrectCount": 0,
+      "masteryLevel": 0,
+      "createdAt": "2025-09-20T09:41:43.589Z"
+    },
+    {
+      "id": "restaurant-delizioso",
+      "italian": "delizioso",
+      "english": "delicious",
+      "category": "Restaurant",
+      "chapter": 3,
+      "difficulty": "beginner",
+      "gender": "masculine",
+      "article": null,
+      "phoneticHint": "delizioso",
+      "examples": [],
+      "conjugations": null,
+      "tags": [
+        "restaurant"
+      ],
+      "lastReviewed": null,
+      "correctCount": 0,
+      "incorrectCount": 0,
+      "masteryLevel": 0,
+      "createdAt": "2025-09-20T09:41:43.589Z"
+    },
+    {
+      "id": "restaurant-buono",
+      "italian": "buono",
+      "english": "good, tasty",
+      "category": "Restaurant",
+      "chapter": 3,
+      "difficulty": "beginner",
+      "gender": "masculine",
+      "article": null,
+      "phoneticHint": "buono",
+      "examples": [],
+      "conjugations": null,
+      "tags": [
+        "restaurant"
+      ],
+      "lastReviewed": null,
+      "correctCount": 0,
+      "incorrectCount": 0,
+      "masteryLevel": 0,
+      "createdAt": "2025-09-20T09:41:43.589Z"
+    },
+    {
+      "id": "restaurant-cattivo",
+      "italian": "cattivo",
+      "english": "bad",
+      "category": "Restaurant",
+      "chapter": 3,
+      "difficulty": "beginner",
+      "gender": "masculine",
+      "article": null,
+      "phoneticHint": "cattivo",
+      "examples": [],
+      "conjugations": null,
+      "tags": [
+        "restaurant"
+      ],
+      "lastReviewed": null,
+      "correctCount": 0,
+      "incorrectCount": 0,
+      "masteryLevel": 0,
+      "createdAt": "2025-09-20T09:41:43.589Z"
+    },
+    {
+      "id": "restaurant-caldo",
+      "italian": "caldo",
+      "english": "hot, warm",
+      "category": "Restaurant",
+      "chapter": 3,
+      "difficulty": "beginner",
+      "gender": "masculine",
+      "article": null,
+      "phoneticHint": "caldo",
+      "examples": [],
+      "conjugations": null,
+      "tags": [
+        "restaurant"
+      ],
+      "lastReviewed": null,
+      "correctCount": 0,
+      "incorrectCount": 0,
+      "masteryLevel": 0,
+      "createdAt": "2025-09-20T09:41:43.589Z"
+    },
+    {
+      "id": "restaurant-freddo",
+      "italian": "freddo",
+      "english": "cold",
+      "category": "Restaurant",
+      "chapter": 3,
+      "difficulty": "beginner",
+      "gender": "masculine",
+      "article": null,
+      "phoneticHint": "freddo",
+      "examples": [],
+      "conjugations": null,
+      "tags": [
+        "restaurant"
+      ],
+      "lastReviewed": null,
+      "correctCount": 0,
+      "incorrectCount": 0,
+      "masteryLevel": 0,
+      "createdAt": "2025-09-20T09:41:43.589Z"
+    },
+    {
+      "id": "restaurant-piccante",
+      "italian": "piccante",
+      "english": "spicy",
+      "category": "Restaurant",
+      "chapter": 3,
+      "difficulty": "beginner",
+      "gender": "masculine",
+      "article": null,
+      "phoneticHint": "piccante",
+      "examples": [],
+      "conjugations": null,
+      "tags": [
+        "restaurant"
+      ],
+      "lastReviewed": null,
+      "correctCount": 0,
+      "incorrectCount": 0,
+      "masteryLevel": 0,
+      "createdAt": "2025-09-20T09:41:43.589Z"
+    },
+    {
+      "id": "restaurant-dolce",
+      "italian": "dolce",
+      "english": "sweet",
+      "category": "Restaurant",
+      "chapter": 3,
+      "difficulty": "beginner",
+      "gender": "masculine",
+      "article": null,
+      "phoneticHint": "dolce",
+      "examples": [],
+      "conjugations": null,
+      "tags": [
+        "restaurant"
+      ],
+      "lastReviewed": null,
+      "correctCount": 0,
+      "incorrectCount": 0,
+      "masteryLevel": 0,
+      "createdAt": "2025-09-20T09:41:43.589Z"
+    },
+    {
+      "id": "restaurant-salato",
+      "italian": "salato",
+      "english": "salty",
+      "category": "Restaurant",
+      "chapter": 3,
+      "difficulty": "beginner",
+      "gender": "masculine",
+      "article": null,
+      "phoneticHint": "salato",
+      "examples": [],
+      "conjugations": null,
+      "tags": [
+        "restaurant"
+      ],
+      "lastReviewed": null,
+      "correctCount": 0,
+      "incorrectCount": 0,
+      "masteryLevel": 0,
+      "createdAt": "2025-09-20T09:41:43.589Z"
+    }
+  ],
+  "wordCount": 49,
+  "difficulty": "mixed",
+  "description": "Vocabulary from Restaurant category"
+}

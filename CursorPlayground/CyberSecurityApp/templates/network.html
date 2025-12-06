@@ -1,0 +1,23 @@
+{% extends "base.html" %}
+
+{% block title %}Network Monitoring - CyberSecurity Monitor{% endblock %}
+
+{% block content %}
+<h1><i class="fas fa-network-wired"></i> Network Monitoring</h1>
+
+<div class="row mb-4">
+    <div class="col-md-12">
+        <div class="card">
+            <div class="card-header">
+                <h5>Network Traffic Statistics</h5>
+            </div>
+            <div class="card-body">
+                <p><strong>Total Packets:</strong> {{ traffic_stats.total_packets or 0 }}</p>
+                <p><strong>Total Bytes:</strong> {{ traffic_stats.total_bytes or 0 }}</p>
+                <p><strong>Unique Sources:</strong> {{ traffic_stats.unique_sources or 0 }}</p>
+                <p><strong>Suspicious Packets:</strong> {{ traffic_stats.suspicious_packets or 0 }}</p>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}

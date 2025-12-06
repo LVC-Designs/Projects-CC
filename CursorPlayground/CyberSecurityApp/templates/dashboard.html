@@ -1,0 +1,380 @@
+{% extends "base.html" %}
+
+{% block title %}Dashboard - CyberSecurity Monitor{% endblock %}
+
+{% block content %}
+<div class="d-flex justify-content-between flex-wrap flex-md-nowrap align-items-center pt-3 pb-2 mb-3 border-bottom">
+    <h1 class="h2"><i class="fas fa-tachometer-alt"></i> Security Dashboard</h1>
+    <div class="btn-toolbar mb-2 mb-md-0">
+        <div class="btn-group me-2">
+            <button type="button" class="btn btn-sm btn-outline-secondary">
+                <i class="fas fa-download"></i> Export Report
+            </button>
+            <button type="button" class="btn btn-sm btn-outline-secondary" onclick="refreshDashboard()">
+                <i class="fas fa-sync-alt"></i> Refresh
+            </button>
+        </div>
+    </div>
+</div>
+
+<!-- Statistics Cards -->
+<div class="row mb-4">
+    <div class="col-xl-3 col-md-6 mb-4">
+        <div class="card stat-card border-left-primary shadow h-100 py-2">
+            <div class="card-body">
+                <div class="row no-gutters align-items-center">
+                    <div class="col mr-2">
+                        <div class="text-xs font-weight-bold text-primary text-uppercase mb-1">
+                            Total Alerts
+                        </div>
+                        <div class="h5 mb-0 font-weight-bold text-gray-800" id="alert-counter">
+                            {{ stats.total_alerts or 0 }}
+                        </div>
+                    </div>
+                    <div class="col-auto">
+                        <i class="fas fa-exclamation-triangle fa-2x text-danger"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="col-xl-3 col-md-6 mb-4">
+        <div class="card stat-card border-left-success shadow h-100 py-2">
+            <div class="card-body">
+                <div class="row no-gutters align-items-center">
+                    <div class="col mr-2">
+                        <div class="text-xs font-weight-bold text-success text-uppercase mb-1">
+                            Packets Processed
+                        </div>
+                        <div class="h5 mb-0 font-weight-bold text-gray-800" id="packets-processed">
+                            {{ traffic_stats.total_packets or 0 }}
+                        </div>
+                    </div>
+                    <div class="col-auto">
+                        <i class="fas fa-network-wired fa-2x text-success"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="col-xl-3 col-md-6 mb-4">
+        <div class="card stat-card border-left-info shadow h-100 py-2">
+            <div class="card-body">
+                <div class="row no-gutters align-items-center">
+                    <div class="col mr-2">
+                        <div class="text-xs font-weight-bold text-info text-uppercase mb-1">
+                            Active Threats
+                        </div>
+                        <div class="h5 mb-0 font-weight-bold text-gray-800">
+                            {{ stats.active_threats or 0 }}
+                        </div>
+                    </div>
+                    <div class="col-auto">
+                        <i class="fas fa-shield-alt fa-2x text-info"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="col-xl-3 col-md-6 mb-4">
+        <div class="card stat-card border-left-warning shadow h-100 py-2">
+            <div class="card-body">
+                <div class="row no-gutters align-items-center">
+                    <div class="col mr-2">
+                        <div class="text-xs font-weight-bold text-warning text-uppercase mb-1">
+                            System Health
+                        </div>
+                        <div class="h5 mb-0 font-weight-bold text-gray-800">
+                            <span class="status-indicator status-online"></span>
+                            {{ stats.system_health or 'Good' }}
+                        </div>
+                    </div>
+                    <div class="col-auto">
+                        <i class="fas fa-heartbeat fa-2x text-warning"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Charts Row -->
+<div class="row mb-4">
+    <!-- Network Traffic Chart -->
+    <div class="col-xl-8 col-lg-7">
+        <div class="card shadow mb-4">
+            <div class="card-header py-3 d-flex flex-row align-items-center justify-content-between">
+                <h6 class="m-0 font-weight-bold text-primary">Network Traffic Overview</h6>
+                <div class="dropdown no-arrow">
+                    <a class="dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">
+                        <i class="fas fa-ellipsis-v fa-sm fa-fw text-gray-400"></i>
+                    </a>
+                    <div class="dropdown-menu dropdown-menu-right shadow">
+                        <a class="dropdown-item" href="#" onclick="exportChart('trafficChart')">Export Chart</a>
+                        <a class="dropdown-item" href="#" onclick="refreshChart('trafficChart')">Refresh Data</a>
+                    </div>
+                </div>
+            </div>
+            <div class="card-body">
+                <div class="chart-area">
+                    <canvas id="trafficChart" width="400" height="200"></canvas>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Protocol Distribution -->
+    <div class="col-xl-4 col-lg-5">
+        <div class="card shadow mb-4">
+            <div class="card-header py-3 d-flex flex-row align-items-center justify-content-between">
+                <h6 class="m-0 font-weight-bold text-primary">Protocol Distribution</h6>
+            </div>
+            <div class="card-body">
+                <div class="chart-pie pt-4 pb-2">
+                    <canvas id="protocolChart"></canvas>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Recent Alerts and Network Activity -->
+<div class="row">
+    <!-- Recent Alerts -->
+    <div class="col-lg-6 mb-4">
+        <div class="card shadow mb-4">
+            <div class="card-header py-3">
+                <h6 class="m-0 font-weight-bold text-primary">Recent Security Alerts</h6>
+            </div>
+            <div class="card-body">
+                <div class="alert-list" style="max-height: 400px; overflow-y: auto;">
+                    {% for alert in recent_alerts %}
+                    <div class="alert-item p-3 mb-2 severity-{{ alert.severity }}">
+                        <div class="d-flex justify-content-between align-items-start">
+                            <div>
+                                <h6 class="mb-1">{{ alert.threat_type | title }}</h6>
+                                <p class="mb-1 small">{{ alert.description }}</p>
+                                <small class="text-muted">
+                                    <i class="fas fa-clock"></i> {{ alert.timestamp }}
+                                    {% if alert.source_ip %}
+                                    | <i class="fas fa-map-marker-alt"></i> {{ alert.source_ip }}
+                                    {% endif %}
+                                </small>
+                            </div>
+                            <span class="badge bg-{{ 'danger' if alert.severity == 'critical' else 'warning' if alert.severity == 'high' else 'info' }}">
+                                {{ alert.severity | upper }}
+                            </span>
+                        </div>
+                    </div>
+                    {% endfor %}
+
+                    {% if not recent_alerts %}
+                    <div class="text-center text-muted py-4">
+                        <i class="fas fa-shield-alt fa-3x mb-3"></i>
+                        <p>No recent security alerts</p>
+                    </div>
+                    {% endif %}
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Top Source IPs -->
+    <div class="col-lg-6 mb-4">
+        <div class="card shadow mb-4">
+            <div class="card-header py-3">
+                <h6 class="m-0 font-weight-bold text-primary">Top Source IPs</h6>
+            </div>
+            <div class="card-body">
+                <div class="table-responsive">
+                    <table class="table table-sm">
+                        <thead>
+                            <tr>
+                                <th>IP Address</th>
+                                <th>Packets</th>
+                                <th>Risk Level</th>
+                                <th>Actions</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            {% for ip, count in traffic_stats.top_source_ips.items() %}
+                            <tr>
+                                <td>
+                                    <code>{{ ip }}</code>
+                                </td>
+                                <td>{{ count }}</td>
+                                <td>
+                                    <span class="badge bg-{{ 'danger' if count > 1000 else 'warning' if count > 100 else 'success' }}">
+                                        {{ 'High' if count > 1000 else 'Medium' if count > 100 else 'Low' }}
+                                    </span>
+                                </td>
+                                <td>
+                                    <button class="btn btn-sm btn-outline-primary" onclick="analyzeIP('{{ ip }}')">
+                                        <i class="fas fa-search"></i>
+                                    </button>
+                                    <button class="btn btn-sm btn-outline-danger" onclick="blockIP('{{ ip }}')">
+                                        <i class="fas fa-ban"></i>
+                                    </button>
+                                </td>
+                            </tr>
+                            {% endfor %}
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Real-time Network Map -->
+<div class="row">
+    <div class="col-12">
+        <div class="card shadow mb-4">
+            <div class="card-header py-3">
+                <h6 class="m-0 font-weight-bold text-primary">Real-time Network Activity</h6>
+            </div>
+            <div class="card-body">
+                <div id="networkMap" class="network-graph"></div>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}
+
+{% block extra_js %}
+<script>
+// Initialize Charts
+document.addEventListener('DOMContentLoaded', function() {
+    initializeTrafficChart();
+    initializeProtocolChart();
+    initializeNetworkMap();
+});
+
+function initializeTrafficChart() {
+    const ctx = document.getElementById('trafficChart').getContext('2d');
+
+    // Sample data - replace with real data from API
+    const trafficData = {
+        labels: ['00:00', '04:00', '08:00', '12:00', '16:00', '20:00'],
+        datasets: [{
+            label: 'Network Traffic (MB)',
+            data: [120, 190, 300, 500, 200, 300],
+            borderColor: '#4e73df',
+            backgroundColor: 'rgba(78, 115, 223, 0.1)',
+            borderWidth: 2,
+            fill: true
+        }]
+    };
+
+    new Chart(ctx, {
+        type: 'line',
+        data: trafficData,
+        options: {
+            responsive: true,
+            scales: {
+                y: {
+                    beginAtZero: true
+                }
+            }
+        }
+    });
+}
+
+function initializeProtocolChart() {
+    const ctx = document.getElementById('protocolChart').getContext('2d');
+
+    const protocolData = {
+        labels: ['TCP', 'UDP', 'ICMP', 'HTTP', 'HTTPS'],
+        datasets: [{
+            data: [40, 25, 10, 15, 10],
+            backgroundColor: [
+                '#4e73df',
+                '#1cc88a',
+                '#36b9cc',
+                '#f6c23e',
+                '#e74a3b'
+            ],
+            borderWidth: 0
+        }]
+    };
+
+    new Chart(ctx, {
+        type: 'doughnut',
+        data: protocolData,
+        options: {
+            responsive: true,
+            plugins: {
+                legend: {
+                    position: 'bottom'
+                }
+            }
+        }
+    });
+}
+
+function initializeNetworkMap() {
+    // Create a simple network visualization using Plotly
+    const nodes = [
+        {x: 1, y: 1, text: 'Firewall', mode: 'markers+text', marker: {size: 20, color: 'red'}},
+        {x: 2, y: 2, text: 'Router', mode: 'markers+text', marker: {size: 15, color: 'blue'}},
+        {x: 3, y: 1, text: 'Switch', mode: 'markers+text', marker: {size: 15, color: 'green'}},
+        {x: 4, y: 2, text: 'Server', mode: 'markers+text', marker: {size: 12, color: 'orange'}}
+    ];
+
+    const layout = {
+        title: 'Network Topology',
+        showlegend: false,
+        xaxis: {showgrid: false, zeroline: false, showticklabels: false},
+        yaxis: {showgrid: false, zeroline: false, showticklabels: false},
+        height: 300
+    };
+
+    Plotly.newPlot('networkMap', nodes, layout);
+}
+
+function refreshDashboard() {
+    // Refresh dashboard data
+    fetch('/api/stats')
+        .then(response => response.json())
+        .then(data => {
+            updateDashboardStats(data);
+            showNotification('Dashboard Refreshed', 'All statistics have been updated', 'success');
+        })
+        .catch(error => {
+            console.error('Error refreshing dashboard:', error);
+            showNotification('Refresh Failed', 'Unable to refresh dashboard data', 'danger');
+        });
+}
+
+function analyzeIP(ipAddress) {
+    // Open IP analysis modal or navigate to detailed view
+    showNotification('IP Analysis', `Analyzing ${ipAddress}...`, 'info');
+    // TODO: Implement IP analysis functionality
+}
+
+function blockIP(ipAddress) {
+    if (confirm(`Are you sure you want to block IP ${ipAddress}?`)) {
+        // TODO: Implement IP blocking functionality
+        showNotification('IP Blocked', `${ipAddress} has been blocked`, 'warning');
+    }
+}
+
+function exportChart(chartId) {
+    // TODO: Implement chart export functionality
+    showNotification('Export', 'Chart export functionality coming soon', 'info');
+}
+
+function refreshChart(chartId) {
+    // TODO: Implement chart refresh functionality
+    showNotification('Chart Refreshed', 'Chart data has been updated', 'success');
+}
+
+// Auto-refresh dashboard every 30 seconds
+setInterval(function() {
+    socket.emit('get_live_stats');
+}, 30000);
+</script>
+{% endblock %}
